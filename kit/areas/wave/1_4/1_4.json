@@ -579,7 +579,7 @@
     },
     {
      "photo": "771283032580098",
-     "trip": "Xy5jdLMPuwGK0mWiF3oCJI",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
      "year": 2025
     },
     {
@@ -590,6 +590,314 @@
     {
      "photo": "1484036892864404",
      "trip": "4pBHCIVtxu5cTGwXlUQb6A",
+     "year": 2025
+    }
+   ]
+  },
+  "008107006008": {
+   "finish": "panel",
+   "colour": "#c8c4bc",
+   "street": "#a8262b",
+   "shops": true,
+   "note": "commercial street storey with red fascia under a curved concrete canopy, towers behind",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1145717375897911",
+     "trip": "sOIJqFPTn4cKifYcXcbUFg",
+     "year": 2017
+    },
+    {
+     "photo": "149225007167891",
+     "trip": "EUsSz2N2TnShHth8ZSyA3A",
+     "year": 2019
+    }
+   ]
+  },
+  "003101009008": {
+   "finish": "panel",
+   "colour": "#d6cebb",
+   "trim": "#2c2e32",
+   "kind": "tower",
+   "note": "pale tower with dark glazed strip",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1525725448510899",
+     "trip": "1bKt89eM4ugPxjVqnN23Zd",
+     "year": 2025
+    },
+    {
+     "photo": "747824354935724",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    }
+   ]
+  },
+  "003101010029": {
+   "finish": "plaster",
+   "colour": "#34302a",
+   "shops": true,
+   "note": "one-storey row of food stalls under dark awnings",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "25774280088845409",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    },
+    {
+     "photo": "1552810625754406",
+     "trip": "1bKt89eM4ugPxjVqnN23Zd",
+     "year": 2025
+    },
+    {
+     "photo": "682626351128976",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    }
+   ]
+  },
+  "003101010027": {
+   "finish": "brick",
+   "colour": "#8c4c38",
+   "shops": true,
+   "note": "narrow red brick house; lot match within a few metres only",
+   "confidence": "probable",
+   "photos": [
+    {
+     "photo": "1156232859767885",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    },
+    {
+     "photo": "713878407852909",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    }
+   ]
+  },
+  "003101010026": {
+   "finish": "brick",
+   "colour": "#93503a",
+   "trim": "#3b7fc4",
+   "shops": true,
+   "balcony": true,
+   "note": "brick with blue window frames; lot match within a few metres only",
+   "confidence": "probable",
+   "photos": [
+    {
+     "photo": "1156232859767885",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    },
+    {
+     "photo": "713878407852909",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    }
+   ]
+  },
+  "003101011001": {
+   "finish": "panel",
+   "colour": "#c8c3b6",
+   "trim": "#4a4842",
+   "kind": "mixed",
+   "note": "curved corner block, stone-grey bands",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1144167157881058",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    },
+    {
+     "photo": "1869655470614075",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    },
+    {
+     "photo": "1480164546533827",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    }
+   ]
+  },
+  "003101017018": {
+   "finish": "panel",
+   "colour": "#c7a23e",
+   "street": "#8a6c42",
+   "shops": true,
+   "note": "mustard yellow with ribbon windows, wooden shop grilles",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1720023088532063",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    },
+    {
+     "photo": "25774280088845409",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    }
+   ]
+  },
+  "003101017017": {
+   "finish": "glass",
+   "colour": "#2e3440",
+   "street": "#23262c",
+   "note": "dark glazing",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "682626351128976",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    },
+    {
+     "photo": "25774280088845409",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    }
+   ]
+  },
+  "003101017034": {
+   "finish": "panel",
+   "colour": "#c6c6c0",
+   "street": "#33322f",
+   "shops": true,
+   "balcony": true,
+   "note": "grey-white balcony slabs over dark shopfronts",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1156232859767885",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    },
+    {
+     "photo": "1562799798179935",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    }
+   ]
+  },
+  "003101017014": {
+   "finish": "plaster",
+   "colour": "#e2e2de",
+   "trim": "#3372c0",
+   "floors": 2,
+   "note": "white house with blue windows",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1156232859767885",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    },
+    {
+     "photo": "1562799798179935",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    }
+   ]
+  },
+  "003101012022": {
+   "finish": "plaster",
+   "colour": "#40749f",
+   "blank": true,
+   "note": "painted mural wall with one door, rainbow and blue",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "292224876244126",
+     "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
+     "year": 2021
+    },
+    {
+     "photo": "1347904210136958",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    }
+   ]
+  },
+  "003101012027": {
+   "finish": "plaster",
+   "colour": "#9c333c",
+   "street": "#b8303a",
+   "metal": "#d8a820",
+   "shops": true,
+   "note": "dark red with yellow and dark shutters",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "237576445140570",
+     "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
+     "year": 2021
+    },
+    {
+     "photo": "764033523358036",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    }
+   ]
+  },
+  "003101012026": {
+   "finish": "plaster",
+   "colour": "#d6a83c",
+   "street": "#2a3a80",
+   "trim": "#e8e4da",
+   "note": "yellow with white-framed arched windows, blue base",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "237576445140570",
+     "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
+     "year": 2021
+    },
+    {
+     "photo": "764033523358036",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    }
+   ]
+  },
+  "003101018013": {
+   "finish": "plaster",
+   "colour": "#e6e4de",
+   "trim": "#b02c34",
+   "shops": true,
+   "note": "white with red frame",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "918407475708389",
+     "trip": "8xz9qYmWRlOtuhiLMDSCp6",
+     "year": 2021
+    },
+    {
+     "photo": "1347904210136958",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    }
+   ]
+  },
+  "003101018015": {
+   "finish": "plaster",
+   "colour": "#2f8682",
+   "shops": true,
+   "note": "teal",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "918407475708389",
+     "trip": "8xz9qYmWRlOtuhiLMDSCp6",
+     "year": 2021
+    },
+    {
+     "photo": "1347904210136958",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
      "year": 2025
     }
    ]
@@ -878,6 +1186,371 @@
    "surface": "road",
    "type": "slab_concrete",
    "street": "Avenida Carrera 10"
+  },
+  {
+   "id": "1_4-c10-north-se",
+   "way": 88903125,
+   "side": "right",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "820800530923205",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    },
+    {
+     "photo": "149225007167891",
+     "trip": "EUsSz2N2TnShHth8ZSyA3A",
+     "year": 2019
+    },
+    {
+     "photo": "287621959673224",
+     "trip": "JtKXbYryTPW4gNA2iQepbg",
+     "year": 2018
+    }
+   ],
+   "type": "clay_banded",
+   "frontage": "paved",
+   "street": "Avenida Carrera 10"
+  },
+  {
+   "id": "1_4-c10-north-nw",
+   "way": 910133017,
+   "side": "right",
+   "from": 0,
+   "to": null,
+   "confidence": "probable",
+   "evidence": [
+    {
+     "photo": "1145717375897911",
+     "trip": "sOIJqFPTn4cKifYcXcbUFg",
+     "year": 2017
+    }
+   ],
+   "type": "avenue_two_strip",
+   "frontage": "paved",
+   "street": "Avenida Carrera 10"
+  },
+  {
+   "id": "1_4-c13-a-nw",
+   "way": 1157220599,
+   "side": "right",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "713878407852909",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    },
+    {
+     "photo": "1156232859767885",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    },
+    {
+     "photo": "25774280088845409",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    }
+   ],
+   "type": "clay_banded",
+   "frontage": "paved",
+   "street": "Avenida Carrera 13"
+  },
+  {
+   "id": "1_4-c13-a-se",
+   "way": 1157220599,
+   "side": "left",
+   "from": 15,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "1156232859767885",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    },
+    {
+     "photo": "1562799798179935",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    },
+    {
+     "photo": "1720023088532063",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    }
+   ],
+   "type": "clay_banded",
+   "frontage": "paved",
+   "street": "Avenida Carrera 13"
+  },
+  {
+   "id": "1_4-c13-b-nw",
+   "way": 1199629042,
+   "side": "right",
+   "from": 0,
+   "to": 110,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "237576445140570",
+     "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
+     "year": 2021
+    },
+    {
+     "photo": "764033523358036",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    },
+    {
+     "photo": "1347904210136958",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    },
+    {
+     "photo": "292224876244126",
+     "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
+     "year": 2021
+    }
+   ],
+   "type": "clay_banded",
+   "frontage": "paved",
+   "street": "Avenida Carrera 13"
+  },
+  {
+   "id": "1_4-c13-b-se",
+   "way": 1199629042,
+   "side": "left",
+   "from": 0,
+   "to": 110,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "918407475708389",
+     "trip": "8xz9qYmWRlOtuhiLMDSCp6",
+     "year": 2021
+    },
+    {
+     "photo": "1347904210136958",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    }
+   ],
+   "type": "clay_banded",
+   "frontage": "paved",
+   "street": "Avenida Carrera 13"
+  },
+  {
+   "id": "1_4-c26-road1",
+   "way": 231047113,
+   "side": "both",
+   "from": 44,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "699816833132226",
+     "trip": "4pBHCIVtxu5cTGwXlUQb6A",
+     "year": 2025
+    },
+    {
+     "photo": "797899736203623",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    }
+   ],
+   "surface": "road",
+   "type": "slab_concrete",
+   "street": "Avenida Calle 26"
+  },
+  {
+   "id": "1_4-c26-road2",
+   "way": 1164685943,
+   "side": "both",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "3736470949818483",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    },
+    {
+     "photo": "1484036892864404",
+     "trip": "4pBHCIVtxu5cTGwXlUQb6A",
+     "year": 2025
+    }
+   ],
+   "surface": "road",
+   "type": "slab_concrete",
+   "street": "Avenida Calle 26"
+  },
+  {
+   "id": "1_4-c26-road3",
+   "way": 1029110185,
+   "side": "both",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "699816833132226",
+     "trip": "4pBHCIVtxu5cTGwXlUQb6A",
+     "year": 2025
+    },
+    {
+     "photo": "797899736203623",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    }
+   ],
+   "surface": "road",
+   "type": "slab_concrete",
+   "street": "Avenida Calle 26"
+  },
+  {
+   "id": "1_4-c26-road4",
+   "way": 532780095,
+   "side": "both",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "2006907080055282",
+     "trip": "4pBHCIVtxu5cTGwXlUQb6A",
+     "year": 2025
+    },
+    {
+     "photo": "1233125168579375",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    }
+   ],
+   "surface": "road",
+   "type": "slab_concrete",
+   "street": "Avenida Calle 26"
+  },
+  {
+   "id": "1_4-c26-road5",
+   "way": 532780102,
+   "side": "both",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "1086184503365222",
+     "trip": "4pBHCIVtxu5cTGwXlUQb6A",
+     "year": 2025
+    },
+    {
+     "photo": "837730629168450",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    }
+   ],
+   "surface": "road",
+   "type": "slab_concrete",
+   "street": "Avenida Calle 26"
+  },
+  {
+   "id": "1_4-c26-road6",
+   "way": 889995787,
+   "side": "both",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "1194458255859393",
+     "trip": "mfJrNxHSdnIReOMBziDqjU",
+     "year": 2025
+    },
+    {
+     "photo": "4175002759447863",
+     "trip": "4pBHCIVtxu5cTGwXlUQb6A",
+     "year": 2025
+    }
+   ],
+   "surface": "road",
+   "type": "slab_concrete",
+   "street": "Avenida Calle 26"
+  },
+  {
+   "id": "1_4-c26-road7",
+   "way": 1013893182,
+   "side": "both",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "1194458255859393",
+     "trip": "mfJrNxHSdnIReOMBziDqjU",
+     "year": 2025
+    },
+    {
+     "photo": "4175002759447863",
+     "trip": "4pBHCIVtxu5cTGwXlUQb6A",
+     "year": 2025
+    }
+   ],
+   "surface": "road",
+   "type": "slab_concrete",
+   "street": "Avenida Calle 26"
+  },
+  {
+   "id": "1_4-c26-verge1",
+   "way": 889995787,
+   "side": "right",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "1194458255859393",
+     "trip": "mfJrNxHSdnIReOMBziDqjU",
+     "year": 2025
+    },
+    {
+     "photo": "4175002759447863",
+     "trip": "4pBHCIVtxu5cTGwXlUQb6A",
+     "year": 2025
+    }
+   ],
+   "type": "lawn",
+   "frontage": "garden",
+   "street": "Avenida Calle 26"
+  },
+  {
+   "id": "1_4-c26-verge2",
+   "way": 1013893182,
+   "side": "right",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "1194458255859393",
+     "trip": "mfJrNxHSdnIReOMBziDqjU",
+     "year": 2025
+    },
+    {
+     "photo": "4175002759447863",
+     "trip": "4pBHCIVtxu5cTGwXlUQb6A",
+     "year": 2025
+    }
+   ],
+   "type": "lawn",
+   "frontage": "garden",
+   "street": "Avenida Calle 26"
   }
  ],
  "signs": {
@@ -899,13 +1572,122 @@
       "year": 2017
      }
     ]
+   },
+   {
+    "kind": "pedestrians",
+    "x": 837.0,
+    "z": 2692.0,
+    "confidence": "confirmed",
+    "photos": [
+     {
+      "photo": "1525725448510899",
+      "trip": "1bKt89eM4ugPxjVqnN23Zd",
+      "year": 2025
+     },
+     {
+      "photo": "747824354935724",
+      "trip": "hwpKTFN3uI9m65gWdEClen",
+      "year": 2025
+     }
+    ]
    }
   ],
   "remove": [],
   "change": []
  },
  "objects": {
-  "add": [],
+  "add": [
+   {
+    "kind": "bollard_concrete",
+    "x": 720.6,
+    "z": 2836.4,
+    "confidence": "confirmed",
+    "photos": [
+     {
+      "photo": "1347904210136958",
+      "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+      "year": 2025
+     },
+     {
+      "photo": "292224876244126",
+      "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
+      "year": 2021
+     }
+    ]
+   },
+   {
+    "kind": "bollard_concrete",
+    "x": 718.1,
+    "z": 2839.5,
+    "confidence": "confirmed",
+    "photos": [
+     {
+      "photo": "1347904210136958",
+      "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+      "year": 2025
+     },
+     {
+      "photo": "292224876244126",
+      "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
+      "year": 2021
+     }
+    ]
+   },
+   {
+    "kind": "bollard_concrete",
+    "x": 715.5,
+    "z": 2842.5,
+    "confidence": "confirmed",
+    "photos": [
+     {
+      "photo": "1347904210136958",
+      "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+      "year": 2025
+     },
+     {
+      "photo": "292224876244126",
+      "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
+      "year": 2021
+     }
+    ]
+   },
+   {
+    "kind": "bollard_concrete",
+    "x": 683.7,
+    "z": 2881.1,
+    "confidence": "confirmed",
+    "photos": [
+     {
+      "photo": "237576445140570",
+      "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
+      "year": 2021
+     },
+     {
+      "photo": "764033523358036",
+      "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+      "year": 2025
+     }
+    ]
+   },
+   {
+    "kind": "bollard_concrete",
+    "x": 681.1,
+    "z": 2884.2,
+    "confidence": "confirmed",
+    "photos": [
+     {
+      "photo": "237576445140570",
+      "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
+      "year": 2021
+     },
+     {
+      "photo": "764033523358036",
+      "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+      "year": 2025
+     }
+    ]
+   }
+  ],
   "remove": [],
   "change": []
  },
@@ -937,47 +1719,104 @@
     "1809089666394556",
     "470715304038734"
    ]
+  },
+  {
+   "x": 842,
+   "z": 2692,
+   "what": "TransMilenio station entrance kiosk and tall station totem on the plaza corner; not expressible",
+   "photos": [
+    "1525725448510899",
+    "747824354935724"
+   ]
+  },
+  {
+   "x": 716,
+   "z": 2840,
+   "what": "Carrera 13 has a red-edged cycle lane and yellow school-crossing pictograms on the asphalt; not expressible",
+   "photos": [
+    "1347904210136958",
+    "713878407852909"
+   ]
+  },
+  {
+   "x": 1100,
+   "z": 2870,
+   "what": "Calle 26 median is a grass strip with yellow separator kerbs between concrete carriageways",
+   "photos": [
+    "1194458255859393",
+    "4175002759447863"
+   ]
   }
  ],
- "requests": [],
+ "requests": [
+  "paving type for Carrera 13: brick kerb edge, 1 m exposed-aggregate concrete band holding the bollards, then red clay brick to the fronts (photos 237576445140570, 764033523358036)"
+ ],
  "photosRead": [
+  "1052014973573433",
+  "1077048741269922",
   "1086184503365222",
   "1089433334800280",
   "1134406208446987",
+  "1144167157881058",
+  "1145717375897911",
   "1151078043664904",
   "1153964233528966",
   "1154105056859620",
+  "1156232859767885",
+  "1183042457040656",
   "1190543548045393",
   "1194458255859393",
   "1228302912465003",
   "1233125168579375",
   "1273606649778453",
+  "1307688990626540",
   "1313200940490096",
+  "1347904210136958",
+  "1364948117254262",
   "1365631465072216",
   "1384260839945171",
   "1385459139864573",
   "1388851389338539",
+  "1480164546533827",
   "1484036892864404",
+  "149225007167891",
   "1493960551856051",
+  "1504173641247871",
+  "1525725448510899",
   "1537091020753620",
+  "1552810625754406",
+  "1553350049132049",
+  "1562799798179935",
   "1621117251411446",
+  "1720023088532063",
   "1731885564175576",
   "1745266119483504",
   "1747779986000857",
+  "1752164708760414",
+  "1778085812902476",
   "1794340995292185",
   "1809089666394556",
   "182262667099844",
   "1847704369963544",
+  "1869655470614075",
   "1955754691882462",
   "2006907080055282",
+  "2026466961449601",
   "2045077669666242",
   "2048283985907362",
   "210651713979679",
   "224690982341033",
   "2271301526669881",
+  "237576445140570",
   "25032999243023169",
   "25281622504769179",
+  "25774280088845409",
+  "2642334032769370",
+  "2752733751602358",
+  "287621959673224",
+  "292224876244126",
   "3074164806077233",
+  "3087884438048109",
   "309155004057149",
   "315906743484438",
   "3736470949818483",
@@ -985,21 +1824,29 @@
   "4175002759447863",
   "470715304038734",
   "511710549867767",
+  "682626351128976",
   "695132673310199",
   "699816833132226",
   "705427031920031",
+  "713878407852909",
+  "747824354935724",
   "755346754189228",
+  "764033523358036",
   "771283032580098",
   "785912561013634",
   "797899736203623",
   "799459346238638",
   "804999208808806",
   "812865511104007",
+  "820800530923205",
+  "829305829547915",
+  "831682586051644",
   "835760338859247",
   "836293722302138",
   "837730629168450",
   "858158644768999",
   "908677703120025",
+  "918407475708389",
   "968457177318850",
   "972060480266796",
   "996932797378597"
