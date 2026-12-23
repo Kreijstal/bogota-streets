@@ -1,0 +1,1007 @@
+{
+ "area": "tile 1_4: Avenida Carrera 10, Avenida Calle 26, Avenida Carrera 13",
+ "lots": {
+  "003102001004": {
+   "finish": "panel",
+   "colour": "#a87a72",
+   "street": "#8a6448",
+   "metal": "#9a9c9c",
+   "shops": true,
+   "kind": "tower",
+   "note": "pink-red window bays in grey-beige frame; brown marble street storey with shutters",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "755346754189228",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    },
+    {
+     "photo": "2048283985907362",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    },
+    {
+     "photo": "1385459139864573",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    }
+   ]
+  },
+  "003102001003": {
+   "finish": "panel",
+   "colour": "#bd8c58",
+   "note": "ocher-orange horizontal bands",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2045077669666242",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "1154105056859620",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    }
+   ]
+  },
+  "003102001002": {
+   "finish": "panel",
+   "colour": "#8f8a7c",
+   "street": "#2c2a28",
+   "shops": true,
+   "kind": "mixed",
+   "note": "grey concrete frame, dark glazing, dark shopfronts",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1747779986000857",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    },
+    {
+     "photo": "1154105056859620",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    },
+    {
+     "photo": "1365631465072216",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    }
+   ]
+  },
+  "003102002010": {
+   "finish": "glass",
+   "colour": "#3b3331",
+   "street": "#4a4a4a",
+   "shops": true,
+   "note": "dark bronze curtain wall, painted shutters",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2045077669666242",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "25032999243023169",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "972060480266796",
+     "trip": "o9hKKAtyPV_6LkZ20Y8nqg",
+     "year": 2017
+    }
+   ]
+  },
+  "003102002009": {
+   "finish": "glass",
+   "colour": "#d6d7d4",
+   "trim": "#b8262e",
+   "note": "white frame, ribbon windows, red top storey",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "25032999243023169",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "972060480266796",
+     "trip": "o9hKKAtyPV_6LkZ20Y8nqg",
+     "year": 2017
+    },
+    {
+     "photo": "182262667099844",
+     "trip": "o9hKKAtyPV_6LkZ20Y8nqg",
+     "year": 2017
+    }
+   ]
+  },
+  "003102002008": {
+   "finish": "panel",
+   "colour": "#b59c72",
+   "street": "#a8262b",
+   "shops": true,
+   "note": "beige bands and dark windows; red street storey",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "25032999243023169",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "182262667099844",
+     "trip": "o9hKKAtyPV_6LkZ20Y8nqg",
+     "year": 2017
+    },
+    {
+     "photo": "1228302912465003",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    }
+   ]
+  },
+  "003102002007": {
+   "finish": "glass",
+   "colour": "#414855",
+   "street": "#38383a",
+   "trim": "#c8842e",
+   "shops": true,
+   "note": "dark tower with blue vertical strips, orange band over shops",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "3767641880038273",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "1089433334800280",
+     "trip": "o9hKKAtyPV_6LkZ20Y8nqg",
+     "year": 2017
+    },
+    {
+     "photo": "2271301526669881",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    }
+   ]
+  },
+  "003102003013": {
+   "finish": "plaster",
+   "colour": "#bcab8c",
+   "trim": "#8e5444",
+   "shops": true,
+   "kind": "mixed",
+   "note": "beige corner block with brick end bays",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1153964233528966",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "1089433334800280",
+     "trip": "o9hKKAtyPV_6LkZ20Y8nqg",
+     "year": 2017
+    }
+   ]
+  },
+  "003102003006": {
+   "finish": "plaster",
+   "colour": "#cfc4aa",
+   "trim": "#3c3b40",
+   "shops": true,
+   "kind": "mixed",
+   "note": "cream, dark mansard top floor",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "3074164806077233",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "210651713979679",
+     "trip": "o9hKKAtyPV_6LkZ20Y8nqg",
+     "year": 2017
+    }
+   ]
+  },
+  "003102004006": {
+   "finish": "plaster",
+   "colour": "#97c2b4",
+   "trim": "#a8443a",
+   "shops": true,
+   "kind": "mixed",
+   "note": "pale green with red (brighter green in 2017)",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "3074164806077233",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "210651713979679",
+     "trip": "o9hKKAtyPV_6LkZ20Y8nqg",
+     "year": 2017
+    }
+   ]
+  },
+  "003102004017": {
+   "finish": "brick",
+   "colour": "#9c5445",
+   "shops": true,
+   "kind": "mixed",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1809089666394556",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "470715304038734",
+     "trip": "o9hKKAtyPV_6LkZ20Y8nqg",
+     "year": 2017
+    }
+   ]
+  },
+  "003102004005": {
+   "finish": "panel",
+   "colour": "#b39a74",
+   "shops": true,
+   "kind": "mixed",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1809089666394556",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "470715304038734",
+     "trip": "o9hKKAtyPV_6LkZ20Y8nqg",
+     "year": 2017
+    }
+   ]
+  },
+  "003102004003": {
+   "finish": "glass",
+   "colour": "#3a4358",
+   "trim": "#2d52a0",
+   "shops": true,
+   "note": "dark glass with blue top band",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1809089666394556",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "470715304038734",
+     "trip": "o9hKKAtyPV_6LkZ20Y8nqg",
+     "year": 2017
+    },
+    {
+     "photo": "1313200940490096",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    }
+   ]
+  },
+  "003102005004": {
+   "finish": "panel",
+   "colour": "#bcad90",
+   "street": "#55524c",
+   "note": "beige concrete with horizontal slabs; street storey closed glazing covered in graffiti",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1313200940490096",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "1731885564175576",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    }
+   ]
+  },
+  "003101022002": {
+   "finish": "panel",
+   "colour": "#e6e6e2",
+   "trim": "#33343a",
+   "kind": "tower",
+   "note": "white horizontal bands, dark ribbon windows",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2048283985907362",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    },
+    {
+     "photo": "1745266119483504",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    },
+    {
+     "photo": "1134406208446987",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    }
+   ]
+  },
+  "003101022001": {
+   "finish": "panel",
+   "colour": "#b4bfae",
+   "trim": "#bfa985",
+   "street": "#d8d5cc",
+   "shops": true,
+   "note": "pale green bands with tan stone end walls, white street storey",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2048283985907362",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    },
+    {
+     "photo": "2045077669666242",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "1745266119483504",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    }
+   ]
+  },
+  "003101018027": {
+   "finish": "panel",
+   "colour": "#958b7a",
+   "note": "grey-beige concrete grid tower",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "25032999243023169",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "1190543548045393",
+     "trip": "Urv0C911bFR5kZllrHzO5Q",
+     "year": 2017
+    },
+    {
+     "photo": "1747779986000857",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    }
+   ]
+  },
+  "003101023009": {
+   "finish": "brick",
+   "colour": "#7f776c",
+   "metal": "#77797a",
+   "shops": 3,
+   "floors": 1,
+   "note": "single storey grey brick annex with shutters",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "25032999243023169",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "1190543548045393",
+     "trip": "Urv0C911bFR5kZllrHzO5Q",
+     "year": 2017
+    }
+   ]
+  },
+  "003101023005": {
+   "finish": "glass",
+   "colour": "#33363a",
+   "trim": "#cdbfa4",
+   "street": "#c6b89e",
+   "note": "black glazing in beige stone frame",
+   "confidence": "probable",
+   "photos": [
+    {
+     "photo": "25032999243023169",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "3767641880038273",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    }
+   ]
+  },
+  "003101023004": {
+   "finish": "panel",
+   "colour": "#b59c76",
+   "trim": "#804238",
+   "shops": true,
+   "note": "tan with red brick spandrels",
+   "confidence": "probable",
+   "photos": [
+    {
+     "photo": "3767641880038273",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "224690982341033",
+     "trip": "Urv0C911bFR5kZllrHzO5Q",
+     "year": 2017
+    }
+   ]
+  },
+  "003101024015": {
+   "finish": "panel",
+   "colour": "#b9bab8",
+   "trim": "#2a2a2c",
+   "shops": true,
+   "kind": "mixed",
+   "note": "grey-white with black window frames",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1153964233528966",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "224690982341033",
+     "trip": "Urv0C911bFR5kZllrHzO5Q",
+     "year": 2017
+    }
+   ]
+  },
+  "003101024006": {
+   "finish": "plaster",
+   "colour": "#ad2c30",
+   "street": "#2c2828",
+   "shops": true,
+   "kind": "mixed",
+   "note": "red with black glazing",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "3074164806077233",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "1273606649778453",
+     "trip": "ysLdQTMlDzqRPCkOtmYVg2",
+     "year": 2021
+    }
+   ]
+  },
+  "003101025009": {
+   "finish": "panel",
+   "colour": "#b4a07a",
+   "trim": "#86503e",
+   "shops": true,
+   "kind": "mixed",
+   "note": "curved tan corner block, brick pilasters, ribbon windows",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1809089666394556",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "996932797378597",
+     "trip": "Urv0C911bFR5kZllrHzO5Q",
+     "year": 2017
+    },
+    {
+     "photo": "1273606649778453",
+     "trip": "ysLdQTMlDzqRPCkOtmYVg2",
+     "year": 2021
+    },
+    {
+     "photo": "309155004057149",
+     "trip": "G6tbERFxJ3BGFtpu9DQMyg",
+     "year": 2019
+    }
+   ]
+  },
+  "003101025005": {
+   "finish": "panel",
+   "colour": "#d8d3c6",
+   "trim": "#b4484c",
+   "shops": true,
+   "kind": "mixed",
+   "note": "rounded white balconies in red frame",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1313200940490096",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "1731885564175576",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    }
+   ]
+  },
+  "003102016001": {
+   "finish": "plaster",
+   "colour": "#ddd0a6",
+   "trim": "#8c4638",
+   "note": "cream institutional block with red-brown bands",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "511710549867767",
+     "trip": "_Asv23lpSAzkSp93iAOJbg",
+     "year": 2017
+    },
+    {
+     "photo": "1537091020753620",
+     "trip": "mfJrNxHSdnIReOMBziDqjU",
+     "year": 2025
+    }
+   ]
+  },
+  "008107006001": {
+   "finish": "brick",
+   "colour": "#a45440",
+   "street": "#a0603f",
+   "note": "red brick tower; brick and beige stone ground floor, barred windows",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1388851389338539",
+     "trip": "1bKt89eM4ugPxjVqnN23Zd",
+     "year": 2025
+    },
+    {
+     "photo": "771283032580098",
+     "trip": "Xy5jdLMPuwGK0mWiF3oCJI",
+     "year": 2025
+    },
+    {
+     "photo": "1794340995292185",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    },
+    {
+     "photo": "1484036892864404",
+     "trip": "4pBHCIVtxu5cTGwXlUQb6A",
+     "year": 2025
+    }
+   ]
+  }
+ },
+ "sections": [
+  {
+   "id": "1_4-c10-nw-a",
+   "way": 910133015,
+   "side": "right",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "755346754189228",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    },
+    {
+     "photo": "2045077669666242",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    }
+   ],
+   "type": "avenue_two_strip",
+   "frontage": "paved",
+   "street": "Avenida Carrera 10"
+  },
+  {
+   "id": "1_4-c10-nw-b",
+   "way": 88893264,
+   "side": "right",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "25032999243023169",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "1190543548045393",
+     "trip": "Urv0C911bFR5kZllrHzO5Q",
+     "year": 2017
+    },
+    {
+     "photo": "2045077669666242",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    }
+   ],
+   "type": "avenue_two_strip",
+   "frontage": "paved",
+   "street": "Avenida Carrera 10"
+  },
+  {
+   "id": "1_4-c10-nw-c",
+   "way": 1189846001,
+   "side": "right",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "3767641880038273",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "3074164806077233",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "224690982341033",
+     "trip": "Urv0C911bFR5kZllrHzO5Q",
+     "year": 2017
+    }
+   ],
+   "type": "avenue_two_strip",
+   "frontage": "paved",
+   "street": "Avenida Carrera 10"
+  },
+  {
+   "id": "1_4-c10-nw-d",
+   "way": 1176614369,
+   "side": "right",
+   "from": 0,
+   "to": 165,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "1809089666394556",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "1621117251411446",
+     "trip": "Urv0C911bFR5kZllrHzO5Q",
+     "year": 2017
+    },
+    {
+     "photo": "1313200940490096",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    }
+   ],
+   "type": "avenue_two_strip",
+   "frontage": "paved",
+   "street": "Avenida Carrera 10"
+  },
+  {
+   "id": "1_4-c10-se-a",
+   "way": 1178595250,
+   "side": "right",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "1365631465072216",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    },
+    {
+     "photo": "1154105056859620",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    }
+   ],
+   "type": "avenue_two_strip",
+   "frontage": "paved",
+   "street": "Avenida Carrera 10"
+  },
+  {
+   "id": "1_4-c10-se-b",
+   "way": 88877342,
+   "side": "right",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "799459346238638",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    },
+    {
+     "photo": "968457177318850",
+     "trip": "FaVn4OjOfq9z_r1Yd7GlZQ",
+     "year": 2019
+    },
+    {
+     "photo": "1228302912465003",
+     "trip": "JGASVo489zwOfuIU7v1pLh",
+     "year": 2025
+    }
+   ],
+   "type": "avenue_two_strip",
+   "frontage": "paved",
+   "street": "Avenida Carrera 10"
+  },
+  {
+   "id": "1_4-c10-road1",
+   "way": 1189846001,
+   "side": "both",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "1153964233528966",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "3074164806077233",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "210651713979679",
+     "trip": "o9hKKAtyPV_6LkZ20Y8nqg",
+     "year": 2017
+    }
+   ],
+   "surface": "road",
+   "type": "slab_concrete",
+   "street": "Avenida Carrera 10"
+  },
+  {
+   "id": "1_4-c10-road2",
+   "way": 1176614369,
+   "side": "both",
+   "from": 0,
+   "to": 165,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "1809089666394556",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "210651713979679",
+     "trip": "o9hKKAtyPV_6LkZ20Y8nqg",
+     "year": 2017
+    },
+    {
+     "photo": "1313200940490096",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    }
+   ],
+   "surface": "road",
+   "type": "slab_concrete",
+   "street": "Avenida Carrera 10"
+  },
+  {
+   "id": "1_4-c10-road3",
+   "way": 88893264,
+   "side": "both",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "1747779986000857",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    },
+    {
+     "photo": "972060480266796",
+     "trip": "o9hKKAtyPV_6LkZ20Y8nqg",
+     "year": 2017
+    }
+   ],
+   "surface": "road",
+   "type": "slab_concrete",
+   "street": "Avenida Carrera 10"
+  },
+  {
+   "id": "1_4-c10-road4",
+   "way": 910133015,
+   "side": "both",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "2045077669666242",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "1747779986000857",
+     "trip": "hwpKTFN3uI9m65gWdEClen",
+     "year": 2025
+    }
+   ],
+   "surface": "road",
+   "type": "slab_concrete",
+   "street": "Avenida Carrera 10"
+  },
+  {
+   "id": "1_4-c10-road5",
+   "way": 88877342,
+   "side": "both",
+   "from": 0,
+   "to": null,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "695132673310199",
+     "trip": "irwF7PGzefToZqKB9gxvsp",
+     "year": 2025
+    },
+    {
+     "photo": "182262667099844",
+     "trip": "o9hKKAtyPV_6LkZ20Y8nqg",
+     "year": 2017
+    }
+   ],
+   "surface": "road",
+   "type": "slab_concrete",
+   "street": "Avenida Carrera 10"
+  }
+ ],
+ "signs": {
+  "add": [
+   {
+    "kind": "bus_stop",
+    "x": 829.0,
+    "z": 2897.0,
+    "confidence": "confirmed",
+    "photos": [
+     {
+      "photo": "25032999243023169",
+      "trip": "irwF7PGzefToZqKB9gxvsp",
+      "year": 2025
+     },
+     {
+      "photo": "1190543548045393",
+      "trip": "Urv0C911bFR5kZllrHzO5Q",
+      "year": 2017
+     }
+    ]
+   }
+  ],
+  "remove": [],
+  "change": []
+ },
+ "objects": {
+  "add": [],
+  "remove": [],
+  "change": []
+ },
+ "problems": [
+  {
+   "x": 850,
+   "z": 2870,
+   "what": "Carrera 10 has TransMilenio lanes in the middle with tan slat fences on both sides and enclosed stations; not expressible here",
+   "photos": [
+    "2045077669666242",
+    "25032999243023169"
+   ]
+  },
+  {
+   "x": 920,
+   "z": 2700,
+   "what": "Avenida Calle 26 runs sunken under several bridges between retaining walls covered in murals, with no building fronts at road level",
+   "photos": [
+    "1484036892864404",
+    "2006907080055282",
+    "1955754691882462"
+   ]
+  },
+  {
+   "x": 716,
+   "z": 3105,
+   "what": "pink-red paver island with trees beside Carrera 10 between Calle 23 and Calle 24",
+   "photos": [
+    "1809089666394556",
+    "470715304038734"
+   ]
+  }
+ ],
+ "requests": [],
+ "photosRead": [
+  "1086184503365222",
+  "1089433334800280",
+  "1134406208446987",
+  "1151078043664904",
+  "1153964233528966",
+  "1154105056859620",
+  "1190543548045393",
+  "1194458255859393",
+  "1228302912465003",
+  "1233125168579375",
+  "1273606649778453",
+  "1313200940490096",
+  "1365631465072216",
+  "1384260839945171",
+  "1385459139864573",
+  "1388851389338539",
+  "1484036892864404",
+  "1493960551856051",
+  "1537091020753620",
+  "1621117251411446",
+  "1731885564175576",
+  "1745266119483504",
+  "1747779986000857",
+  "1794340995292185",
+  "1809089666394556",
+  "182262667099844",
+  "1847704369963544",
+  "1955754691882462",
+  "2006907080055282",
+  "2045077669666242",
+  "2048283985907362",
+  "210651713979679",
+  "224690982341033",
+  "2271301526669881",
+  "25032999243023169",
+  "25281622504769179",
+  "3074164806077233",
+  "309155004057149",
+  "315906743484438",
+  "3736470949818483",
+  "3767641880038273",
+  "4175002759447863",
+  "470715304038734",
+  "511710549867767",
+  "695132673310199",
+  "699816833132226",
+  "705427031920031",
+  "755346754189228",
+  "771283032580098",
+  "785912561013634",
+  "797899736203623",
+  "799459346238638",
+  "804999208808806",
+  "812865511104007",
+  "835760338859247",
+  "836293722302138",
+  "837730629168450",
+  "858158644768999",
+  "908677703120025",
+  "968457177318850",
+  "972060480266796",
+  "996932797378597"
+ ]
+}
