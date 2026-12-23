@@ -103,7 +103,7 @@
    ]
   },
   "004203015001": {
-   "floors": 6,
+   "floors": 5,
    "kind": "mixed",
    "finish": "glass",
    "colour": "#86bdb8",
@@ -410,7 +410,8 @@
      "trip": "VZepTAqvbKswmrnh0xlcia",
      "year": 2026
     }
-   ]
+   ],
+   "floors": 4
   },
   "004209002001": {
    "floors": 5,
@@ -613,7 +614,8 @@
      "trip": "BD6vfzGnQmFL3MhNVCiska",
      "year": 2025
     }
-   ]
+   ],
+   "street": "#26282a"
   },
   "004107058009": {
    "floors": 3,
@@ -870,7 +872,7 @@
    ]
   },
   "002107032010": {
-   "floors": 5,
+   "floors": 4,
    "finish": "plaster",
    "colour": "#a89c7e",
    "street": "#4a3f36",
@@ -925,7 +927,8 @@
      "trip": "WSdyKb36g8xmMpNFTf1n5L",
      "year": 2022
     }
-   ]
+   ],
+   "floors": 3
   },
   "002107032013": {
    "finish": "brick",
@@ -1155,7 +1158,7 @@
    "side": "right",
    "from": 0,
    "to": 117,
-   "type": "clay_banded",
+   "type": "avenue_two_strip",
    "confidence": "confirmed",
    "evidence": [
     {
@@ -1182,11 +1185,16 @@
      "photo": "1397290565238357",
      "trip": "IBS8MmUXEgRA7tk12VeQPY",
      "year": 2025
+    },
+    {
+     "photo": "4087633394880581",
+     "trip": "jCUT2uGtmHsDFdb6Z5oA9Y",
+     "year": 2025
     }
    ],
    "frontage": "paved",
    "street": "Avenida Carrera 30, southeast side",
-   "note": "red clay brick separator strip between carriageway and cycle lane"
+   "note": "red clay brick separator at the kerb (alternating with dark grey block panels), then grey cycle lane and grey footway"
   },
   {
    "id": "-5_6-se30-b",
@@ -1194,7 +1202,7 @@
    "side": "right",
    "from": 0,
    "to": 196.8,
-   "type": "clay_banded",
+   "type": "avenue_two_strip",
    "confidence": "confirmed",
    "evidence": [
     {
@@ -1221,9 +1229,15 @@
      "photo": "1397290565238357",
      "trip": "IBS8MmUXEgRA7tk12VeQPY",
      "year": 2025
+    },
+    {
+     "photo": "4087633394880581",
+     "trip": "jCUT2uGtmHsDFdb6Z5oA9Y",
+     "year": 2025
     }
    ],
-   "frontage": "paved"
+   "frontage": "paved",
+   "note": "red clay brick separator at the kerb (alternating with dark grey block panels), then grey cycle lane and grey footway"
   },
   {
    "id": "-5_6-sefoot",
@@ -1231,35 +1245,21 @@
    "side": "both",
    "from": 16,
    "to": 200,
-   "type": "clay_banded",
+   "type": "neutral",
    "confidence": "confirmed",
    "evidence": [
     {
-     "photo": "1652397799479750",
-     "trip": "8xySf3d1bn9GM0JsKiluQU",
-     "year": 2025
-    },
-    {
-     "photo": "2199295003913687",
-     "trip": "rxDkt8TbXQw9E1AWHe4oB3",
-     "year": 2025
-    },
-    {
-     "photo": "1530949358326693",
-     "trip": "0wFmNi3KVygobsWLQhetED",
-     "year": 2025
-    },
-    {
-     "photo": "894536049663865",
+     "photo": "2752219505109571",
      "trip": "BD6vfzGnQmFL3MhNVCiska",
      "year": 2025
     },
     {
-     "photo": "1397290565238357",
-     "trip": "IBS8MmUXEgRA7tk12VeQPY",
+     "photo": "3026518160889532",
+     "trip": "jCUT2uGtmHsDFdb6Z5oA9Y",
      "year": 2025
     }
-   ]
+   ],
+   "note": "grey concrete footway along the fences"
   },
   {
    "id": "-5_6-nwroad-a",
@@ -1659,7 +1659,8 @@
  "requests": [
   "sidewalk type with red clay kerb strip plus single transverse red bands in grey pavers (photos 953489960499392, 2160035331202955)",
   "cycle lane surface beside a sidewalk (photo 1312599357546400)",
-  "bus stop flag sign with red panels (photos 1345612164071610, 953489960499392)"
+  "bus stop flag sign with red panels (photos 1345612164071610, 953489960499392)",
+  "southeast side of Carrera 30: separator of alternating red clay and dark grey block panels between carriageway and cycle lane (photos 4087633394880581, 2752219505109571)"
  ],
  "photosRead": [
   "1015179597435423",
@@ -1744,6 +1745,8 @@
   "2767945240226122",
   "2893161607540429",
   "298700888817818",
+  "3026518160889532",
+  "4087633394880581",
   "421130895721349",
   "4216474375348806",
   "4239016449695737",
