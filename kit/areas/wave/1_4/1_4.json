@@ -6,7 +6,7 @@
    "colour": "#a87a72",
    "street": "#8a6448",
    "metal": "#9a9c9c",
-   "shops": true,
+   "shops": 3,
    "kind": "tower",
    "note": "pink-red window bays in grey-beige frame; brown marble street storey with shutters",
    "confidence": "confirmed",
@@ -636,9 +636,9 @@
   },
   "003101010029": {
    "finish": "plaster",
-   "colour": "#34302a",
+   "colour": "#c98a2a",
    "shops": true,
-   "note": "one-storey row of food stalls under dark awnings",
+   "note": "one-storey food stalls, yellow to red fronts, dark awnings",
    "confidence": "confirmed",
    "photos": [
     {
@@ -656,7 +656,8 @@
      "trip": "hwpKTFN3uI9m65gWdEClen",
      "year": 2025
     }
-   ]
+   ],
+   "trim": "#34302a"
   },
   "003101010027": {
    "finish": "brick",
@@ -805,59 +806,19 @@
   },
   "003101012022": {
    "finish": "plaster",
-   "colour": "#40749f",
-   "blank": true,
-   "note": "painted mural wall with one door, rainbow and blue",
+   "colour": "#cbbfa6",
+   "trim": "#8a9478",
+   "floors": 2,
+   "note": "cream stone historic building with arched doors",
    "confidence": "confirmed",
    "photos": [
     {
-     "photo": "292224876244126",
-     "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
-     "year": 2021
+     "photo": "216390349993490",
+     "trip": "JwQt4tU60-1fNglEvfbAuA",
+     "year": 2017
     },
     {
      "photo": "1347904210136958",
-     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
-     "year": 2025
-    }
-   ]
-  },
-  "003101012027": {
-   "finish": "plaster",
-   "colour": "#9c333c",
-   "street": "#b8303a",
-   "metal": "#d8a820",
-   "shops": true,
-   "note": "dark red with yellow and dark shutters",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "237576445140570",
-     "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
-     "year": 2021
-    },
-    {
-     "photo": "764033523358036",
-     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
-     "year": 2025
-    }
-   ]
-  },
-  "003101012026": {
-   "finish": "plaster",
-   "colour": "#d6a83c",
-   "street": "#2a3a80",
-   "trim": "#e8e4da",
-   "note": "yellow with white-framed arched windows, blue base",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "237576445140570",
-     "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
-     "year": 2021
-    },
-    {
-     "photo": "764033523358036",
      "trip": "mhS3c8tkH7J6KvIg1RVCFi",
      "year": 2025
     }
@@ -881,7 +842,8 @@
      "trip": "mhS3c8tkH7J6KvIg1RVCFi",
      "year": 2025
     }
-   ]
+   ],
+   "floors": 2
   },
   "003101018015": {
    "finish": "plaster",
@@ -897,6 +859,105 @@
     },
     {
      "photo": "1347904210136958",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    }
+   ]
+  },
+  "003101012023": {
+   "finish": "plaster",
+   "colour": "#40749f",
+   "blank": true,
+   "floors": 1,
+   "note": "painted mural wall with one door, rainbow and blue",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "216390349993490",
+     "trip": "JwQt4tU60-1fNglEvfbAuA",
+     "year": 2017
+    },
+    {
+     "photo": "292224876244126",
+     "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
+     "year": 2021
+    },
+    {
+     "photo": "1347904210136958",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    }
+   ]
+  },
+  "003101012026": {
+   "finish": "panel",
+   "colour": "#d4d3cd",
+   "note": "pale grey-white glazed building, closed graffitied street storey",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "515773353120379",
+     "trip": "f-PVL9ZD7iAMkMAoODaX9Q",
+     "year": 2019
+    },
+    {
+     "photo": "900621000589422",
+     "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
+     "year": 2021
+    }
+   ]
+  },
+  "003101012027": {
+   "finish": "plaster",
+   "colour": "#d6a83c",
+   "street": "#2a3a80",
+   "trim": "#e8e4da",
+   "note": "yellow with white-framed arched windows, blue base",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "900621000589422",
+     "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
+     "year": 2021
+    },
+    {
+     "photo": "835203540406817",
+     "trip": "f-PVL9ZD7iAMkMAoODaX9Q",
+     "year": 2019
+    },
+    {
+     "photo": "237576445140570",
+     "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
+     "year": 2021
+    },
+    {
+     "photo": "764033523358036",
+     "trip": "mhS3c8tkH7J6KvIg1RVCFi",
+     "year": 2025
+    }
+   ]
+  },
+  "003101012028": {
+   "finish": "plaster",
+   "colour": "#9c333c",
+   "street": "#b8303a",
+   "metal": "#d8a820",
+   "shops": true,
+   "note": "dark red with yellow and dark shutters",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "904287273672055",
+     "trip": "f-PVL9ZD7iAMkMAoODaX9Q",
+     "year": 2019
+    },
+    {
+     "photo": "237576445140570",
+     "trip": "yslOZT6xhdn2j0Fo1vMtKJ",
+     "year": 2021
+    },
+    {
+     "photo": "764033523358036",
      "trip": "mhS3c8tkH7J6KvIg1RVCFi",
      "year": 2025
     }
@@ -1572,24 +1633,6 @@
       "year": 2017
      }
     ]
-   },
-   {
-    "kind": "pedestrians",
-    "x": 837.0,
-    "z": 2692.0,
-    "confidence": "confirmed",
-    "photos": [
-     {
-      "photo": "1525725448510899",
-      "trip": "1bKt89eM4ugPxjVqnN23Zd",
-      "year": 2025
-     },
-     {
-      "photo": "747824354935724",
-      "trip": "hwpKTFN3uI9m65gWdEClen",
-      "year": 2025
-     }
-    ]
    }
   ],
   "remove": [],
@@ -1599,8 +1642,8 @@
   "add": [
    {
     "kind": "bollard_concrete",
-    "x": 720.6,
-    "z": 2836.4,
+    "x": 715.1,
+    "z": 2843.1,
     "confidence": "confirmed",
     "photos": [
      {
@@ -1617,8 +1660,8 @@
    },
    {
     "kind": "bollard_concrete",
-    "x": 718.1,
-    "z": 2839.5,
+    "x": 712.6,
+    "z": 2846.2,
     "confidence": "confirmed",
     "photos": [
      {
@@ -1635,8 +1678,8 @@
    },
    {
     "kind": "bollard_concrete",
-    "x": 715.5,
-    "z": 2842.5,
+    "x": 710.0,
+    "z": 2849.2,
     "confidence": "confirmed",
     "photos": [
      {
@@ -1653,8 +1696,8 @@
    },
    {
     "kind": "bollard_concrete",
-    "x": 683.7,
-    "z": 2881.1,
+    "x": 678.2,
+    "z": 2887.8,
     "confidence": "confirmed",
     "photos": [
      {
@@ -1671,8 +1714,8 @@
    },
    {
     "kind": "bollard_concrete",
-    "x": 681.1,
-    "z": 2884.2,
+    "x": 675.6,
+    "z": 2890.9,
     "confidence": "confirmed",
     "photos": [
      {
@@ -1805,6 +1848,7 @@
   "2045077669666242",
   "2048283985907362",
   "210651713979679",
+  "216390349993490",
   "224690982341033",
   "2271301526669881",
   "237576445140570",
@@ -1824,6 +1868,8 @@
   "4175002759447863",
   "470715304038734",
   "511710549867767",
+  "515773353120379",
+  "552613852385991",
   "682626351128976",
   "695132673310199",
   "699816833132226",
@@ -1841,10 +1887,13 @@
   "820800530923205",
   "829305829547915",
   "831682586051644",
+  "835203540406817",
   "835760338859247",
   "836293722302138",
   "837730629168450",
   "858158644768999",
+  "900621000589422",
+  "904287273672055",
   "908677703120025",
   "918407475708389",
   "968457177318850",
