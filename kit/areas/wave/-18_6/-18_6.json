@@ -1,0 +1,620 @@
+{
+ "area": "tile -18_6: Avenida Calle 57R Sur, Avenida Calle 59 Sur, Calle 65 Sur",
+ "lots": {
+  "002428021007": {
+   "floors": 4,
+   "kind": "mixed",
+   "finish": "brick",
+   "colour": "#a8947c",
+   "shops": true,
+   "note": "tiled beige front, garage shop at street",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1811953283069731",
+     "trip": "PsF9Z7pTO0KHSk3IriWgAc",
+     "year": 2025
+    },
+    {
+     "photo": "865810295798138",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    }
+   ]
+  },
+  "002428021008": {
+   "floors": 4,
+   "kind": "mixed",
+   "finish": "brick",
+   "colour": "#a8947c",
+   "shops": true,
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1811953283069731",
+     "trip": "PsF9Z7pTO0KHSk3IriWgAc",
+     "year": 2025
+    },
+    {
+     "photo": "865810295798138",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    }
+   ]
+  },
+  "002428021009": {
+   "floors": 2,
+   "kind": "warehouse",
+   "finish": "plaster",
+   "colour": "#dcdcd8",
+   "street": "#dcdcd8",
+   "metal": "#a3232c",
+   "shops": false,
+   "note": "white tall shed, two red gates, red and blue stripes",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1811953283069731",
+     "trip": "PsF9Z7pTO0KHSk3IriWgAc",
+     "year": 2025
+    },
+    {
+     "photo": "865810295798138",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    }
+   ],
+   "raise": true
+  },
+  "002428021010": {
+   "floors": 3,
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#6e2b2c",
+   "shops": true,
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1811953283069731",
+     "trip": "PsF9Z7pTO0KHSk3IriWgAc",
+     "year": 2025
+    },
+    {
+     "photo": "865810295798138",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    }
+   ]
+  },
+  "002428021001": {
+   "floors": 3,
+   "kind": "mixed",
+   "finish": "brick",
+   "colour": "#9c5a44",
+   "metal": "#5c5c5e",
+   "shops": true,
+   "note": "red corrugated middle storey, bare brick top",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "31927029043609632",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    },
+    {
+     "photo": "1765977513999147",
+     "trip": "PsF9Z7pTO0KHSk3IriWgAc",
+     "year": 2025
+    },
+    {
+     "photo": "1239466061415925",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    }
+   ],
+   "raise": true
+  },
+  "002428021012": {
+   "floors": 2,
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#e6e6e2",
+   "street": "#e6e6e2",
+   "shops": true,
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "31927029043609632",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    },
+    {
+     "photo": "1765977513999147",
+     "trip": "PsF9Z7pTO0KHSk3IriWgAc",
+     "year": 2025
+    },
+    {
+     "photo": "1239466061415925",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    }
+   ],
+   "raise": true
+  },
+  "002428062002": {
+   "floors": 1,
+   "kind": "mixed",
+   "shops": true,
+   "note": "long one-storey row of workshops, each front another colour, murals",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1541225863968984",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    },
+    {
+     "photo": "1263950618822711",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    },
+    {
+     "photo": "1476997270121425",
+     "trip": "PsF9Z7pTO0KHSk3IriWgAc",
+     "year": 2025
+    },
+    {
+     "photo": "1500142761042892",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    },
+    {
+     "photo": "1404711204168401",
+     "trip": "PsF9Z7pTO0KHSk3IriWgAc",
+     "year": 2025
+    }
+   ]
+  },
+  "002428097032": {
+   "floors": 2,
+   "kind": "mixed",
+   "finish": "brick",
+   "colour": "#8c6450",
+   "shops": true,
+   "note": "bare brick covered in graffiti",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1967403550659271",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    },
+    {
+     "photo": "712536491591480",
+     "trip": "PsF9Z7pTO0KHSk3IriWgAc",
+     "year": 2025
+    }
+   ]
+  },
+  "002428097038": {
+   "floors": 2,
+   "kind": "warehouse",
+   "finish": "panel",
+   "colour": "#222224",
+   "street": "#222224",
+   "metal": "#b8902a",
+   "shops": false,
+   "note": "black painted shed, mural front, billboard on top, yellow barred gate",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "709557281516519",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    },
+    {
+     "photo": "1398108315209848",
+     "trip": "zSWaFfiYI3uClXLV8QPU0p",
+     "year": 2025
+    },
+    {
+     "photo": "1682097595775707",
+     "trip": "PsF9Z7pTO0KHSk3IriWgAc",
+     "year": 2025
+    }
+   ],
+   "raise": true
+  },
+  "002428097040": {
+   "floors": 2,
+   "kind": "warehouse",
+   "finish": "plaster",
+   "colour": "#a3a232",
+   "metal": "#3a3d38",
+   "shops": false,
+   "note": "olive yellow tall shed with graffiti",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "803870482544926",
+     "trip": "FBK3NstSWoJqPdcfbuViyx",
+     "year": 2025
+    },
+    {
+     "photo": "4176708992568363",
+     "trip": "zSWaFfiYI3uClXLV8QPU0p",
+     "year": 2025
+    },
+    {
+     "photo": "271622074972549",
+     "trip": "4i7rZUdPIjCe06mslbATpy",
+     "year": 2022
+    }
+   ],
+   "raise": true
+  },
+  "002428097041": {
+   "floors": 2,
+   "kind": "warehouse",
+   "finish": "plaster",
+   "colour": "#a3a232",
+   "metal": "#3a3d38",
+   "shops": false,
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "803870482544926",
+     "trip": "FBK3NstSWoJqPdcfbuViyx",
+     "year": 2025
+    },
+    {
+     "photo": "4176708992568363",
+     "trip": "zSWaFfiYI3uClXLV8QPU0p",
+     "year": 2025
+    },
+    {
+     "photo": "271622074972549",
+     "trip": "4i7rZUdPIjCe06mslbATpy",
+     "year": 2022
+    }
+   ],
+   "raise": true
+  },
+  "002428097042": {
+   "floors": 3,
+   "kind": "mixed",
+   "finish": "panel",
+   "colour": "#35503f",
+   "street": "#35503f",
+   "metal": "#2d6a4c",
+   "shops": false,
+   "note": "dark green tiled front, green doors",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "803870482544926",
+     "trip": "FBK3NstSWoJqPdcfbuViyx",
+     "year": 2025
+    },
+    {
+     "photo": "4176708992568363",
+     "trip": "zSWaFfiYI3uClXLV8QPU0p",
+     "year": 2025
+    },
+    {
+     "photo": "271622074972549",
+     "trip": "4i7rZUdPIjCe06mslbATpy",
+     "year": 2022
+    }
+   ]
+  },
+  "002428097044": {
+   "floors": 4,
+   "kind": "apartment",
+   "finish": "glass",
+   "colour": "#4e4a46",
+   "street": "#c4c4c0",
+   "shops": false,
+   "note": "commercial block, dark vertical louvres over grey ground floor, yellow entrance",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1329089678760251",
+     "trip": "FBK3NstSWoJqPdcfbuViyx",
+     "year": 2025
+    },
+    {
+     "photo": "1491722178549050",
+     "trip": "zSWaFfiYI3uClXLV8QPU0p",
+     "year": 2025
+    },
+    {
+     "photo": "333018878761454",
+     "trip": "4i7rZUdPIjCe06mslbATpy",
+     "year": 2022
+    }
+   ],
+   "raise": true
+  },
+  "002428097043": {
+   "floors": 2,
+   "kind": "mixed",
+   "finish": "brick",
+   "colour": "#8a4a3a",
+   "shops": true,
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1329089678760251",
+     "trip": "FBK3NstSWoJqPdcfbuViyx",
+     "year": 2025
+    },
+    {
+     "photo": "1491722178549050",
+     "trip": "zSWaFfiYI3uClXLV8QPU0p",
+     "year": 2025
+    },
+    {
+     "photo": "333018878761454",
+     "trip": "4i7rZUdPIjCe06mslbATpy",
+     "year": 2022
+    }
+   ]
+  },
+  "002428099005": {
+   "floors": 2,
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#6b5a86",
+   "note": "mural painted front",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1932294007931247",
+     "trip": "BITanPNSqKc4yziObdwFJQ",
+     "year": 2026
+    },
+    {
+     "photo": "1545707933073084",
+     "trip": "XvfUa7squr6GiWjbTgkxpB",
+     "year": 2025
+    },
+    {
+     "photo": "1270780278141688",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    }
+   ]
+  },
+  "002428049004": {
+   "floors": 2,
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#2e4a9e",
+   "shops": true,
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1932294007931247",
+     "trip": "BITanPNSqKc4yziObdwFJQ",
+     "year": 2026
+    },
+    {
+     "photo": "1545707933073084",
+     "trip": "XvfUa7squr6GiWjbTgkxpB",
+     "year": 2025
+    },
+    {
+     "photo": "1270780278141688",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    }
+   ]
+  },
+  "002428049003": {
+   "floors": 4,
+   "kind": "mixed",
+   "finish": "glass",
+   "colour": "#2c2c30",
+   "shops": true,
+   "note": "black front with large glazed bay above the shop",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2662913354160692",
+     "trip": "BITanPNSqKc4yziObdwFJQ",
+     "year": 2026
+    },
+    {
+     "photo": "1931306691129207",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    },
+    {
+     "photo": "1201524381924382",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    }
+   ]
+  },
+  "002428049002": {
+   "floors": 4,
+   "kind": "mixed",
+   "finish": "panel",
+   "colour": "#8b847c",
+   "shops": true,
+   "note": "grey-brown stone tile cladding",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2662913354160692",
+     "trip": "BITanPNSqKc4yziObdwFJQ",
+     "year": 2026
+    },
+    {
+     "photo": "1931306691129207",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    },
+    {
+     "photo": "1201524381924382",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    }
+   ]
+  },
+  "002428049001": {
+   "floors": 4,
+   "kind": "mixed",
+   "finish": "panel",
+   "colour": "#8b847c",
+   "shops": true,
+   "note": "grey-brown stone tile cladding",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2662913354160692",
+     "trip": "BITanPNSqKc4yziObdwFJQ",
+     "year": 2026
+    },
+    {
+     "photo": "1931306691129207",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    },
+    {
+     "photo": "1201524381924382",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    }
+   ]
+  },
+  "002428045004": {
+   "floors": 3,
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#dadad6",
+   "shops": true,
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1777916262891061",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    },
+    {
+     "photo": "2238747976605615",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    }
+   ]
+  },
+  "002428045003": {
+   "floors": 3,
+   "kind": "mixed",
+   "finish": "brick",
+   "colour": "#8e4638",
+   "shops": true,
+   "note": "red brick with white bands",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1777916262891061",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    },
+    {
+     "photo": "2238747976605615",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    }
+   ]
+  },
+  "002428572001001": {
+   "floors": 1,
+   "kind": "house",
+   "finish": "plaster",
+   "colour": "#d9a41e",
+   "street": "#d9a41e",
+   "trim": "#a32a28",
+   "metal": "#a32a28",
+   "shops": false,
+   "note": "yellow single storey house, clay tile roof, red doors, graffiti",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1889069535042189",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    },
+    {
+     "photo": "2800150960180025",
+     "trip": "XvfUa7squr6GiWjbTgkxpB",
+     "year": 2025
+    }
+   ]
+  }
+ },
+ "sections": [
+  {
+   "id": "-18_6-57R-south",
+   "way": "813208127",
+   "side": "right",
+   "from": 70,
+   "to": 475,
+   "type": "avenue_two_strip",
+   "frontage": "paved",
+   "guide": true,
+   "guideOffsetM": 1.6,
+   "street": "Avenida Calle 57R Sur",
+   "note": "red brick pavers at kerb, grey pavers behind with tactile strip and red cross bands",
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "1541225863968984",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    },
+    {
+     "photo": "1263950618822711",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    },
+    {
+     "photo": "1476997270121425",
+     "trip": "PsF9Z7pTO0KHSk3IriWgAc",
+     "year": 2025
+    },
+    {
+     "photo": "333018878761454",
+     "trip": "4i7rZUdPIjCe06mslbATpy",
+     "year": 2022
+    }
+   ]
+  }
+ ],
+ "signs": {
+  "add": [],
+  "remove": [],
+  "change": []
+ },
+ "objects": {
+  "add": [],
+  "remove": [],
+  "change": []
+ },
+ "problems": [
+  {
+   "x": -11305,
+   "z": 4460,
+   "what": "lot 002428097039 is a filling station (open forecourt, canopies, small grey two-storey office); the model draws it as a building; photos 803381342537602 1280667150100541"
+  },
+  {
+   "x": -11215,
+   "z": 4466,
+   "what": "footbridge over the avenue near x -11150 and the covered walkway fence are not modelled by this data; photos 2162348534296926 964239264204343"
+  }
+ ],
+ "requests": [],
+ "photosRead": []
+}
