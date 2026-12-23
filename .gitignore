@@ -8,3 +8,8 @@ photos/
 *.jpg
 *.glb
 *.glb.gz
+kit/pwenv
+kit/parts/shopfronts/triangles.json
+*.gpkg
+*.parquet
+*.json.gz
