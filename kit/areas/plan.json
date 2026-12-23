@@ -1,0 +1,46 @@
+{
+ "-16_7": [
+  {
+   "street": "Avenida Calle 57R Sur",
+   "kind": "trunk",
+   "length": 1260,
+   "photos": 5078,
+   "since2021": 5007,
+   "trips": 73,
+   "bounds": [
+    -10235,
+    4485,
+    -9605,
+    4554
+   ]
+  },
+  {
+   "street": "Carrera 72",
+   "kind": "tertiary",
+   "length": 561,
+   "photos": 464,
+   "since2021": 464,
+   "trips": 19,
+   "bounds": [
+    -9767,
+    4554,
+    -9762,
+    5115
+   ]
+  },
+  {
+   "street": "Carrera 73",
+   "kind": "residential",
+   "length": 564,
+   "photos": 417,
+   "since2021": 417,
+   "trips": 23,
+   "bounds": [
+    -9952,
+    4551,
+    -9938,
+    5115
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "3_-8": {
+    "way": "539307005",
+    "module": "A25",
+    "pattern": "herringbone",
+    "angleToPathDeg": 45,
+    "halfWidthM": 1.25
+  }
+}

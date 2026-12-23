@@ -1,0 +1,31 @@
+{
+  "source": "osm/candelaria_-16_6.osm",
+  "reference": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_del_Portal_del_Sur_de_Bogot%C3%A1,_Cund_-_Colombia.jpg",
+  "notes": "The OSM footprints locate three raised roofs over Portal Sur service lanes. The panorama by EEIM (CC BY-SA 3.0) gives context for the open steel roofing. The post positions fit the mapped outline and swept lane width, and the underside is set from Copernicus ground and busway clearance. Exact post locations and soffit elevations are unavailable in the survey.",
+  "roofs": {
+    "553958471": {
+      "tile": "-16_6",
+      "clearanceMetres": 4.75,
+      "thicknessMetres": 0.30,
+      "postWidthMetres": 0.20,
+      "postYawRadians": 1.063,
+      "posts": [[-9907.545, 4268.511], [-9895.705, 4275.109], [-9900.153, 4282.983], [-9911.983, 4276.386]]
+    },
+    "1007742135": {
+      "tile": "-16_6",
+      "clearanceMetres": 4.75,
+      "thicknessMetres": 0.26,
+      "postWidthMetres": 0.18,
+      "postYawRadians": 0,
+      "posts": [[-9926.710, 4315.723], [-9926.720, 4320.761], [-9917.003, 4320.796], [-9916.993, 4315.739]]
+    },
+    "1007742136": {
+      "tile": "-16_6",
+      "clearanceMetres": 4.75,
+      "thicknessMetres": 0.26,
+      "postWidthMetres": 0.18,
+      "postYawRadians": 1.932,
+      "posts": [[-9914.336, 4315.159], [-9912.442, 4320.091], [-9902.853, 4316.435], [-9904.715, 4311.559]]
+    }
+  }
+}

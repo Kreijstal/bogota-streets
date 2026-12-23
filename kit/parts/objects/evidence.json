@@ -1,0 +1,614 @@
+{
+ "source": "Mapillary, viewed for reference only; positions and classes from survey/features.json, bus stops and bollards from OpenStreetMap",
+ "designs": {
+  "bin_single": {
+   "trips": 4,
+   "photos": [
+    {
+     "photo": "427225868931785",
+     "trip": "kbiyrspSWL21H0RNDuMU9v",
+     "year": 2021,
+     "district": "suba"
+    },
+    {
+     "photo": "403324797726698",
+     "trip": "92OVAS1Mh05_og7ZRbgZ-w",
+     "year": 2016,
+     "district": "usaquen"
+    },
+    {
+     "photo": "929846734459424",
+     "trip": "TotQRNfPDWnv__uT1ulRmQ",
+     "year": 2016,
+     "district": "usaquen"
+    },
+    {
+     "photo": "2978216079160374",
+     "trip": "dxb53uZNB4gPmFS9fJVwGQ",
+     "year": 2021,
+     "district": null
+    }
+   ]
+  },
+  "bin_single_dark": {
+   "trips": 2,
+   "photos": [
+    {
+     "photo": "759771514705908",
+     "trip": "ezuqvfNZQIuOcSvJqxEQwA",
+     "year": 2018,
+     "district": "chapinero"
+    },
+    {
+     "photo": "218878736359524",
+     "trip": "LiVRLwURbfEhxjd8shjOPg",
+     "year": 2019,
+     "district": null
+    }
+   ]
+  },
+  "bin_twin": {
+   "trips": 6,
+   "photos": [
+    {
+     "photo": "681188093258988",
+     "trip": "XzyYoZ2PQ15Uhx8i7BsV9C",
+     "year": 2021,
+     "district": "chapinero"
+    },
+    {
+     "photo": "374321074471074",
+     "trip": "PropsiBaCI7N4G1ZdqXO5D",
+     "year": 2021,
+     "district": "salitre"
+    },
+    {
+     "photo": "324766779038496",
+     "trip": "l1SQgcsb3MJZqefVTht9kY",
+     "year": 2021,
+     "district": "salitre"
+    },
+    {
+     "photo": "382273073631098",
+     "trip": "KSEH69AuO3zmvndsRkBePJ",
+     "year": 2021,
+     "district": "salitre"
+    },
+    {
+     "photo": "1370723905069990",
+     "trip": "Gwn9IeqdY8QXAVFupHv4ag",
+     "year": 2026,
+     "district": "chico"
+    },
+    {
+     "photo": "1265889245051941",
+     "trip": "LDQNZU4lzuC1MbsGJrXpqA",
+     "year": 2026,
+     "district": "salitre"
+    }
+   ]
+  },
+  "bin_hood": {
+   "trips": 5,
+   "photos": [
+    {
+     "photo": "214172253479427",
+     "trip": "ZzmFFFG2gTi3oBiiNRA2fg",
+     "year": 2018,
+     "district": "candelaria"
+    },
+    {
+     "photo": "2898025720525380",
+     "trip": "Vs4D7dHQPVsUXvjQIAIPnQ",
+     "year": 2017,
+     "district": "candelaria"
+    },
+    {
+     "photo": "301736391954047",
+     "trip": "uk5DyIwNnEXpBdVr8aKHzh",
+     "year": 2021,
+     "district": "soacha"
+    },
+    {
+     "photo": "329189061976290",
+     "trip": "3PWg3Lu-A6HfxZlwbTqzVg",
+     "year": 2017,
+     "district": "chico"
+    },
+    {
+     "photo": "908788661975623",
+     "trip": "UfXzDAaVFtoe9d8NTSn0HO",
+     "year": 2026,
+     "district": null
+    }
+   ]
+  },
+  "container": {
+   "trips": 2,
+   "photos": [
+    {
+     "photo": "1185101470172763",
+     "trip": "yIYJzPgLHeTiNltoKmOdqF",
+     "year": 2025,
+     "district": "engativa"
+    },
+    {
+     "photo": "1363751831367229",
+     "trip": "xTdEMJ9A2074qBCypzRjni",
+     "year": 2016,
+     "district": "engativa"
+    }
+   ]
+  },
+  "bench_back": {
+   "trips": 3,
+   "photos": [
+    {
+     "photo": "5400040670066156",
+     "trip": "3PWg3Lu-A6HfxZlwbTqzVg",
+     "year": 2017,
+     "district": "chico"
+    },
+    {
+     "photo": "795348998013456",
+     "trip": "WvA6Vbbt338H59Clog2W4w",
+     "year": 2017,
+     "district": "salitre"
+    },
+    {
+     "photo": "866898700840816",
+     "trip": "tESdr-KRWJET-Y-BLOgIeQ",
+     "year": 2017,
+     "district": "salitre"
+    }
+   ]
+  },
+  "bench_slab": {
+   "trips": 3,
+   "photos": [
+    {
+     "photo": "1493258822814612",
+     "trip": "X7Ntwiko69YE4rUZBJKlGa",
+     "year": 2026,
+     "district": "suba"
+    },
+    {
+     "photo": "1545869036440599",
+     "trip": "gjMmDFLtnTKvR284s1lpEP",
+     "year": 2025,
+     "district": "engativa"
+    },
+    {
+     "photo": "1068237413934277",
+     "trip": "Ll5Do2SUuwxvH3XAM96Wf4",
+     "year": 2021,
+     "district": "restrepo"
+    }
+   ]
+  },
+  "bench_iron": {
+   "trips": 3,
+   "photos": [
+    {
+     "photo": "292220699192895",
+     "trip": "_HsMcIxrfA0nxInXO9mhKQ",
+     "year": 2016,
+     "district": "usaquen"
+    },
+    {
+     "photo": "831277090809577",
+     "trip": "92OVAS1Mh05_og7ZRbgZ-w",
+     "year": 2016,
+     "district": "usaquen"
+    },
+    {
+     "photo": "282348673341016",
+     "trip": "87vLdv8H3w6wzUgkYjS5_g",
+     "year": 2016,
+     "district": "usaquen"
+    }
+   ]
+  },
+  "hydrant": {
+   "trips": 5,
+   "photos": [
+    {
+     "photo": "797690917548704",
+     "trip": "ZzmFFFG2gTi3oBiiNRA2fg",
+     "year": 2018,
+     "district": "candelaria"
+    },
+    {
+     "photo": "1460647040950399",
+     "trip": "eanOAv_pyJRCrXpRVmsnEQ",
+     "year": 2018,
+     "district": "candelaria"
+    },
+    {
+     "photo": "3990216421055238",
+     "trip": "8yJydtTFiCpEmuEmK0Bitg",
+     "year": 2019,
+     "district": "candelaria"
+    },
+    {
+     "photo": "943367056558392",
+     "trip": "kbiyrspSWL21H0RNDuMU9v",
+     "year": 2021,
+     "district": "suba"
+    },
+    {
+     "photo": "1984438678370068",
+     "trip": "ODPdTfagSl2oDnV4bj03zQ",
+     "year": 2018,
+     "district": "teusaquillo"
+    }
+   ]
+  },
+  "bollard_steel": {
+   "trips": 4,
+   "photos": [
+    {
+     "photo": "369298031073442",
+     "trip": "b7cErEqlt6_ldllk8ODgeg",
+     "year": 2016,
+     "district": "usaquen"
+    },
+    {
+     "photo": "329189061976290",
+     "trip": "3PWg3Lu-A6HfxZlwbTqzVg",
+     "year": 2017,
+     "district": "chico"
+    },
+    {
+     "photo": "1583031646087073",
+     "trip": "LDQNZU4lzuC1MbsGJrXpqA",
+     "year": 2026,
+     "district": "salitre"
+    },
+    {
+     "photo": "1209194112907361",
+     "trip": "EQa6MRo07ySUTxzOLjeWlt",
+     "year": 2021,
+     "district": null
+    }
+   ]
+  },
+  "bollard_concrete": {
+   "trips": 3,
+   "photos": [
+    {
+     "photo": "535086014162865",
+     "trip": "jlBFSHhiKPpdKBT7oDngmw",
+     "year": 2016,
+     "district": "chapinero"
+    },
+    {
+     "photo": "961127771187417",
+     "trip": "hve5XUJVGu3YNHnj7DWIgq",
+     "year": 2021,
+     "district": null
+    },
+    {
+     "photo": "1402443491276533",
+     "trip": "DEmU2fMiOFbWacuQ65RV7H",
+     "year": 2026,
+     "district": "bosa"
+    }
+   ]
+  },
+  "hoop": {
+   "trips": 5,
+   "photos": [
+    {
+     "photo": "403886341478409",
+     "trip": "TzNi5hZjDcltOMg0UK8XFw",
+     "year": 2021,
+     "district": "engativa"
+    },
+    {
+     "photo": "893079644721244",
+     "trip": "uk5DyIwNnEXpBdVr8aKHzh",
+     "year": 2021,
+     "district": "soacha"
+    },
+    {
+     "photo": "1434999694747639",
+     "trip": "eXvMz4EkhAL7yqtaFdlK5W",
+     "year": 2026,
+     "district": "chapinero"
+    },
+    {
+     "photo": "3243774512588862",
+     "trip": "TZ0FzXvYVl4rcLiHmpZUZQ",
+     "year": 2017,
+     "district": "teusaquillo"
+    },
+    {
+     "photo": "335606314581307",
+     "trip": "9ycMVdP7FmQlfo2euUiEHw",
+     "year": 2017,
+     "district": null
+    }
+   ]
+  },
+  "manhole_iron": {
+   "trips": 2,
+   "photos": [
+    {
+     "photo": "786745382211877",
+     "trip": "Hx3GQw11yWGdffItx3PTYQ",
+     "year": 2016,
+     "district": "usaquen"
+    },
+    {
+     "photo": "1787115855599557",
+     "trip": "NMkSuDfizYF3sQ45w2EyCh",
+     "year": 2026,
+     "district": "engativa"
+    }
+   ]
+  },
+  "manhole_concrete": {
+   "trips": 4,
+   "photos": [
+    {
+     "photo": "2368542783644937",
+     "trip": "BlKPhagQoHm0J97FswzGXT",
+     "year": 2026,
+     "district": "chico"
+    },
+    {
+     "photo": "2186826415457121",
+     "trip": "aH5N3vyF9To12z8pWGfcSQ",
+     "year": 2026,
+     "district": "salitre"
+    },
+    {
+     "photo": "948152221138434",
+     "trip": "XSZWBxoztDLnw4OmfMHYJv",
+     "year": 2026,
+     "district": "salitre"
+    },
+    {
+     "photo": "2687266378248298",
+     "trip": "gZR4JI0Y1TGeHmjhVuNqBU",
+     "year": 2021,
+     "district": "usaquen"
+    }
+   ]
+  },
+  "cover_rect": {
+   "trips": 4,
+   "photos": [
+    {
+     "photo": "2005642793658985",
+     "trip": "R4DfkZogKIEBjV2v50WOsH",
+     "year": 2026,
+     "district": "kennedy"
+    },
+    {
+     "photo": "120180967138943",
+     "trip": "lyJBjWYtMUGgb6I0CaXQ2z",
+     "year": 2021,
+     "district": "bosa"
+    },
+    {
+     "photo": "1595628142273323",
+     "trip": "WU6rC5bcjZX40fY3O7uxDB",
+     "year": 2026,
+     "district": "engativa"
+    },
+    {
+     "photo": "1041592309744338",
+     "trip": "LdGyhQvMro27PB6CHmjD0u",
+     "year": 2021,
+     "district": "soacha"
+    }
+   ]
+  },
+  "drain": {
+   "trips": 5,
+   "photos": [
+    {
+     "photo": "132852872462054",
+     "trip": "PmrAwMlG6YnHyUWXZkqbQj",
+     "year": 2021,
+     "district": "candelaria"
+    },
+    {
+     "photo": "922090676839466",
+     "trip": "ayc8IpHNiMWP50qg4UtnRz",
+     "year": 2025,
+     "district": "usaquen"
+    },
+    {
+     "photo": "1737468287091143",
+     "trip": "iZE1Cj4G3lwPYauWqJkoDr",
+     "year": 2026,
+     "district": "engativa"
+    },
+    {
+     "photo": "2719582695086741",
+     "trip": "R4DfkZogKIEBjV2v50WOsH",
+     "year": 2026,
+     "district": "kennedy"
+    },
+    {
+     "photo": "1489823989466670",
+     "trip": "HBf2UXtmn4MPcGOq107gRy",
+     "year": 2026,
+     "district": "engativa"
+    }
+   ]
+  },
+  "shelter": {
+   "trips": 6,
+   "photos": [
+    {
+     "photo": "961127771187417",
+     "trip": "hve5XUJVGu3YNHnj7DWIgq",
+     "year": 2021,
+     "district": null
+    },
+    {
+     "photo": "127455916519171",
+     "trip": "ycb9QvusL2VhtiznkTeMra",
+     "year": 2022,
+     "district": null
+    },
+    {
+     "photo": "140547991646290",
+     "trip": "xBklHS5vsyioPqTJudMf64",
+     "year": 2021,
+     "district": null
+    },
+    {
+     "photo": "387671559817380",
+     "trip": "GKz9rTRYEtv6kn3I4XeuV0",
+     "year": 2021,
+     "district": null
+    },
+    {
+     "photo": "1258329855834144",
+     "trip": "nYoINbW0JED3QAUKgm2G8j",
+     "year": 2025,
+     "district": null
+    },
+    {
+     "photo": "489841605398938",
+     "trip": "Jtk2gvuORIWxn6I0ZUoLcg",
+     "year": 2019,
+     "district": null
+    }
+   ]
+  },
+  "stop_post": {
+   "trips": 4,
+   "photos": [
+    {
+     "photo": "620604339251396",
+     "trip": "ropP5J2XeZYc8NW6jLkamU",
+     "year": 2021,
+     "district": null
+    },
+    {
+     "photo": "961127771187417",
+     "trip": "hve5XUJVGu3YNHnj7DWIgq",
+     "year": 2021,
+     "district": null
+    },
+    {
+     "photo": "140547991646290",
+     "trip": "xBklHS5vsyioPqTJudMf64",
+     "year": 2021,
+     "district": null
+    },
+    {
+     "photo": "486347546358074",
+     "trip": "8lcK16oez0O3IJxfri5Ckb",
+     "year": 2021,
+     "district": null
+    }
+   ]
+  },
+  "cabinet": {
+   "trips": 4,
+   "photos": [
+    {
+     "photo": "160790636048724",
+     "trip": "aoTBZn_wfANXAxTlv99YgA",
+     "year": 2018,
+     "district": "candelaria"
+    },
+    {
+     "photo": "683682688992686",
+     "trip": "eanOAv_pyJRCrXpRVmsnEQ",
+     "year": 2018,
+     "district": "candelaria"
+    },
+    {
+     "photo": "375069163846387",
+     "trip": "uavm3FTsMqCWri1NQMEGug",
+     "year": 2019,
+     "district": "candelaria"
+    },
+    {
+     "photo": "1694572165673930",
+     "trip": "6laL7DPJiVMy3O15XvScwF",
+     "year": 2026,
+     "district": "suba"
+    }
+   ]
+  },
+  "pole_box": {
+   "trips": 4,
+   "photos": [
+    {
+     "photo": "203510195273813",
+     "trip": "kbiyrspSWL21H0RNDuMU9v",
+     "year": 2021,
+     "district": "suba"
+    },
+    {
+     "photo": "943779453214385",
+     "trip": "Mac9k4vnd01LpBH5x2DRgS",
+     "year": 2021,
+     "district": "soacha"
+    },
+    {
+     "photo": "119822323844474",
+     "trip": "yCxDvMRe9SpadquwcoQEBz",
+     "year": 2021,
+     "district": "restrepo"
+    },
+    {
+     "photo": "1264290295536936",
+     "trip": "l4Y76AL8iJoGrh9dQFE3Og",
+     "year": 2026,
+     "district": "kennedy"
+    }
+   ]
+  },
+  "planter_tub": {
+   "trips": 2,
+   "photos": [
+    {
+     "photo": "1433788467950549",
+     "trip": "YUDZ7fxIg8ir3KjTBlA5yO",
+     "year": 2025,
+     "district": "chico"
+    },
+    {
+     "photo": "289709566376760",
+     "trip": "5pSA0qQ18rGiCnafkyWswT",
+     "year": 2021,
+     "district": null
+    }
+   ]
+  },
+  "planter_box": {
+   "trips": 2,
+   "photos": [
+    {
+     "photo": "296738351989302",
+     "trip": "FvlEVJpVB7nUZQ7ruwG-Og",
+     "year": 2017,
+     "district": null
+    },
+    {
+     "photo": "128149879624111",
+     "trip": "MFXbVefOcqn1K87dkijlaS",
+     "year": 2021,
+     "district": null
+    }
+   ]
+  }
+ },
+ "NOTES": [
+  "Sizes are estimated from photo proportions, no published drawing was found; the hydrant and the steel bollard profile come from unal_sidewalk.py and unal_plaza.py.",
+  "object--trash-can often marks rubbish bags, private bins and household appliances (seen in Bosa, Soacha, Engativa); the demo keeps only detections seen again at least one month later. The bin DESIGN at each point is a seeded guess.",
+  "object--bike-rack mostly marks arched tubes beside tree pits; only a few are free-standing stands.",
+  "object--junction-box marks street cabinets, boxes high on poles, appliances and a monument; object--mailbox, phone-booth and parking-meter are not modelled.",
+  "Multi-loop silver cycle rack: one photo only (392038772004011), not modelled. Twin drums without lids: one trip (Restrepo 2021)."
+ ]
+}

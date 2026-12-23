@@ -1,0 +1,584 @@
+{
+ "version": 1,
+ "default": "neutral",
+ "sections": [
+  {
+   "id": "bosa-cra77j-south",
+   "way": "1012249599",
+   "street": "Carrera 77J",
+   "wayLengthM": 204.8,
+   "side": "right",
+   "from": 155,
+   "to": 200,
+   "type": "poured_cracked",
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "128782766235935",
+     "trip": "2WMCS1QpkRByaxunOcT6oX",
+     "year": 2021
+    },
+    {
+     "photo": "276214174464051",
+     "trip": "2WMCS1QpkRByaxunOcT6oX",
+     "year": 2021
+    },
+    {
+     "photo": "134388318951088",
+     "trip": "MXfi9uWSAFnxobTKEG1UOr",
+     "year": 2021
+    },
+    {
+     "photo": "655819602490780",
+     "trip": "MXfi9uWSAFnxobTKEG1UOr",
+     "year": 2021
+    }
+   ],
+   "note": "Poured concrete with cracks up to the walls"
+  },
+  {
+   "id": "bosa-cl65hsur-corner",
+   "way": "662537205",
+   "street": "Calle 65H Sur",
+   "wayLengthM": 420.3,
+   "side": "both",
+   "from": 135,
+   "to": 190,
+   "type": "lot_patchwork",
+   "confidence": "probable",
+   "evidence": [
+    {
+     "photo": "1691267359043775",
+     "trip": "SfLB8Y3cEzRVgOyHvDFKUu",
+     "year": 2026
+    },
+    {
+     "photo": "1669371561646650",
+     "trip": "SfLB8Y3cEzRVgOyHvDFKUu",
+     "year": 2026
+    }
+   ],
+   "note": "Concrete panels, one red tiled house front"
+  },
+  {
+   "id": "bosa-cl65hsur-south",
+   "way": "662537205",
+   "street": "Calle 65H Sur",
+   "wayLengthM": 420.3,
+   "side": "both",
+   "from": 290,
+   "to": 335,
+   "type": "lot_patchwork",
+   "confidence": "probable",
+   "evidence": [
+    {
+     "photo": "1788724442243146",
+     "trip": "pIG9VjKkUCe8YE5nBslN1z",
+     "year": 2026
+    }
+   ],
+   "note": "Red and cream squares beside plain concrete"
+  },
+  {
+   "id": "bosa-cra77m-west",
+   "way": "91278052",
+   "street": "Carrera 77M",
+   "wayLengthM": 371.5,
+   "side": "both",
+   "from": 8,
+   "to": 50,
+   "type": "lot_patchwork",
+   "confidence": "probable",
+   "evidence": [
+    {
+     "photo": "1120808690871363",
+     "trip": "7yZ3KPJoRS5sV0m2Ap8Ltr",
+     "year": 2026
+    },
+    {
+     "photo": "1658954598924611",
+     "trip": "7yZ3KPJoRS5sV0m2Ap8Ltr",
+     "year": 2026
+    }
+   ],
+   "note": "Diagonal squares beside plain concrete"
+  },
+  {
+   "id": "bosa-cra77m-verge",
+   "way": "91278052",
+   "street": "Carrera 77M",
+   "wayLengthM": 371.5,
+   "side": "left",
+   "from": 122,
+   "to": 150,
+   "type": "verge_concrete",
+   "confidence": "probable",
+   "evidence": [
+    {
+     "photo": "927963814462208",
+     "trip": "VzWj8YqZu3SrRFEhTl4Bn9",
+     "year": 2021
+    },
+    {
+     "photo": "230405079121619",
+     "trip": "VzWj8YqZu3SrRFEhTl4Bn9",
+     "year": 2021
+    }
+   ],
+   "note": "Grass strip, then poured concrete"
+  },
+  {
+   "id": "bosa-cra77m-east",
+   "way": "91278052",
+   "street": "Carrera 77M",
+   "wayLengthM": 371.5,
+   "side": "right",
+   "from": 122,
+   "to": 150,
+   "type": "poured_cracked",
+   "confidence": "probable",
+   "evidence": [
+    {
+     "photo": "927963814462208",
+     "trip": "VzWj8YqZu3SrRFEhTl4Bn9",
+     "year": 2021
+    },
+    {
+     "photo": "230405079121619",
+     "trip": "VzWj8YqZu3SrRFEhTl4Bn9",
+     "year": 2021
+    }
+   ],
+   "note": "Poured concrete up to the wall"
+  },
+  {
+   "id": "bosa-cl68sur",
+   "way": "1072126536",
+   "street": "Calle 68 Sur",
+   "wayLengthM": 82.5,
+   "side": "left",
+   "from": 0,
+   "to": 30,
+   "type": "lot_patchwork",
+   "confidence": "probable",
+   "evidence": [
+    {
+     "photo": "2169747906962803",
+     "trip": "sOpFudGe3KnC1ZfhQVHtaD",
+     "year": 2026
+    },
+    {
+     "photo": "28575337658754703",
+     "trip": "sOpFudGe3KnC1ZfhQVHtaD",
+     "year": 2026
+    }
+   ],
+   "note": "Checkered squares, new and old concrete side by side"
+  },
+  {
+   "id": "bosa-cl68asur",
+   "way": "91142801",
+   "street": "Calle 68A Sur",
+   "wayLengthM": 103.2,
+   "side": "both",
+   "from": 62,
+   "to": 98,
+   "type": "poured_cracked",
+   "confidence": "probable",
+   "evidence": [
+    {
+     "photo": "1165928732666550",
+     "trip": "pIG9VjKkUCe8YE5nBslN1z",
+     "year": 2026
+    },
+    {
+     "photo": "1606926774087878",
+     "trip": "pIG9VjKkUCe8YE5nBslN1z",
+     "year": 2026
+    }
+   ],
+   "note": "Broken panels with grass"
+  },
+  {
+   "id": "bosa-cra78a",
+   "way": "685147369",
+   "street": "Carrera 78A",
+   "wayLengthM": 121.4,
+   "side": "both",
+   "from": 45,
+   "to": 75,
+   "type": "lot_patchwork",
+   "confidence": "probable",
+   "evidence": [
+    {
+     "photo": "1894092572019502",
+     "trip": "7yZ3KPJoRS5sV0m2Ap8Ltr",
+     "year": 2026
+    },
+    {
+     "photo": "29140494572225519",
+     "trip": "7yZ3KPJoRS5sV0m2Ap8Ltr",
+     "year": 2026
+    }
+   ],
+   "note": "Checkered and tiled fronts"
+  },
+  {
+   "id": "cl104-north",
+   "way": "1059570233",
+   "street": "Calle 104",
+   "wayLengthM": 229.4,
+   "side": "right",
+   "from": 20,
+   "to": 65,
+   "type": "clay_square",
+   "frontage": "garden",
+   "confidence": "probable",
+   "evidence": [
+    {
+     "photo": "4743122885730910",
+     "trip": "RhBjV7JkfPgvi5QAa8dolU",
+     "year": 2021
+    },
+    {
+     "photo": "130841466026870",
+     "trip": "RhBjV7JkfPgvi5QAa8dolU",
+     "year": 2021
+    }
+   ],
+   "note": "Square clay tiles framed by concrete bands, lawn to the building"
+  },
+  {
+   "id": "cl104-south",
+   "way": "1059570233",
+   "street": "Calle 104",
+   "wayLengthM": 229.4,
+   "side": "left",
+   "from": 15,
+   "to": 50,
+   "type": "clay_square",
+   "frontage": "garden",
+   "confidence": "probable",
+   "evidence": [
+    {
+     "photo": "702343974502797",
+     "trip": "v8bNsErhU1BKifzQjGqTDR",
+     "year": 2021
+    },
+    {
+     "photo": "272780828212002",
+     "trip": "v8bNsErhU1BKifzQjGqTDR",
+     "year": 2021
+    }
+   ],
+   "note": "Red paving with planted fronts. Trips v8bNsE and i4fvXa hold the same pictures, so this counts as one trip"
+  },
+  {
+   "id": "cra21-park",
+   "way": "1059570229",
+   "street": "Carrera 21",
+   "wayLengthM": 89.8,
+   "side": "right",
+   "from": 45,
+   "to": 65,
+   "type": "verge_concrete",
+   "confidence": "probable",
+   "evidence": [
+    {
+     "photo": "4027840740609715",
+     "trip": "lEzsGVsG6DfVOpRHo6PcRg",
+     "year": 2017
+    },
+    {
+     "photo": "280242767152484",
+     "trip": "wSbItl9gigD5D6p_2F0KHQ",
+     "year": 2017
+    }
+   ],
+   "note": "Two trips agree on the surface, but the photo positions are up to 14 m off the street"
+  },
+  {
+   "id": "cra13-brewery",
+   "way": "1016268257",
+   "street": "Avenida Carrera 13",
+   "wayLengthM": 370.5,
+   "side": "right",
+   "from": 35,
+   "to": 65,
+   "type": "clay_banded",
+   "confidence": "probable",
+   "evidence": [
+    {
+     "photo": "253502500179966",
+     "trip": "TuDeKMRg0639dLsWImph8Q",
+     "year": 2021
+    },
+    {
+     "photo": "1327307251026349",
+     "trip": "TuDeKMRg0639dLsWImph8Q",
+     "year": 2021
+    }
+   ],
+   "note": "Red pavers with a grey band parallel to the kerb"
+  },
+  {
+   "id": "cra13-plaza",
+   "way": "1016268257",
+   "street": "Avenida Carrera 13",
+   "wayLengthM": 370.5,
+   "side": "left",
+   "from": 65,
+   "to": 115,
+   "type": "avenue_two_strip",
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "1262899057557938",
+     "trip": "wYqxucETPXfpr0Wl6eOnLj",
+     "year": 2021
+    },
+    {
+     "photo": "1928841474579466",
+     "trip": "MAx7wZgFGTU5nXr6Yapu8W",
+     "year": 2025
+    },
+    {
+     "photo": "1512308849930364",
+     "trip": "MAx7wZgFGTU5nXr6Yapu8W",
+     "year": 2025
+    }
+   ],
+   "note": "Red strip along the kerb, grey surface behind"
+  },
+  {
+   "id": "cra7-1062132894",
+   "way": "1062132894",
+   "street": "Avenida Carrera 7",
+   "wayLengthM": 34.1,
+   "side": "right",
+   "from": 0,
+   "to": null,
+   "type": "clay_banded",
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "1246766380537745",
+     "trip": "ftFv9AkdL84wNOguVKy2Mp",
+     "year": 2025
+    },
+    {
+     "photo": "4090640911184682",
+     "trip": "ftFv9AkdL84wNOguVKy2Mp",
+     "year": 2025
+    },
+    {
+     "photo": "3010558419255086",
+     "trip": "eVpqTNwvxdDnGyo2E7F8KQ",
+     "year": 2022
+    },
+    {
+     "photo": "152276120495251",
+     "trip": "eVpqTNwvxdDnGyo2E7F8KQ",
+     "year": 2022
+    }
+   ],
+   "note": "Red pavers up to the building; the grey band is seen only on Carrera 13"
+  },
+  {
+   "id": "cra7-294376928",
+   "way": "294376928",
+   "street": "Avenida Carrera 7",
+   "wayLengthM": 169.3,
+   "side": "right",
+   "from": 40,
+   "to": 100,
+   "type": "clay_banded",
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "1246766380537745",
+     "trip": "ftFv9AkdL84wNOguVKy2Mp",
+     "year": 2025
+    },
+    {
+     "photo": "4090640911184682",
+     "trip": "ftFv9AkdL84wNOguVKy2Mp",
+     "year": 2025
+    },
+    {
+     "photo": "3010558419255086",
+     "trip": "eVpqTNwvxdDnGyo2E7F8KQ",
+     "year": 2022
+    },
+    {
+     "photo": "152276120495251",
+     "trip": "eVpqTNwvxdDnGyo2E7F8KQ",
+     "year": 2022
+    }
+   ],
+   "note": "Red pavers up to the building; the grey band is seen only on Carrera 13"
+  },
+  {
+   "id": "nqs-muzu",
+   "way": "1197228857",
+   "street": "Avenida Carrera 30",
+   "wayLengthM": 181.7,
+   "side": "right",
+   "from": 80,
+   "to": 130,
+   "type": "avenue_two_strip",
+   "guide": true,
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "1078607397576958",
+     "trip": "qMJ26FfEbRWSVivwHasoDx",
+     "year": 2025
+    },
+    {
+     "photo": "1054442683128085",
+     "trip": "qMJ26FfEbRWSVivwHasoDx",
+     "year": 2025
+    },
+    {
+     "photo": "1153611942130123",
+     "trip": "cj4sZTMFQCfdIk2nmBwlL6",
+     "year": 2022
+    },
+    {
+     "photo": "124599170136996",
+     "trip": "cj4sZTMFQCfdIk2nmBwlL6",
+     "year": 2022
+    }
+   ],
+   "note": "Red strip along the kerb, concrete edge, grey pavers. The textured guide band shows in one trip only"
+  },
+  {
+   "id": "cra15-mosaic",
+   "way": "89574418",
+   "street": "Carrera 15",
+   "wayLengthM": 279.6,
+   "side": "right",
+   "from": 0,
+   "to": 20,
+   "type": "neutral",
+   "confidence": "unconfirmed",
+   "evidence": [
+    {
+     "photo": "1974983379334842",
+     "trip": "r0T5aZcMSs8uU4fGPevtC6",
+     "year": 2021
+    },
+    {
+     "photo": "1481841155531321",
+     "trip": "f9Xo4v3yAGEuICnbLh51rt",
+     "year": 2021
+    }
+   ],
+   "note": "Broken-stone mosaic in front of one building. No such type is built; drawn as the default"
+  }
+ ],
+ "streetTypes": [
+  {
+   "id": "bosa-house-fronts",
+   "box": [
+    -12160,
+    3840,
+    -11520,
+    4480
+   ],
+   "kinds": [
+    "residential",
+    "unclassified",
+    "living_street",
+    "tertiary",
+    "secondary"
+   ],
+   "type": "lot_patchwork",
+   "driveways": true,
+   "note": "Each house paves its own stretch: poured or cracked concrete, red and cream tiles, red tiles; short ramps at garage doors",
+   "evidence": [
+    {
+     "photo": "1657574635877376",
+     "trip": "7yZ3KPJoRS5sV0m2Ap8Ltr",
+     "year": 2026
+    },
+    {
+     "photo": "1147233654422867",
+     "trip": "7yZ3KPJoRS5sV0m2Ap8Ltr",
+     "year": 2026
+    },
+    {
+     "photo": "1827268841915838",
+     "trip": "7yZ3KPJoRS5sV0m2Ap8Ltr",
+     "year": 2026
+    },
+    {
+     "photo": "4319632644837667",
+     "trip": "pIG9VjKkUCe8YE5nBslN1z",
+     "year": 2026
+    },
+    {
+     "photo": "1009879675505016",
+     "trip": "7yZ3KPJoRS5sV0m2Ap8Ltr",
+     "year": 2026
+    },
+    {
+     "photo": "1666001651609928",
+     "trip": "vlrwyeNp6GWdkYg5nA8bRJ",
+     "year": 2026
+    },
+    {
+     "photo": "1712568723173218",
+     "trip": "vlrwyeNp6GWdkYg5nA8bRJ",
+     "year": 2026
+    },
+    {
+     "photo": "1441137147955397",
+     "trip": "vlrwyeNp6GWdkYg5nA8bRJ",
+     "year": 2026
+    },
+    {
+     "photo": "1553583433144622",
+     "trip": "sOpFudGe3KnC1ZfhQVHtaD",
+     "year": 2026
+    },
+    {
+     "photo": "1435779225429146",
+     "trip": "7yZ3KPJoRS5sV0m2Ap8Ltr",
+     "year": 2026
+    },
+    {
+     "photo": "1705677971298018",
+     "trip": "7yZ3KPJoRS5sV0m2Ap8Ltr",
+     "year": 2026
+    },
+    {
+     "photo": "2238503033601536",
+     "trip": "sOpFudGe3KnC1ZfhQVHtaD",
+     "year": 2026
+    },
+    {
+     "photo": "1123689763581372",
+     "trip": "7yZ3KPJoRS5sV0m2Ap8Ltr",
+     "year": 2026
+    },
+    {
+     "photo": "4603596339917504",
+     "trip": "pIG9VjKkUCe8YE5nBslN1z",
+     "year": 2026
+    },
+    {
+     "photo": "1765840377955470",
+     "trip": "F6PUNQiSfmbaeTpZ1nvrHE",
+     "year": 2026
+    },
+    {
+     "photo": "1119130101014315",
+     "trip": "SfLB8Y3cEzRVgOyHvDFKUu",
+     "year": 2026
+    }
+   ]
+  }
+ ]
+}

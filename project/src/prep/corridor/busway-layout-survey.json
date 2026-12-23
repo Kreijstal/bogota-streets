@@ -1,0 +1,89 @@
+{
+  "4_-15": [
+    {
+      "way": "405331159",
+      "lanes": 1,
+      "trafficSide": 1,
+      "extent": [
+        [
+          -74.051466,
+          4.720015
+        ],
+        [
+          -74.051118,
+          4.722097
+        ]
+      ],
+      "references": [
+        "https://kartaview.org/details/3182418/30",
+        "https://kartaview.org/details/3182418/37",
+        "https://kartaview.org/details/3182418/60",
+        "https://kartaview.org/details/3182418/67"
+      ]
+    }
+  ],
+  "4_-16": [
+    {
+      "way": "1525638618",
+      "lanes": 1,
+      "trafficSide": 1,
+      "extent": [
+        [
+          -74.0506669,
+          4.7247049
+        ],
+        [
+          -74.0505408,
+          4.7256997
+        ]
+      ],
+      "references": [
+        "https://kartaview.org/details/3182418/116",
+        "https://kartaview.org/details/3182418/125",
+        "https://kartaview.org/details/3182418/130",
+        "https://kartaview.org/details/3182418/135"
+      ],
+      "separatorLengthM": 1.62
+    }
+  ],
+  "2_-7": [
+    {
+      "way": "1016300855",
+      "lanes": 2,
+      "trafficSide": 1,
+      "laneWidthM": 3.8,
+      "extent": [
+        [
+          -74.0636631,
+          4.6762216
+        ],
+        [
+          -74.0662858,
+          4.6746751
+        ]
+      ],
+      "references": [
+        "https://www.openstreetmap.org/way/1016300855"
+      ]
+    },
+    {
+      "way": "1420968460",
+      "lanes": 2,
+      "trafficSide": 1,
+      "laneWidthM": 3.8,
+      "extent": [
+        [
+          -74.0662317,
+          4.6744671
+        ],
+        [
+          -74.0633477,
+          4.6761402
+        ]
+      ],
+      "references": [
+        "https://www.openstreetmap.org/way/1420968460"
+      ]
+    }
+  ]
+}

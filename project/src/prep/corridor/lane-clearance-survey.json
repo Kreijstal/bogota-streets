@@ -1,0 +1,37 @@
+{
+  "-22_8": {
+    "way": "339792822",
+    "stationsM": [8, 81],
+    "clearHalfWidthM": 3.25,
+    "overlayFragmentAreaM2": 0.004,
+    "supportBoundsLocalXZ": [[203, 364], [222, 385]],
+    "supportProbeOffsetM": 2.25,
+    "supportHeadroomM": 3.65
+  },
+  "-1_1": {
+    "way": "89725071",
+    "stationsM": [29, 146],
+    "clearHalfWidthM": 3.28
+  },
+  "0_-3": {
+    "way": "24575268",
+    "stationsM": [116, 189],
+    "clearHalfWidthM": 3.28,
+    "supportBoundsLocalXZ": [[79, 217], [90, 230]],
+    "supportProbeOffsetM": 1.85,
+    "supportHeadroomM": 3.65
+  },
+  "3_-8": {
+    "way": "28159029",
+    "stationsM": [0.05, 45.50],
+    "clearHalfWidthM": 3.35
+  },
+  "4_-13": {
+    "way": "907977264",
+    "stationsM": [40, 85],
+    "clearHalfWidthM": 5.05,
+    "supportBoundsLocalXZ": [[211, 563], [226, 594]],
+    "supportProbeOffsetM": 3.4,
+    "supportHeadroomM": 4.5
+  }
+}

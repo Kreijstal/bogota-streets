@@ -1,0 +1,5 @@
+numpy==2.5.5
+shapely==2.2.0
+pillow==13.0.0
+scipy==1.18.1
+duckdb==2.0.1

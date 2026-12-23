@@ -1,0 +1,10 @@
+kit/pwenv/
+__pycache__/
+*.pyc
+out*/
+*.lock
+.env
+photos/
+*.jpg
+*.glb
+*.glb.gz

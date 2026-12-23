@@ -1,0 +1,43 @@
+{
+ "materials": [
+  {
+   "name": "street.trees",
+   "texture": "textures/tree-atlas.png (1024 x 1024 RGBA)",
+   "repeat": "none: UVs address atlas cells directly, flipY false, sRGB",
+   "roughness": 1.0,
+   "metalness": 0.0,
+   "alphaTest": 0.5,
+   "doubleSided": true,
+   "vertexColors": "COLOR_0 holds baked shade",
+   "transparency": "alpha test, never blending: no sorting, depth is written, hidden leaves are rejected by the depth test",
+   "provenance": "Painted by tree_models.py from fixed random seeds. No photograph and no downloaded image is used."
+  }
+ ],
+ "atlas": {
+  "leaf cells 256 px": [
+   "broad",
+   "ash",
+   "feather",
+   "weep",
+   "needle",
+   "bloom",
+   "frond",
+   "blade"
+  ],
+  "slots 128 x 256 px": [
+   "13 far cards rendered from the near models",
+   "bark",
+   "palm bark",
+   "soil, concrete, steel for tree pits"
+  ]
+ },
+ "runtimeFiles": {
+  "build/corridor-trees.js": "new, copy runtime/corridor-trees.js; load it before corridor-runtime.js",
+  "build/assets/corridor/trees.glb": "written by part.apply",
+  "build/assets/corridor/textures/tree-atlas.png": "written by part.apply",
+  "index.json": "apply adds trees: {models, texture}",
+  "tile json": "apply adds trees: rows [x, y, z (cm, tile local), kind, height cm, crown radius cm, yaw degrees, tint, pit 0/1/2, kept old tree 0/1]"
+ },
+ "runtimeChange": "runtime/patch_runtime.py makes five small insertions in corridor-runtime.js (create the forest, load models with the first tile, add rows after a tile loads, remove them before a tile is disposed) and one script tag in index.html. It stops if an insertion point is missing or not unique. Bump ASSET_REVISION and the script version strings, because the tile files change.",
+ "withoutRuntimeChange": "part.tree, part.far_tree and part.pit write static triangles under street.trees into a Paint-like object. The runtime would still have to register the material with map, alphaTest and DoubleSide, and it would draw every triangle of the tile."
+}

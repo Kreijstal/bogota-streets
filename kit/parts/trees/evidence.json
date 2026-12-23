@@ -1,0 +1,204 @@
+{
+ "census": {
+  "title": "Censo del Arbolado Urbano, Jardín Botánico de Bogotá José Celestino Mutis",
+  "licence": "CC BY 4.0",
+  "file": "arbolado.zip, dated 2026-12-14",
+  "crs": "EPSG:4686 (MAGNA-SIRGAS); pyproj applies a null shift to WGS 84",
+  "missingFields": [
+   "crown size",
+   "trunk size",
+   "health or status"
+  ],
+  "heights": "As surveyed. Record years run from 2005 to 2024, so many older records are too short today: the yuccas near Universidad Nacional are 3.2 m in the 2006 record and roughly twice as tall in the 2017 photo."
+ },
+ "positionCheck": {
+  "method": "Census positions compared with 6,946 OpenStreetMap natural=tree nodes in the same tiles",
+  "within6m": "5,586 (80 %)",
+  "controlShifted25m": "2,369 (34 %)",
+  "medianOffset": "about 2 to 3 m",
+  "systematicShift": "below 0.8 m in the 13 of 14 best covered tiles, 1.4 m in -16_6"
+ },
+ "photoSource": "Mapillary, viewed for reference only; heading and camera position errors of several metres are normal",
+ "places": [
+  {
+   "tile": "-1_0",
+   "near": [
+    -360,
+    540
+   ],
+   "result": "yucca row and large acacia match in bearing",
+   "photos": [
+    {
+     "id": "222320032642213",
+     "year": 2017,
+     "trip": "iqi9BiSt",
+     "shows": "yucca group on the verge, taller than recorded"
+    },
+    {
+     "id": "137996711638689",
+     "year": 2018,
+     "trip": "MZlF9uHm",
+     "shows": "street trees and a stepped araucaria"
+    }
+   ]
+  },
+  {
+   "tile": "-1_1",
+   "near": [
+    -240,
+    1147
+   ],
+   "result": "wax palm pair and cypress group match",
+   "photos": [
+    {
+     "id": "218471193879673",
+     "year": 2023,
+     "trip": "RQYeUpjD",
+     "shows": "pale smooth palm trunks, cypress group"
+    },
+    {
+     "id": "532875104962190",
+     "year": 2022,
+     "trip": "HNbdsZmn",
+     "shows": "tall palms beside Calle 26"
+    }
+   ]
+  },
+  {
+   "tile": "-17_6",
+   "near": [
+    -10475,
+    4432
+   ],
+   "result": "three 18 m eucalyptus match; pits with steel hoops in paving",
+   "photos": [
+    {
+     "id": "1106111493616181",
+     "year": 2022,
+     "trip": "lXcLSFN8",
+     "shows": "tall eucalyptus over the sidewalk"
+    },
+    {
+     "id": "361659042810808",
+     "year": 2022,
+     "trip": "CVSljNpW",
+     "shows": "steel hoops at tree pits, eucalyptus trunks"
+    },
+    {
+     "id": "1584936408511768",
+     "year": 2021,
+     "trip": "XD91cUfl",
+     "shows": "large dense tree and conifers"
+    }
+   ]
+  },
+  {
+   "tile": "-2_3",
+   "near": [
+    -1163,
+    2194
+   ],
+   "result": "young phoenix palms and walnuts match in kind; recorded heights are old",
+   "photos": [
+    {
+     "id": "1745051513069577",
+     "year": 2025,
+     "trip": "pNa2KBRW",
+     "shows": "hoops, phoenix palms, young pinnate trees"
+    },
+    {
+     "id": "506025447637438",
+     "year": 2022,
+     "trip": "nmrVdit1",
+     "shows": "same frontage"
+    }
+   ]
+  },
+  {
+   "tile": "-7_7",
+   "near": [
+    -4370,
+    4651
+   ],
+   "result": "cypress grove and palm match",
+   "photos": [
+    {
+     "id": "128322576276137",
+     "year": 2021,
+     "trip": "GLIr78Xi",
+     "shows": "cypress grove, palm"
+    },
+    {
+     "id": "4086608318323873",
+     "year": 2025,
+     "trip": "qMJ26FfE",
+     "shows": "cajeto in a raised pit"
+    },
+    {
+     "id": "645220789974110",
+     "year": 2021,
+     "trip": "THZgysP0",
+     "shows": "chicala with yellow flowers"
+    }
+   ]
+  },
+  {
+   "tile": "4_-14",
+   "near": [
+    3040,
+    -8950
+   ],
+   "result": "ash, phoenix palm and guayacan rows match within a few metres",
+   "photos": [
+    {
+     "id": "2229984643819117",
+     "year": 2022,
+     "trip": "wRfaj2sM",
+     "shows": "ash row, phoenix palms"
+    },
+    {
+     "id": "1002349870697550",
+     "year": 2022,
+     "trip": "U6HvsOBh",
+     "shows": "rounded crowns on the verge"
+    },
+    {
+     "id": "482809353215450",
+     "year": 2022,
+     "trip": "ibYLpjU5",
+     "shows": "araucaria and round crowns"
+    }
+   ]
+  },
+  {
+   "tile": "4_-11",
+   "near": [
+    2635,
+    -6612
+   ],
+   "result": "partly unconfirmed: footbridge works had cleared the verge in 2022 and 2023 photos",
+   "photos": [
+    {
+     "id": "1562944524123471",
+     "year": 2022,
+     "trip": "ZPbl6odz",
+     "shows": "tree and works area"
+    },
+    {
+     "id": "173395928756301",
+     "year": 2023,
+     "trip": "Kp8UnBQz",
+     "shows": "finished ramp, few trees"
+    }
+   ]
+  }
+ ],
+ "unconfirmed": [
+  "Crown radius: estimated from height and species group, no source value",
+  "Which individual pits have hoops: hoops are seen on several trips, their assignment here is a fixed random half of the sidewalk pits",
+  "Pit size 1.44 m and hoop height 0.70 m are estimates from photos",
+  "Trees removed or planted after each record's survey year",
+  "Old trees kept where the census is silent: their species is unknown and assigned from a small set"
+ ],
+ "note": "128322576276137 and 1581858232206876 are the same picture under two sequence ids, so they count as one trip."
+}

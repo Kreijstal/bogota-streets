@@ -1,0 +1,129 @@
+{
+  "version": 2,
+  "frame": {
+    "source": "EPSG:4326, [longitude, latitude]",
+    "projection": "legacy-bogota-local",
+    "datum": [-74.0793, 4.6368],
+    "longitudeMetersAtEquator": 111320,
+    "latitudeMetersPerDegree": 110574,
+    "worldAxes": ["east", "up", "south"],
+    "unit": "m",
+    "angleUnit": "rad",
+    "yawZero": "+Z",
+    "existingRoadY": 0.17,
+    "existingStationFloorY": 0.9,
+    "seamPrecisionMeters": 0.01,
+    "tileMeters": 640,
+    "renderCellMeters": 80
+  },
+  "laneDefaults": {
+    "generalLaneWidth": 3.4,
+    "buswayTwoLaneWidth": 7.6
+  },
+  "triangleBudget": {
+    "scope": "compiled gameplay static scenery per 80 m render cell, summed across all pieces; authoring sources are unrestricted",
+    "t0": 65000,
+    "t1": 28000,
+    "t2": 7500
+  },
+  "unknownCoverage": {
+    "color": "#000000",
+    "fullCell": "unlit black quad or void",
+    "partialCell": "void with the same black background; keep verified surfaces visible",
+    "maxTrianglesPerPlaceholder": 2,
+    "collision": false,
+    "laneLinks": false
+  },
+  "vehicleReference": {
+    "asset": "bus.transmilenio",
+    "halfWidth": 1.265,
+    "noseFromFrontDoor": 5.26,
+    "tailFromFrontDoor": 22.05
+  },
+  "materials": {
+    "road.asphalt": {"source": "TX.asph", "texture": "asphalt_02.jpg", "repeatMeters": 6, "tint": "#FFFFFF"},
+    "road.trunk": {"source": "TX.conc", "texture": "asphalt_02.jpg", "repeatMeters": 7, "tint": "#FFFFFF"},
+    "road.cycleway": {"source": "OSM surface=asphalt", "texture": "asphalt_02.jpg", "repeatMeters": 5, "tint": "#D1CFCC"},
+    "road.busway": {"source": "TX.bus", "texture": "asphalt_04.jpg", "repeatAlongMeters": 9, "tint": "#FFFFFF"},
+    "ground.pavement": {"source": "TX.pave", "texture": "concrete_pavement.jpg", "repeatMeters": 3.2, "tint": "#FFFFFF"},
+    "ground.sidewalk": {"source": "TX.foot", "texture": "concrete_pavers.jpg", "repeatMeters": 2.4, "tint": "#FFFFFF"},
+    "ground.paversA25": {"source": "Cartilla de Andenes 2018 A25 and IDU 1020-18", "texture": "A25_adoquin_rectangular_albedo.jpg", "normal": "A25_adoquin_rectangular_normal.png", "roughness": "A25_adoquin_rectangular_roughness.png", "height": "A25_adoquin_rectangular_height.png", "repeatMeters": 1.6, "tint": "#FFFFFF"},
+    "ground.unalPlaza": {"source": "A25 concrete paving on OSM ways 188699723 and 1565653822, Mapillary 279543740569271", "texture": "A25_adoquin_rectangular_albedo.jpg", "normal": "A25_adoquin_rectangular_normal.png", "roughness": "A25_adoquin_rectangular_roughness.png", "repeatMeters": 1.6},
+    "building.unalRender": {"source": "unal_materials.py, painted cement render from Mapillary 369611071123642", "texture": "unal-stucco.jpg", "repeatMeters": 4},
+    "building.unalFrame": {"source": "unal_materials.py, thin painted frames and sills", "texture": "unal-stucco.jpg", "repeatMeters": 4},
+    "building.glass": {"source": "Modelled panes, reflection and curtain vertex colours", "metalness": 0.09, "roughnessFactor": 0.24},
+    "ground.unalPavers": {"source": "unal_materials.py A25 weathered pavers, Mapillary 1183252269042598 and 1201920538531771", "texture": "A25_adoquin_rectangular_albedo.jpg", "weatheredTexture": "unal-paver-wear.jpg", "normal": "A25_adoquin_rectangular_normal.png", "roughness": "A25_adoquin_rectangular_roughness.png", "repeatMeters": 1.6},
+    "road.unalStone": {"source": "TX.curb with per-stone wear and joint tint", "texture": "concrete_floor_worn_001.jpg", "repeatMeters": 3},
+    "fixture.unalMetal": {"source": "TX.curb grain with painted iron and zinc vertex colors", "texture": "concrete_floor_worn_001.jpg", "repeatMeters": 0.85, "metalness": 0.27, "roughnessFactor": 0.52},
+    "ground.clayRunningBond": {"source": "KartaView photo 555110458 and Cartilla de Andenes", "texture": "rectangular_clay_running-bond_albedo.jpg", "normal": "rectangular_clay_running-bond_normal.png", "roughness": "rectangular_clay_running-bond_roughness.png", "repeatMeters": 1.6},
+    "ground.claySquare": {"source": "KartaView photo 555112714 and Cartilla de Andenes", "texture": "square_clay_grid_albedo.jpg", "normal": "square_clay_grid_normal.png", "roughness": "square_clay_grid_roughness.png", "repeatMeters": 1.6},
+    "ground.brickPavers": {"source": "TX.terra", "texture": "herringbone_pavement_03.jpg", "repeatMeters": 2.5, "recipeTint": "#A9603F"},
+    "ground.grass": {"source": "TX.grass", "texture": "grass_ground.jpg", "repeatMeters": 11, "recipeTint": "#B9E08C"},
+    "tree.leaves": {"source": "src/prep/scenegame/scene_game.html, GREENS", "tints": ["#34502C", "#3F5A30", "#4B6535", "#2C4428", "#566B38", "#3A5433"], "roughness": 1},
+    "ground.dirt": {"source": "TX.dirt", "texture": "withered_grass.jpg", "repeatMeters": 6},
+    "road.curb": {"source": "TX.curb", "texture": "concrete_floor_worn_001.jpg", "repeatMeters": 3, "tint": "#FFFFFF"},
+    "barrier.iron": {"source": "IDRD historical M-70 black steel finish", "color": "#343A3E"},
+    "barrier.masonry": {"source": "OSM brick wall and repository masonry texture", "texture": "red_brick_03.jpg", "repeatMeters": 1.05, "tint": "#FFFFFF"},
+    "road.separator": {"source": "RMAT.sep", "texture": "concrete_floor_worn_001.jpg", "repeatMeters": 3, "tint": "#B9B6AE"},
+    "road.separator.busway": {"source": "KartaView sequence 3182418, Alcalá and Calle 140", "texture": "concrete_floor_worn_001.jpg", "repeatMeters": 1.6, "tint": "#E7BE52"},
+    "road.paint.white": {"source": "Manual de Señalización Vial 2024, Annex I", "color": "#FEFEFE"},
+    "road.paint.yellow": {"source": "Manual de Señalización Vial 2024, Annex I", "color": "#FFCC29"},
+    "sign.red": {"source": "Manual de Señalización Vial 2024, Annex I", "color": "#ED3237"},
+    "sign.black": {"source": "Manual de Señalización Vial 2024, Annex I", "color": "#373435"},
+    "sign.galvanized": {"source": "Manual de Señalización Vial 2024, §2.1.5", "color": "#9AA0A4"},
+    "road.marking": {"source": "RMAT.line", "color": "#D6D4CC", "opacity": 0.78},
+    "road.tactile": {"source": "RMAT.tact", "texture": "concrete_floor_worn_001.jpg", "repeatMeters": 3, "tint": "#B9A56A"},
+    "bridge.deck": {"source": "deckMat", "texture": "concrete_floor_worn_001.jpg", "repeatMeters": 3, "tint": "#B5B2AA"},
+    "bridge.unalWalk": {"source": "FB.deckMat, grooved concrete of the built station footbridge", "repeatAlongMeters": 3},
+    "bridge.footdeck": {"source": "FB.deckMat", "tint": "#DCDCD8"},
+    "building.brick": {"source": "FAC.brick", "texture": "brick_4.jpg", "tints": ["#FFFFFF", "#F4ECE4", "#E8DCD2", "#FFF4E8"]},
+    "building.concrete": {"source": "FAC.conc", "tints": ["#F2ECDC", "#E2DED6", "#D2CFC8", "#F4EEDE", "#E6D9C0"]},
+    "building.house": {"source": "FAC.house"},
+    "building.university": {"source": "FAC.uni"},
+    "building.sandstone": {"source": "IDPC Templete del Libertador inventory, dressed sandstone", "texture": "concrete_floor_worn_001.jpg", "repeatMeters": 2.4, "tint": "#E5D4B8"},
+    "building.roof": {"source": "TX.roof", "texture": "concrete_floor_worn_001.jpg", "repeatMeters": 16},
+    "station.floor": {"source": "M.floor", "color": "#5D6064"},
+    "station.louvre": {"source": "M.slat", "color": "#92969A"},
+    "station.steel": {"source": "M.steel", "color": "#9A9FA4"},
+    "station.yellow": {"source": "M.yellow", "color": "#D9A400"},
+    "station.red": {"source": "M.red", "color": "#C4161C"},
+    "station.glass": {"source": "M.glass", "color": "#BFD6DC", "opacity": 0.25},
+    "water.channel": {"source": "Surveyed canal surfaces", "color": "#426253", "opacity": 0.86}
+  },
+  "assets": {
+    "station.standard": {
+      "source": "src/prep/scenegame/station_lib.js#buildStation",
+      "pivot": "platform floor, centerline, first carriage module start, +Z advances along the platform; fare section extends into -Z",
+      "parameters": ["len", "fit", "fare", "name", "wagon", "doorBays", "openBays", "endWall", "startWall", "roof", "wall"]
+    },
+    "station.eldorado": {
+      "source": "game/build/assets/eldorado.glb",
+      "pivot": "retained existing map placement",
+      "parameters": []
+    },
+    "bridge.foot": {
+      "source": "src/prep/scenegame/scene_game.html",
+      "reference": "src/prep/in/bridge.glb",
+      "pivot": "take the authored geometry and deck/collider dimensions from the surveyed bridge input",
+      "parameters": []
+    },
+    "signal.parametric": {
+      "source": "Site source tools/traffic-lights/Parametric-Traffic-Light.blend",
+      "pivot": "base center at grade, signal heads face +Z, arm extends toward -X",
+      "parameters": ["poleHeight", "armLength", "lamp"]
+    },
+    "utility.pole": {
+      "source": "src/prep/scenegame/scene_game.html",
+      "pivot": "shaft base at grade",
+      "parameters": ["height", "kind"]
+    },
+    "bus.transmilenio": {"source": "game/build/assets/bus.glb", "parameters": []},
+    "bus.sitp": {"source": "game/build/assets/props/sitp_bus.glb", "parameters": []},
+    "traffic.taxiSedan": {"source": "game/build/assets/props/taxi_sedan.glb", "parameters": []},
+    "traffic.taxiHatch": {"source": "game/build/assets/props/taxi_hatch.glb", "parameters": []},
+    "traffic.motorcycle": {"source": "game/build/assets/props/moto.glb", "parameters": []},
+    "traffic.suv": {"source": "game/build/assets/props/suv.glb", "parameters": []},
+    "traffic.van": {"source": "game/build/assets/props/van.glb", "parameters": []},
+    "traffic.pickup": {"source": "game/build/assets/props/pickup.glb", "parameters": []}
+  }
+}

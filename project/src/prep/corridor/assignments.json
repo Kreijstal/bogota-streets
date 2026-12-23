@@ -1,0 +1,2680 @@
+{
+  "contractVersion": 2,
+  "name": "Mazurén–San Mateo corridor",
+  "note": "The crossings are alignment references. Surveyed road and path ports are supplied in tile handoffs.",
+  "routes": {
+    "G46": {
+      "mapMeters": 29073.6,
+      "tiles": 58
+    },
+    "B46": {
+      "mapMeters": 28625.7,
+      "tiles": 57
+    }
+  },
+  "tiles": {
+    "-10_7": {
+      "originXZ": [
+        -6400,
+        4480
+      ],
+      "routeMeters": {
+        "G46": 652.2,
+        "B46": 652.5
+      },
+      "referenceCrossings": [
+        "G46-039",
+        "G46-040",
+        "B46-017",
+        "B46-018"
+      ],
+      "stations": [
+        {
+          "id": "station-86",
+          "name": "Alquería",
+          "bays": 2,
+          "southboundMeters": 20415,
+          "mapXZ": [
+            -6099.89,
+            4706.85
+          ]
+        }
+      ]
+    },
+    "-11_7": {
+      "originXZ": [
+        -7040,
+        4480
+      ],
+      "routeMeters": {
+        "G46": 648.6,
+        "B46": 648.2
+      },
+      "referenceCrossings": [
+        "G46-040",
+        "G46-041",
+        "B46-016",
+        "B46-017"
+      ],
+      "stations": [
+        {
+          "id": "station-146",
+          "name": "Venecia",
+          "bays": 2,
+          "southboundMeters": 21362,
+          "mapXZ": [
+            -7029.11,
+            4558.14
+          ]
+        }
+      ]
+    },
+    "-12_7": {
+      "originXZ": [
+        -7680,
+        4480
+      ],
+      "routeMeters": {
+        "G46": 646.1,
+        "B46": 645.9
+      },
+      "referenceCrossings": [
+        "G46-041",
+        "G46-042",
+        "B46-015",
+        "B46-016"
+      ],
+      "stations": [
+        {
+          "id": "station-138",
+          "name": "Sevillana",
+          "bays": 2,
+          "southboundMeters": 21894,
+          "mapXZ": [
+            -7556.9,
+            4610.75
+          ]
+        }
+      ]
+    },
+    "-13_6": {
+      "originXZ": [
+        -8320,
+        3840
+      ],
+      "routeMeters": {
+        "G46": 85.9,
+        "B46": 46.6
+      },
+      "referenceCrossings": [
+        "G46-043",
+        "G46-044",
+        "B46-013",
+        "B46-014"
+      ],
+      "stations": []
+    },
+    "-13_7": {
+      "originXZ": [
+        -8320,
+        4480
+      ],
+      "routeMeters": {
+        "G46": 573.1,
+        "B46": 611.0
+      },
+      "referenceCrossings": [
+        "G46-042",
+        "G46-043",
+        "B46-014",
+        "B46-015"
+      ],
+      "stations": []
+    },
+    "-14_6": {
+      "originXZ": [
+        -8960,
+        3840
+      ],
+      "routeMeters": {
+        "G46": 346.2,
+        "B46": 220.4
+      },
+      "referenceCrossings": [
+        "G46-044",
+        "G46-045",
+        "B46-012",
+        "B46-013"
+      ],
+      "stations": [
+        {
+          "id": "station-136",
+          "name": "CC Paseo Villa del Río - Madelena",
+          "bays": 2,
+          "southboundMeters": 22966,
+          "mapXZ": [
+            -8607.74,
+            4479.64
+          ]
+        }
+      ]
+    },
+    "-14_7": {
+      "originXZ": [
+        -8960,
+        4480
+      ],
+      "routeMeters": {
+        "G46": 296.7,
+        "B46": 422.0
+      },
+      "referenceCrossings": [
+        "G46-045",
+        "G46-046",
+        "B46-011",
+        "B46-012"
+      ],
+      "stations": []
+    },
+    "-15_7": {
+      "originXZ": [
+        -9600,
+        4480
+      ],
+      "routeMeters": {
+        "G46": 640.7,
+        "B46": 641.0
+      },
+      "referenceCrossings": [
+        "G46-046",
+        "G46-047",
+        "B46-010",
+        "B46-011"
+      ],
+      "stations": [
+        {
+          "id": "station-118",
+          "name": "Perdomo",
+          "bays": 2,
+          "southboundMeters": 23866,
+          "mapXZ": [
+            -9505.71,
+            4535.65
+          ]
+        }
+      ]
+    },
+    "-16_6": {
+      "originXZ": [
+        -10240,
+        3840
+      ],
+      "routeMeters": {},
+      "referenceCrossings": [],
+      "stations": [
+        {
+          "id": "station-6",
+          "name": "Portal Sur - JFK Coop. Financiera",
+          "bays": 1,
+          "southboundMeters": 24373,
+          "mapXZ": [
+            -9996.88,
+            4399.44
+          ]
+        }
+      ]
+    },
+    "-16_7": {
+      "originXZ": [
+        -10240,
+        4480
+      ],
+      "routeMeters": {
+        "G46": 648.6,
+        "B46": 643.9
+      },
+      "referenceCrossings": [
+        "G46-047",
+        "G46-048",
+        "B46-009",
+        "B46-010"
+      ],
+      "stations": []
+    },
+    "-17_6": {
+      "originXZ": [
+        -10880,
+        3840
+      ],
+      "routeMeters": {
+        "G46": 638.7,
+        "B46": 509.2
+      },
+      "referenceCrossings": [
+        "G46-049",
+        "G46-050",
+        "B46-007",
+        "B46-008"
+      ],
+      "stations": []
+    },
+    "-17_7": {
+      "originXZ": [
+        -10880,
+        4480
+      ],
+      "routeMeters": {
+        "G46": 8.7,
+        "B46": 136.7
+      },
+      "referenceCrossings": [
+        "G46-048",
+        "G46-049",
+        "B46-008",
+        "B46-009"
+      ],
+      "stations": []
+    },
+    "-18_6": {
+      "originXZ": [
+        -11520,
+        3840
+      ],
+      "routeMeters": {
+        "G46": 642.0,
+        "B46": 642.1
+      },
+      "referenceCrossings": [
+        "G46-050",
+        "G46-051",
+        "B46-006",
+        "B46-007"
+      ],
+      "stations": [
+        {
+          "id": "station-87",
+          "name": "Bosa",
+          "bays": 2,
+          "southboundMeters": 25686,
+          "mapXZ": [
+            -11309.12,
+            4414.26
+          ]
+        }
+      ]
+    },
+    "-19_6": {
+      "originXZ": [
+        -12160,
+        3840
+      ],
+      "routeMeters": {
+        "G46": 134.9,
+        "B46": 108.2
+      },
+      "referenceCrossings": [
+        "G46-051",
+        "G46-052",
+        "B46-005",
+        "B46-006"
+      ],
+      "stations": []
+    },
+    "-19_7": {
+      "originXZ": [
+        -12160,
+        4480
+      ],
+      "routeMeters": {
+        "G46": 561.4,
+        "B46": 588.6
+      },
+      "referenceCrossings": [
+        "G46-052",
+        "G46-053",
+        "B46-004",
+        "B46-005"
+      ],
+      "stations": [
+        {
+          "id": "station-71",
+          "name": "La Despensa",
+          "bays": 2,
+          "southboundMeters": 26501,
+          "mapXZ": [
+            -12074.14,
+            4665.32
+          ]
+        }
+      ]
+    },
+    "-1_-1": {
+      "originXZ": [
+        -640,
+        -640
+      ],
+      "routeMeters": {
+        "G46": 164.7
+      },
+      "referenceCrossings": [
+        "G46-022",
+        "G46-023"
+      ],
+      "stations": [
+        {
+          "id": "station-28",
+          "name": "Universidad Nacional",
+          "bays": 3,
+          "southboundMeters": 11832,
+          "mapXZ": [
+            -8.8,
+            -35.73
+          ]
+        }
+      ]
+    },
+    "-1_0": {
+      "originXZ": [
+        -640,
+        0
+      ],
+      "routeMeters": {
+        "G46": 642.8,
+        "B46": 630.7
+      },
+      "referenceCrossings": [
+        "G46-023",
+        "G46-024",
+        "B46-033",
+        "B46-034"
+      ],
+      "stations": []
+    },
+    "-1_1": {
+      "originXZ": [
+        -640,
+        640
+      ],
+      "routeMeters": {
+        "G46": 739.9,
+        "B46": 727.9
+      },
+      "referenceCrossings": [
+        "G46-024",
+        "G46-025",
+        "B46-032",
+        "B46-033"
+      ],
+      "stations": [
+        {
+          "id": "station-84",
+          "name": "AV. El Dorado",
+          "bays": 2,
+          "southboundMeters": 12549,
+          "mapXZ": [
+            -64.18,
+            678.42
+          ]
+        }
+      ]
+    },
+    "-1_2": {
+      "originXZ": [
+        -640,
+        1280
+      ],
+      "routeMeters": {
+        "G46": 404.0,
+        "B46": 430.0
+      },
+      "referenceCrossings": [
+        "G46-025",
+        "G46-026",
+        "B46-031",
+        "B46-032"
+      ],
+      "stations": [
+        {
+          "id": "station-88",
+          "name": "CAD",
+          "bays": 2,
+          "southboundMeters": 13505,
+          "mapXZ": [
+            -538.9,
+            1481.5
+          ]
+        }
+      ]
+    },
+    "-20_7": {
+      "originXZ": [
+        -12800,
+        4480
+      ],
+      "routeMeters": {
+        "G46": 711.9,
+        "B46": 710.6
+      },
+      "referenceCrossings": [
+        "G46-053",
+        "G46-054",
+        "B46-003",
+        "B46-004"
+      ],
+      "stations": [
+        {
+          "id": "station-41",
+          "name": "León XIII",
+          "bays": 2,
+          "southboundMeters": 27119,
+          "mapXZ": [
+            -12630.75,
+            4934.44
+          ]
+        }
+      ]
+    },
+    "-21_7": {
+      "originXZ": [
+        -13440,
+        4480
+      ],
+      "routeMeters": {
+        "G46": 226.5,
+        "B46": 206.2
+      },
+      "referenceCrossings": [
+        "G46-054",
+        "G46-055",
+        "B46-002",
+        "B46-003"
+      ],
+      "stations": []
+    },
+    "-21_8": {
+      "originXZ": [
+        -13440,
+        5120
+      ],
+      "routeMeters": {
+        "G46": 488.3,
+        "B46": 510.4
+      },
+      "referenceCrossings": [
+        "G46-055",
+        "G46-056",
+        "B46-001",
+        "B46-002"
+      ],
+      "stations": [
+        {
+          "id": "station-45",
+          "name": "Terreros - Hospital Cardio Vascular",
+          "bays": 3,
+          "southboundMeters": 27913,
+          "mapXZ": [
+            -13340.16,
+            5288.12
+          ]
+        }
+      ]
+    },
+    "-22_8": {
+      "originXZ": [
+        -14080,
+        5120
+      ],
+      "routeMeters": {
+        "G46": 824.1,
+        "B46": 608.8
+      },
+      "referenceCrossings": [
+        "G46-056",
+        "G46-057",
+        "G46-058",
+        "B46-001"
+      ],
+      "stations": [
+        {
+          "id": "station-137",
+          "name": "San Mateo - CC Unisur",
+          "bays": 3,
+          "southboundMeters": 28652,
+          "mapXZ": [
+            -13998.58,
+            5618.34
+          ]
+        }
+      ]
+    },
+    "-23_8": {
+      "originXZ": [
+        -14720,
+        5120
+      ],
+      "routeMeters": {
+        "G46": 229.5
+      },
+      "referenceCrossings": [
+        "G46-057",
+        "G46-058"
+      ],
+      "stations": []
+    },
+    "-2_2": {
+      "originXZ": [
+        -1280,
+        1280
+      ],
+      "routeMeters": {
+        "G46": 427.9,
+        "B46": 405.8
+      },
+      "referenceCrossings": [
+        "G46-026",
+        "G46-027",
+        "B46-030",
+        "B46-031"
+      ],
+      "stations": []
+    },
+    "-2_3": {
+      "originXZ": [
+        -1280,
+        1920
+      ],
+      "routeMeters": {
+        "G46": 575.6,
+        "B46": 594.0
+      },
+      "referenceCrossings": [
+        "G46-027",
+        "G46-028",
+        "B46-029",
+        "B46-030"
+      ],
+      "stations": [
+        {
+          "id": "station-42",
+          "name": "Paloquemao",
+          "bays": 2,
+          "southboundMeters": 14438,
+          "mapXZ": [
+            -1137.11,
+            2198.24
+          ]
+        }
+      ]
+    },
+    "-3_3": {
+      "originXZ": [
+        -1920,
+        1920
+      ],
+      "routeMeters": {
+        "G46": 252.5,
+        "B46": 239.4
+      },
+      "referenceCrossings": [
+        "G46-028",
+        "G46-029",
+        "B46-028",
+        "B46-029"
+      ],
+      "stations": []
+    },
+    "-3_4": {
+      "originXZ": [
+        -1920,
+        2560
+      ],
+      "routeMeters": {
+        "G46": 751.8,
+        "B46": 768.2
+      },
+      "referenceCrossings": [
+        "G46-029",
+        "G46-030",
+        "B46-027",
+        "B46-028"
+      ],
+      "stations": [
+        {
+          "id": "station-14",
+          "name": "Ricaurte - NQS",
+          "bays": 3,
+          "southboundMeters": 15190,
+          "mapXZ": [
+            -1616.5,
+            2776.93
+          ]
+        }
+      ]
+    },
+    "-4_4": {
+      "originXZ": [
+        -2560,
+        2560
+      ],
+      "routeMeters": {
+        "G46": 77.4,
+        "B46": 60.2
+      },
+      "referenceCrossings": [
+        "G46-030",
+        "G46-031",
+        "B46-026",
+        "B46-027"
+      ],
+      "stations": []
+    },
+    "-4_5": {
+      "originXZ": [
+        -2560,
+        3200
+      ],
+      "routeMeters": {
+        "G46": 876.0,
+        "B46": 870.1
+      },
+      "referenceCrossings": [
+        "G46-031",
+        "G46-032",
+        "B46-025",
+        "B46-026"
+      ],
+      "stations": [
+        {
+          "id": "station-77",
+          "name": "Comuneros",
+          "bays": 2,
+          "southboundMeters": 16262,
+          "mapXZ": [
+            -2284.21,
+            3596.68
+          ]
+        }
+      ]
+    },
+    "-4_6": {
+      "originXZ": [
+        -2560,
+        3840
+      ],
+      "routeMeters": {
+        "G46": 24.1,
+        "B46": 47.4
+      },
+      "referenceCrossings": [
+        "G46-032",
+        "G46-033",
+        "B46-024",
+        "B46-025"
+      ],
+      "stations": []
+    },
+    "-5_6": {
+      "originXZ": [
+        -3200,
+        3840
+      ],
+      "routeMeters": {
+        "G46": 783.8,
+        "B46": 780.0
+      },
+      "referenceCrossings": [
+        "G46-033",
+        "G46-034",
+        "B46-023",
+        "B46-024"
+      ],
+      "stations": [
+        {
+          "id": "station-130",
+          "name": "Santa Isabel",
+          "bays": 2,
+          "southboundMeters": 16679,
+          "mapXZ": [
+            -2587.24,
+            3883.91
+          ]
+        }
+      ]
+    },
+    "-6_6": {
+      "originXZ": [
+        -3840,
+        3840
+      ],
+      "routeMeters": {
+        "G46": 615.7,
+        "B46": 582.1
+      },
+      "referenceCrossings": [
+        "G46-034",
+        "G46-035",
+        "B46-022",
+        "B46-023"
+      ],
+      "stations": [
+        {
+          "id": "station-142",
+          "name": "SENA",
+          "bays": 2,
+          "southboundMeters": 17729,
+          "mapXZ": [
+            -3475.2,
+            4365.21
+          ]
+        }
+      ]
+    },
+    "-6_7": {
+      "originXZ": [
+        -3840,
+        4480
+      ],
+      "routeMeters": {
+        "G46": 79.9,
+        "B46": 113.8
+      },
+      "referenceCrossings": [
+        "G46-035",
+        "G46-036",
+        "B46-021",
+        "B46-022"
+      ],
+      "stations": []
+    },
+    "-7_7": {
+      "originXZ": [
+        -4480,
+        4480
+      ],
+      "routeMeters": {
+        "G46": 663.9,
+        "B46": 663.6
+      },
+      "referenceCrossings": [
+        "G46-036",
+        "G46-037",
+        "B46-020",
+        "B46-021"
+      ],
+      "stations": [
+        {
+          "id": "station-96",
+          "name": "NQS - Calle 30 S",
+          "bays": 2,
+          "southboundMeters": 18581,
+          "mapXZ": [
+            -4280.37,
+            4645.83
+          ]
+        }
+      ]
+    },
+    "-8_7": {
+      "originXZ": [
+        -5120,
+        4480
+      ],
+      "routeMeters": {
+        "G46": 646.4,
+        "B46": 646.1
+      },
+      "referenceCrossings": [
+        "G46-037",
+        "G46-038",
+        "B46-019",
+        "B46-020"
+      ],
+      "stations": [
+        {
+          "id": "station-32",
+          "name": "NQS - Calle 38A S",
+          "bays": 2,
+          "southboundMeters": 19242,
+          "mapXZ": [
+            -4931.59,
+            4762.13
+          ]
+        }
+      ]
+    },
+    "-9_7": {
+      "originXZ": [
+        -5760,
+        4480
+      ],
+      "routeMeters": {
+        "G46": 640.9,
+        "B46": 641.7
+      },
+      "referenceCrossings": [
+        "G46-038",
+        "G46-039",
+        "B46-018",
+        "B46-019"
+      ],
+      "stations": [
+        {
+          "id": "station-111",
+          "name": "General Santander",
+          "bays": 3,
+          "southboundMeters": 19885,
+          "mapXZ": [
+            -5574.93,
+            4780.8
+          ]
+        }
+      ]
+    },
+    "0_-1": {
+      "originXZ": [
+        0,
+        -640
+      ],
+      "routeMeters": {
+        "G46": 476.9,
+        "B46": 641.5
+      },
+      "referenceCrossings": [
+        "G46-021",
+        "G46-022",
+        "B46-035",
+        "B46-036"
+      ],
+      "stations": []
+    },
+    "0_-2": {
+      "originXZ": [
+        0,
+        -1280
+      ],
+      "routeMeters": {
+        "G46": 641.9,
+        "B46": 642.7
+      },
+      "referenceCrossings": [
+        "G46-020",
+        "G46-021",
+        "B46-036",
+        "B46-037"
+      ],
+      "stations": [
+        {
+          "id": "station-11",
+          "name": "Campín - UAN",
+          "bays": 2,
+          "southboundMeters": 10914,
+          "mapXZ": [
+            54.48,
+            -951.1
+          ]
+        }
+      ]
+    },
+    "0_-3": {
+      "originXZ": [
+        0,
+        -1920
+      ],
+      "routeMeters": {
+        "G46": 642.1,
+        "B46": 641.9
+      },
+      "referenceCrossings": [
+        "G46-019",
+        "G46-020",
+        "B46-037",
+        "B46-038"
+      ],
+      "stations": [
+        {
+          "id": "station-92",
+          "name": "Movistar Arena",
+          "bays": 2,
+          "southboundMeters": 10399,
+          "mapXZ": [
+            93.54,
+            -1464.76
+          ]
+        }
+      ]
+    },
+    "0_-4": {
+      "originXZ": [
+        0,
+        -2560
+      ],
+      "routeMeters": {
+        "G46": 648.9,
+        "B46": 652.6
+      },
+      "referenceCrossings": [
+        "G46-018",
+        "G46-019",
+        "B46-038",
+        "B46-039"
+      ],
+      "stations": [
+        {
+          "id": "station-33",
+          "name": "7 de Agosto",
+          "bays": 2,
+          "southboundMeters": 9593,
+          "mapXZ": [
+            171.42,
+            -2267.18
+          ]
+        }
+      ]
+    },
+    "0_-5": {
+      "originXZ": [
+        0,
+        -3200
+      ],
+      "routeMeters": {
+        "G46": 677.6,
+        "B46": 683.2
+      },
+      "referenceCrossings": [
+        "G46-017",
+        "G46-018",
+        "B46-039",
+        "B46-040"
+      ],
+      "stations": []
+    },
+    "0_-6": {
+      "originXZ": [
+        0,
+        -3840
+      ],
+      "routeMeters": {
+        "G46": 295.9,
+        "B46": 238.1
+      },
+      "referenceCrossings": [
+        "G46-016",
+        "G46-017",
+        "B46-040",
+        "B46-041"
+      ],
+      "stations": [
+        {
+          "id": "station-9",
+          "name": "AV. Chile",
+          "bays": 3,
+          "southboundMeters": 8513,
+          "mapXZ": [
+            524.69,
+            -3267.44
+          ]
+        }
+      ]
+    },
+    "0_0": {
+      "originXZ": [
+        0,
+        0
+      ],
+      "routeMeters": {
+        "B46": 11.8
+      },
+      "referenceCrossings": [
+        "B46-034",
+        "B46-035"
+      ],
+      "stations": []
+    },
+    "1_-6": {
+      "originXZ": [
+        640,
+        -3840
+      ],
+      "routeMeters": {
+        "G46": 552.0,
+        "B46": 603.9
+      },
+      "referenceCrossings": [
+        "G46-015",
+        "G46-016",
+        "B46-041",
+        "B46-042"
+      ],
+      "stations": [
+        {
+          "id": "station-16",
+          "name": "Calle 75",
+          "bays": 2,
+          "southboundMeters": 7958,
+          "mapXZ": [
+            880.71,
+            -3692.92
+          ]
+        }
+      ]
+    },
+    "1_-7": {
+      "originXZ": [
+        640,
+        -4480
+      ],
+      "routeMeters": {
+        "G46": 373.8,
+        "B46": 332.7
+      },
+      "referenceCrossings": [
+        "G46-014",
+        "G46-015",
+        "B46-042",
+        "B46-043"
+      ],
+      "stations": []
+    },
+    "2_-7": {
+      "originXZ": [
+        1280,
+        -4480
+      ],
+      "routeMeters": {
+        "G46": 742.8,
+        "B46": 741.0
+      },
+      "referenceCrossings": [
+        "G46-013",
+        "G46-014",
+        "B46-043",
+        "B46-044"
+      ],
+      "stations": [
+        {
+          "id": "station-68",
+          "name": "La Castellana",
+          "bays": 2,
+          "southboundMeters": 6972,
+          "mapXZ": [
+            1648.98,
+            -4290.5
+          ]
+        }
+      ]
+    },
+    "3_-10": {
+      "originXZ": [
+        1920,
+        -6400
+      ],
+      "routeMeters": {
+        "G46": 455.3,
+        "B46": 396.2
+      },
+      "referenceCrossings": [
+        "G46-009",
+        "G46-010",
+        "B46-047",
+        "B46-048"
+      ],
+      "stations": []
+    },
+    "3_-7": {
+      "originXZ": [
+        1920,
+        -4480
+      ],
+      "routeMeters": {
+        "G46": 35.7,
+        "B46": 97.9
+      },
+      "referenceCrossings": [
+        "G46-012",
+        "G46-013",
+        "B46-044",
+        "B46-045"
+      ],
+      "stations": []
+    },
+    "3_-8": {
+      "originXZ": [
+        1920,
+        -5120
+      ],
+      "routeMeters": {
+        "G46": 841.5,
+        "B46": 813.2
+      },
+      "referenceCrossings": [
+        "G46-011",
+        "G46-012",
+        "B46-045",
+        "B46-046"
+      ],
+      "stations": []
+    },
+    "3_-9": {
+      "originXZ": [
+        1920,
+        -5760
+      ],
+      "routeMeters": {
+        "G46": 649.0,
+        "B46": 648.4
+      },
+      "referenceCrossings": [
+        "G46-010",
+        "G46-011",
+        "B46-046",
+        "B46-047"
+      ],
+      "stations": [
+        {
+          "id": "station-55",
+          "name": "Calle 100 - Marketmedios",
+          "bays": 3,
+          "southboundMeters": 5679,
+          "mapXZ": [
+            2395.28,
+            -5213.5
+          ]
+        }
+      ]
+    },
+    "4_-10": {
+      "originXZ": [
+        2560,
+        -6400
+      ],
+      "routeMeters": {
+        "G46": 194.1,
+        "B46": 253.0
+      },
+      "referenceCrossings": [
+        "G46-008",
+        "G46-009",
+        "B46-048",
+        "B46-049"
+      ],
+      "stations": [
+        {
+          "id": "station-64",
+          "name": "Calle 106 - Maletas Explora",
+          "bays": 2,
+          "southboundMeters": 4665,
+          "mapXZ": [
+            2565.03,
+            -6212.33
+          ]
+        }
+      ]
+    },
+    "4_-11": {
+      "originXZ": [
+        2560,
+        -7040
+      ],
+      "routeMeters": {
+        "G46": 648.6,
+        "B46": 649.0
+      },
+      "referenceCrossings": [
+        "G46-007",
+        "G46-008",
+        "B46-049",
+        "B46-050"
+      ],
+      "stations": [
+        {
+          "id": "station-54",
+          "name": "Pepe Sierra UTEL Universidad",
+          "bays": 2,
+          "southboundMeters": 4088,
+          "mapXZ": [
+            2661.96,
+            -6781.16
+          ]
+        }
+      ]
+    },
+    "4_-12": {
+      "originXZ": [
+        2560,
+        -7680
+      ],
+      "routeMeters": {
+        "G46": 649.4,
+        "B46": 648.7
+      },
+      "referenceCrossings": [
+        "G46-006",
+        "G46-007",
+        "B46-050",
+        "B46-051"
+      ],
+      "stations": [
+        {
+          "id": "station-61",
+          "name": "Calle 127 - L'Oréal Paris",
+          "bays": 2,
+          "southboundMeters": 3358,
+          "mapXZ": [
+            2784.11,
+            -7501.0
+          ]
+        }
+      ]
+    },
+    "4_-13": {
+      "originXZ": [
+        2560,
+        -8320
+      ],
+      "routeMeters": {
+        "G46": 648.8,
+        "B46": 649.3
+      },
+      "referenceCrossings": [
+        "G46-005",
+        "G46-006",
+        "B46-051",
+        "B46-052"
+      ],
+      "stations": []
+    },
+    "4_-14": {
+      "originXZ": [
+        2560,
+        -8960
+      ],
+      "routeMeters": {
+        "G46": 648.9,
+        "B46": 648.9
+      },
+      "referenceCrossings": [
+        "G46-004",
+        "G46-005",
+        "B46-052",
+        "B46-053"
+      ],
+      "stations": [
+        {
+          "id": "station-51",
+          "name": "Prado",
+          "bays": 3,
+          "southboundMeters": 2246,
+          "mapXZ": [
+            2967.14,
+            -8598.06
+          ]
+        }
+      ]
+    },
+    "4_-15": {
+      "originXZ": [
+        2560,
+        -9600
+      ],
+      "routeMeters": {
+        "G46": 648.5,
+        "B46": 650.0
+      },
+      "referenceCrossings": [
+        "G46-003",
+        "G46-004",
+        "B46-053",
+        "B46-054"
+      ],
+      "stations": [
+        {
+          "id": "station-58",
+          "name": "Alcalá – Colegio S. Tomás Dominicos",
+          "bays": 3,
+          "southboundMeters": 1506,
+          "mapXZ": [
+            3089.09,
+            -9327.82
+          ]
+        }
+      ]
+    },
+    "4_-16": {
+      "originXZ": [
+        2560,
+        -10240
+      ],
+      "routeMeters": {
+        "G46": 437.6,
+        "B46": 381.7
+      },
+      "referenceCrossings": [
+        "G46-002",
+        "G46-003",
+        "B46-054",
+        "B46-055"
+      ],
+      "stations": [
+        {
+          "id": "station-56",
+          "name": "Calle 142",
+          "bays": 2,
+          "southboundMeters": 867,
+          "mapXZ": [
+            3194.26,
+            -9957.35
+          ]
+        }
+      ]
+    },
+    "5_-16": {
+      "originXZ": [
+        3200,
+        -10240
+      ],
+      "routeMeters": {
+        "G46": 211.5,
+        "B46": 266.7
+      },
+      "referenceCrossings": [
+        "G46-001",
+        "G46-002",
+        "B46-055",
+        "B46-056"
+      ],
+      "stations": []
+    },
+    "5_-17": {
+      "originXZ": [
+        3200,
+        -10880
+      ],
+      "routeMeters": {
+        "G46": 581.8,
+        "B46": 579.9
+      },
+      "referenceCrossings": [
+        "G46-001",
+        "B46-056"
+      ],
+      "stations": [
+        {
+          "id": "station-65",
+          "name": "Mazurén",
+          "bays": 3,
+          "southboundMeters": 0,
+          "mapXZ": [
+            3338.33,
+            -10812.41
+          ]
+        },
+        {
+          "id": "station-59",
+          "name": "Calle 146",
+          "bays": 3,
+          "southboundMeters": 414,
+          "mapXZ": [
+            3270.36,
+            -10404.35
+          ]
+        }
+      ]
+    }
+  },
+  "routeReferenceCrossings": [
+    {
+      "id": "G46-001",
+      "route": "G46",
+      "fromTile": "5_-17",
+      "toTile": "5_-16",
+      "mapXZ": [
+        3233.94,
+        -10240.0
+      ],
+      "mapMeters": 581.8
+    },
+    {
+      "id": "G46-002",
+      "route": "G46",
+      "fromTile": "5_-16",
+      "toTile": "4_-16",
+      "mapXZ": [
+        3200.0,
+        -10031.21
+      ],
+      "mapMeters": 793.3
+    },
+    {
+      "id": "G46-003",
+      "route": "G46",
+      "fromTile": "4_-16",
+      "toTile": "4_-15",
+      "mapXZ": [
+        3126.35,
+        -9600.0
+      ],
+      "mapMeters": 1230.9
+    },
+    {
+      "id": "G46-004",
+      "route": "G46",
+      "fromTile": "4_-15",
+      "toTile": "4_-14",
+      "mapXZ": [
+        3021.88,
+        -8960.0
+      ],
+      "mapMeters": 1879.4
+    },
+    {
+      "id": "G46-005",
+      "route": "G46",
+      "fromTile": "4_-14",
+      "toTile": "4_-13",
+      "mapXZ": [
+        2914.67,
+        -8320.0
+      ],
+      "mapMeters": 2528.3
+    },
+    {
+      "id": "G46-006",
+      "route": "G46",
+      "fromTile": "4_-13",
+      "toTile": "4_-12",
+      "mapXZ": [
+        2808.11,
+        -7680.0
+      ],
+      "mapMeters": 3177.1
+    },
+    {
+      "id": "G46-007",
+      "route": "G46",
+      "fromTile": "4_-12",
+      "toTile": "4_-11",
+      "mapXZ": [
+        2698.34,
+        -7040.0
+      ],
+      "mapMeters": 3826.5
+    },
+    {
+      "id": "G46-008",
+      "route": "G46",
+      "fromTile": "4_-11",
+      "toTile": "4_-10",
+      "mapXZ": [
+        2593.7,
+        -6400.0
+      ],
+      "mapMeters": 4475.1
+    },
+    {
+      "id": "G46-009",
+      "route": "G46",
+      "fromTile": "4_-10",
+      "toTile": "3_-10",
+      "mapXZ": [
+        2560.0,
+        -6208.88
+      ],
+      "mapMeters": 4669.1
+    },
+    {
+      "id": "G46-010",
+      "route": "G46",
+      "fromTile": "3_-10",
+      "toTile": "3_-9",
+      "mapXZ": [
+        2484.07,
+        -5760.0
+      ],
+      "mapMeters": 5124.4
+    },
+    {
+      "id": "G46-011",
+      "route": "G46",
+      "fromTile": "3_-9",
+      "toTile": "3_-8",
+      "mapXZ": [
+        2377.36,
+        -5120.0
+      ],
+      "mapMeters": 5773.4
+    },
+    {
+      "id": "G46-012",
+      "route": "G46",
+      "fromTile": "3_-8",
+      "toTile": "3_-7",
+      "mapXZ": [
+        1950.85,
+        -4480.0
+      ],
+      "mapMeters": 6614.9
+    },
+    {
+      "id": "G46-013",
+      "route": "G46",
+      "fromTile": "3_-7",
+      "toTile": "2_-7",
+      "mapXZ": [
+        1920.0,
+        -4462.12
+      ],
+      "mapMeters": 6650.6
+    },
+    {
+      "id": "G46-014",
+      "route": "G46",
+      "fromTile": "2_-7",
+      "toTile": "1_-7",
+      "mapXZ": [
+        1280.0,
+        -4086.24
+      ],
+      "mapMeters": 7393.3
+    },
+    {
+      "id": "G46-015",
+      "route": "G46",
+      "fromTile": "1_-7",
+      "toTile": "1_-6",
+      "mapXZ": [
+        1000.65,
+        -3840.0
+      ],
+      "mapMeters": 7767.2
+    },
+    {
+      "id": "G46-016",
+      "route": "G46",
+      "fromTile": "1_-6",
+      "toTile": "0_-6",
+      "mapXZ": [
+        640.0,
+        -3423.63
+      ],
+      "mapMeters": 8319.1
+    },
+    {
+      "id": "G46-017",
+      "route": "G46",
+      "fromTile": "0_-6",
+      "toTile": "0_-5",
+      "mapXZ": [
+        446.3,
+        -3200.0
+      ],
+      "mapMeters": 8615.0
+    },
+    {
+      "id": "G46-018",
+      "route": "G46",
+      "fromTile": "0_-5",
+      "toTile": "0_-4",
+      "mapXZ": [
+        236.53,
+        -2560.0
+      ],
+      "mapMeters": 9292.5
+    },
+    {
+      "id": "G46-019",
+      "route": "G46",
+      "fromTile": "0_-4",
+      "toTile": "0_-3",
+      "mapXZ": [
+        134.78,
+        -1920.0
+      ],
+      "mapMeters": 9941.4
+    },
+    {
+      "id": "G46-020",
+      "route": "G46",
+      "fromTile": "0_-3",
+      "toTile": "0_-2",
+      "mapXZ": [
+        82.59,
+        -1280.0
+      ],
+      "mapMeters": 10583.6
+    },
+    {
+      "id": "G46-021",
+      "route": "G46",
+      "fromTile": "0_-2",
+      "toTile": "0_-1",
+      "mapXZ": [
+        33.94,
+        -640.0
+      ],
+      "mapMeters": 11225.5
+    },
+    {
+      "id": "G46-022",
+      "route": "G46",
+      "fromTile": "0_-1",
+      "toTile": "-1_-1",
+      "mapXZ": [
+        0.0,
+        -164.27
+      ],
+      "mapMeters": 11702.5
+    },
+    {
+      "id": "G46-023",
+      "route": "G46",
+      "fromTile": "-1_-1",
+      "toTile": "-1_0",
+      "mapXZ": [
+        -11.55,
+        0.0
+      ],
+      "mapMeters": 11867.1
+    },
+    {
+      "id": "G46-024",
+      "route": "G46",
+      "fromTile": "-1_0",
+      "toTile": "-1_1",
+      "mapXZ": [
+        -64.48,
+        640.0
+      ],
+      "mapMeters": 12509.9
+    },
+    {
+      "id": "G46-025",
+      "route": "G46",
+      "fromTile": "-1_1",
+      "toTile": "-1_2",
+      "mapXZ": [
+        -387.66,
+        1280.0
+      ],
+      "mapMeters": 13249.8
+    },
+    {
+      "id": "G46-026",
+      "route": "G46",
+      "fromTile": "-1_2",
+      "toTile": "-2_2",
+      "mapXZ": [
+        -640.0,
+        1592.44
+      ],
+      "mapMeters": 13653.8
+    },
+    {
+      "id": "G46-027",
+      "route": "G46",
+      "fromTile": "-2_2",
+      "toTile": "-2_3",
+      "mapXZ": [
+        -915.3,
+        1920.0
+      ],
+      "mapMeters": 14081.7
+    },
+    {
+      "id": "G46-028",
+      "route": "G46",
+      "fromTile": "-2_3",
+      "toTile": "-3_3",
+      "mapXZ": [
+        -1280.0,
+        2365.09
+      ],
+      "mapMeters": 14657.3
+    },
+    {
+      "id": "G46-029",
+      "route": "G46",
+      "fromTile": "-3_3",
+      "toTile": "-3_4",
+      "mapXZ": [
+        -1440.53,
+        2560.0
+      ],
+      "mapMeters": 14909.8
+    },
+    {
+      "id": "G46-030",
+      "route": "G46",
+      "fromTile": "-3_4",
+      "toTile": "-4_4",
+      "mapXZ": [
+        -1920.0,
+        3138.98
+      ],
+      "mapMeters": 15661.6
+    },
+    {
+      "id": "G46-031",
+      "route": "G46",
+      "fromTile": "-4_4",
+      "toTile": "-4_5",
+      "mapXZ": [
+        -1967.64,
+        3200.0
+      ],
+      "mapMeters": 15739.1
+    },
+    {
+      "id": "G46-032",
+      "route": "G46",
+      "fromTile": "-4_5",
+      "toTile": "-4_6",
+      "mapXZ": [
+        -2541.46,
+        3840.0
+      ],
+      "mapMeters": 16615.1
+    },
+    {
+      "id": "G46-033",
+      "route": "G46",
+      "fromTile": "-4_6",
+      "toTile": "-5_6",
+      "mapXZ": [
+        -2560.0,
+        3855.4
+      ],
+      "mapMeters": 16639.2
+    },
+    {
+      "id": "G46-034",
+      "route": "G46",
+      "fromTile": "-5_6",
+      "toTile": "-6_6",
+      "mapXZ": [
+        -3200.0,
+        4268.19
+      ],
+      "mapMeters": 17423.0
+    },
+    {
+      "id": "G46-035",
+      "route": "G46",
+      "fromTile": "-6_6",
+      "toTile": "-6_7",
+      "mapXZ": [
+        -3764.88,
+        4480.0
+      ],
+      "mapMeters": 18038.7
+    },
+    {
+      "id": "G46-036",
+      "route": "G46",
+      "fromTile": "-6_7",
+      "toTile": "-7_7",
+      "mapXZ": [
+        -3840.0,
+        4507.33
+      ],
+      "mapMeters": 18118.6
+    },
+    {
+      "id": "G46-037",
+      "route": "G46",
+      "fromTile": "-7_7",
+      "toTile": "-8_7",
+      "mapXZ": [
+        -4480.0,
+        4680.98
+      ],
+      "mapMeters": 18782.5
+    },
+    {
+      "id": "G46-038",
+      "route": "G46",
+      "fromTile": "-8_7",
+      "toTile": "-9_7",
+      "mapXZ": [
+        -5120.0,
+        4766.82
+      ],
+      "mapMeters": 19428.9
+    },
+    {
+      "id": "G46-039",
+      "route": "G46",
+      "fromTile": "-9_7",
+      "toTile": "-10_7",
+      "mapXZ": [
+        -5760.0,
+        4761.88
+      ],
+      "mapMeters": 20069.8
+    },
+    {
+      "id": "G46-040",
+      "route": "G46",
+      "fromTile": "-10_7",
+      "toTile": "-11_7",
+      "mapXZ": [
+        -6400.0,
+        4636.7
+      ],
+      "mapMeters": 20722.0
+    },
+    {
+      "id": "G46-041",
+      "route": "G46",
+      "fromTile": "-11_7",
+      "toTile": "-12_7",
+      "mapXZ": [
+        -7040.0,
+        4553.65
+      ],
+      "mapMeters": 21370.6
+    },
+    {
+      "id": "G46-042",
+      "route": "G46",
+      "fromTile": "-12_7",
+      "toTile": "-13_7",
+      "mapXZ": [
+        -7680.0,
+        4591.6
+      ],
+      "mapMeters": 22016.7
+    },
+    {
+      "id": "G46-043",
+      "route": "G46",
+      "fromTile": "-13_7",
+      "toTile": "-13_6",
+      "mapXZ": [
+        -8236.95,
+        4480.0
+      ],
+      "mapMeters": 22589.8
+    },
+    {
+      "id": "G46-044",
+      "route": "G46",
+      "fromTile": "-13_6",
+      "toTile": "-14_6",
+      "mapXZ": [
+        -8320.0,
+        4459.06
+      ],
+      "mapMeters": 22675.7
+    },
+    {
+      "id": "G46-045",
+      "route": "G46",
+      "fromTile": "-14_6",
+      "toTile": "-14_7",
+      "mapXZ": [
+        -8664.9,
+        4480.0
+      ],
+      "mapMeters": 23021.8
+    },
+    {
+      "id": "G46-046",
+      "route": "G46",
+      "fromTile": "-14_7",
+      "toTile": "-15_7",
+      "mapXZ": [
+        -8960.0,
+        4509.48
+      ],
+      "mapMeters": 23318.5
+    },
+    {
+      "id": "G46-047",
+      "route": "G46",
+      "fromTile": "-15_7",
+      "toTile": "-16_7",
+      "mapXZ": [
+        -9600.0,
+        4528.95
+      ],
+      "mapMeters": 23959.2
+    },
+    {
+      "id": "G46-048",
+      "route": "G46",
+      "fromTile": "-16_7",
+      "toTile": "-17_7",
+      "mapXZ": [
+        -10240.0,
+        4484.17
+      ],
+      "mapMeters": 24607.8
+    },
+    {
+      "id": "G46-049",
+      "route": "G46",
+      "fromTile": "-17_7",
+      "toTile": "-17_6",
+      "mapXZ": [
+        -10247.66,
+        4480.0
+      ],
+      "mapMeters": 24616.5
+    },
+    {
+      "id": "G46-050",
+      "route": "G46",
+      "fromTile": "-17_6",
+      "toTile": "-18_6",
+      "mapXZ": [
+        -10880.0,
+        4401.96
+      ],
+      "mapMeters": 25255.2
+    },
+    {
+      "id": "G46-051",
+      "route": "G46",
+      "fromTile": "-18_6",
+      "toTile": "-19_6",
+      "mapXZ": [
+        -11520.0,
+        4431.5
+      ],
+      "mapMeters": 25897.2
+    },
+    {
+      "id": "G46-052",
+      "route": "G46",
+      "fromTile": "-19_6",
+      "toTile": "-19_7",
+      "mapXZ": [
+        -11645.74,
+        4480.0
+      ],
+      "mapMeters": 26032.0
+    },
+    {
+      "id": "G46-053",
+      "route": "G46",
+      "fromTile": "-19_7",
+      "toTile": "-20_7",
+      "mapXZ": [
+        -12160.0,
+        4704.16
+      ],
+      "mapMeters": 26593.4
+    },
+    {
+      "id": "G46-054",
+      "route": "G46",
+      "fromTile": "-20_7",
+      "toTile": "-21_7",
+      "mapXZ": [
+        -12800.0,
+        5015.15
+      ],
+      "mapMeters": 27305.3
+    },
+    {
+      "id": "G46-055",
+      "route": "G46",
+      "fromTile": "-21_7",
+      "toTile": "-21_8",
+      "mapXZ": [
+        -13000.68,
+        5120.0
+      ],
+      "mapMeters": 27531.7
+    },
+    {
+      "id": "G46-056",
+      "route": "G46",
+      "fromTile": "-21_8",
+      "toTile": "-22_8",
+      "mapXZ": [
+        -13440.0,
+        5332.47
+      ],
+      "mapMeters": 28020.0
+    },
+    {
+      "id": "G46-057",
+      "route": "G46",
+      "fromTile": "-22_8",
+      "toTile": "-23_8",
+      "mapXZ": [
+        -14080.0,
+        5653.25
+      ],
+      "mapMeters": 28738.2
+    },
+    {
+      "id": "G46-058",
+      "route": "G46",
+      "fromTile": "-23_8",
+      "toTile": "-22_8",
+      "mapXZ": [
+        -14080.0,
+        5666.0
+      ],
+      "mapMeters": 28967.7
+    },
+    {
+      "id": "B46-001",
+      "route": "B46",
+      "fromTile": "-22_8",
+      "toTile": "-21_8",
+      "mapXZ": [
+        -13440.0,
+        5348.2
+      ],
+      "mapMeters": 608.8
+    },
+    {
+      "id": "B46-002",
+      "route": "B46",
+      "fromTile": "-21_8",
+      "toTile": "-21_7",
+      "mapXZ": [
+        -12983.5,
+        5120.0
+      ],
+      "mapMeters": 1119.2
+    },
+    {
+      "id": "B46-003",
+      "route": "B46",
+      "fromTile": "-21_7",
+      "toTile": "-20_7",
+      "mapXZ": [
+        -12800.0,
+        5025.91
+      ],
+      "mapMeters": 1325.4
+    },
+    {
+      "id": "B46-004",
+      "route": "B46",
+      "fromTile": "-20_7",
+      "toTile": "-19_7",
+      "mapXZ": [
+        -12160.0,
+        4717.21
+      ],
+      "mapMeters": 2036.0
+    },
+    {
+      "id": "B46-005",
+      "route": "B46",
+      "fromTile": "-19_7",
+      "toTile": "-19_6",
+      "mapXZ": [
+        -11621.83,
+        4480.0
+      ],
+      "mapMeters": 2624.6
+    },
+    {
+      "id": "B46-006",
+      "route": "B46",
+      "fromTile": "-19_6",
+      "toTile": "-18_6",
+      "mapXZ": [
+        -11520.0,
+        4443.52
+      ],
+      "mapMeters": 2732.8
+    },
+    {
+      "id": "B46-007",
+      "route": "B46",
+      "fromTile": "-18_6",
+      "toTile": "-17_6",
+      "mapXZ": [
+        -10880.0,
+        4413.7
+      ],
+      "mapMeters": 3374.9
+    },
+    {
+      "id": "B46-008",
+      "route": "B46",
+      "fromTile": "-17_6",
+      "toTile": "-17_7",
+      "mapXZ": [
+        -10375.43,
+        4480.0
+      ],
+      "mapMeters": 3884.1
+    },
+    {
+      "id": "B46-009",
+      "route": "B46",
+      "fromTile": "-17_7",
+      "toTile": "-16_7",
+      "mapXZ": [
+        -10240.0,
+        4496.67
+      ],
+      "mapMeters": 4020.8
+    },
+    {
+      "id": "B46-010",
+      "route": "B46",
+      "fromTile": "-16_7",
+      "toTile": "-15_7",
+      "mapXZ": [
+        -9600.0,
+        4540.88
+      ],
+      "mapMeters": 4664.7
+    },
+    {
+      "id": "B46-011",
+      "route": "B46",
+      "fromTile": "-15_7",
+      "toTile": "-14_7",
+      "mapXZ": [
+        -8960.0,
+        4514.54
+      ],
+      "mapMeters": 5305.7
+    },
+    {
+      "id": "B46-012",
+      "route": "B46",
+      "fromTile": "-14_7",
+      "toTile": "-14_6",
+      "mapXZ": [
+        -8539.47,
+        4480.0
+      ],
+      "mapMeters": 5727.7
+    },
+    {
+      "id": "B46-013",
+      "route": "B46",
+      "fromTile": "-14_6",
+      "toTile": "-13_6",
+      "mapXZ": [
+        -8320.0,
+        4470.28
+      ],
+      "mapMeters": 5948.1
+    },
+    {
+      "id": "B46-014",
+      "route": "B46",
+      "fromTile": "-13_6",
+      "toTile": "-13_7",
+      "mapXZ": [
+        -8274.5,
+        4480.0
+      ],
+      "mapMeters": 5994.7
+    },
+    {
+      "id": "B46-015",
+      "route": "B46",
+      "fromTile": "-13_7",
+      "toTile": "-12_7",
+      "mapXZ": [
+        -7680.0,
+        4601.64
+      ],
+      "mapMeters": 6605.7
+    },
+    {
+      "id": "B46-016",
+      "route": "B46",
+      "fromTile": "-12_7",
+      "toTile": "-11_7",
+      "mapXZ": [
+        -7040.0,
+        4565.63
+      ],
+      "mapMeters": 7251.6
+    },
+    {
+      "id": "B46-017",
+      "route": "B46",
+      "fromTile": "-11_7",
+      "toTile": "-10_7",
+      "mapXZ": [
+        -6400.0,
+        4645.2
+      ],
+      "mapMeters": 7899.8
+    },
+    {
+      "id": "B46-018",
+      "route": "B46",
+      "fromTile": "-10_7",
+      "toTile": "-9_7",
+      "mapXZ": [
+        -5760.0,
+        4771.77
+      ],
+      "mapMeters": 8552.3
+    },
+    {
+      "id": "B46-019",
+      "route": "B46",
+      "fromTile": "-9_7",
+      "toTile": "-8_7",
+      "mapXZ": [
+        -5120.0,
+        4773.94
+      ],
+      "mapMeters": 9194.0
+    },
+    {
+      "id": "B46-020",
+      "route": "B46",
+      "fromTile": "-8_7",
+      "toTile": "-7_7",
+      "mapXZ": [
+        -4480.0,
+        4692.35
+      ],
+      "mapMeters": 9840.1
+    },
+    {
+      "id": "B46-021",
+      "route": "B46",
+      "fromTile": "-7_7",
+      "toTile": "-6_7",
+      "mapXZ": [
+        -3840.0,
+        4519.48
+      ],
+      "mapMeters": 10503.7
+    },
+    {
+      "id": "B46-022",
+      "route": "B46",
+      "fromTile": "-6_7",
+      "toTile": "-6_6",
+      "mapXZ": [
+        -3733.36,
+        4480.0
+      ],
+      "mapMeters": 10617.5
+    },
+    {
+      "id": "B46-023",
+      "route": "B46",
+      "fromTile": "-6_6",
+      "toTile": "-5_6",
+      "mapXZ": [
+        -3200.0,
+        4277.17
+      ],
+      "mapMeters": 11199.6
+    },
+    {
+      "id": "B46-024",
+      "route": "B46",
+      "fromTile": "-5_6",
+      "toTile": "-4_6",
+      "mapXZ": [
+        -2560.0,
+        3870.74
+      ],
+      "mapMeters": 11979.5
+    },
+    {
+      "id": "B46-025",
+      "route": "B46",
+      "fromTile": "-4_6",
+      "toTile": "-4_5",
+      "mapXZ": [
+        -2523.89,
+        3840.0
+      ],
+      "mapMeters": 12027.0
+    },
+    {
+      "id": "B46-026",
+      "route": "B46",
+      "fromTile": "-4_5",
+      "toTile": "-4_4",
+      "mapXZ": [
+        -1958.97,
+        3200.0
+      ],
+      "mapMeters": 12897.1
+    },
+    {
+      "id": "B46-027",
+      "route": "B46",
+      "fromTile": "-4_4",
+      "toTile": "-3_4",
+      "mapXZ": [
+        -1920.0,
+        3154.18
+      ],
+      "mapMeters": 12957.3
+    },
+    {
+      "id": "B46-028",
+      "route": "B46",
+      "fromTile": "-3_4",
+      "toTile": "-3_3",
+      "mapXZ": [
+        -1433.23,
+        2560.0
+      ],
+      "mapMeters": 13725.4
+    },
+    {
+      "id": "B46-029",
+      "route": "B46",
+      "fromTile": "-3_3",
+      "toTile": "-2_3",
+      "mapXZ": [
+        -1280.0,
+        2376.07
+      ],
+      "mapMeters": 13964.9
+    },
+    {
+      "id": "B46-030",
+      "route": "B46",
+      "fromTile": "-2_3",
+      "toTile": "-2_2",
+      "mapXZ": [
+        -899.83,
+        1920.0
+      ],
+      "mapMeters": 14558.8
+    },
+    {
+      "id": "B46-031",
+      "route": "B46",
+      "fromTile": "-2_2",
+      "toTile": "-1_2",
+      "mapXZ": [
+        -640.0,
+        1608.27
+      ],
+      "mapMeters": 14964.7
+    },
+    {
+      "id": "B46-032",
+      "route": "B46",
+      "fromTile": "-1_2",
+      "toTile": "-1_1",
+      "mapXZ": [
+        -362.3,
+        1280.0
+      ],
+      "mapMeters": 15394.7
+    },
+    {
+      "id": "B46-033",
+      "route": "B46",
+      "fromTile": "-1_1",
+      "toTile": "-1_0",
+      "mapXZ": [
+        -52.52,
+        640.0
+      ],
+      "mapMeters": 16122.6
+    },
+    {
+      "id": "B46-034",
+      "route": "B46",
+      "fromTile": "-1_0",
+      "toTile": "0_0",
+      "mapXZ": [
+        0.0,
+        11.74
+      ],
+      "mapMeters": 16753.3
+    },
+    {
+      "id": "B46-035",
+      "route": "B46",
+      "fromTile": "0_0",
+      "toTile": "0_-1",
+      "mapXZ": [
+        0.88,
+        0.0
+      ],
+      "mapMeters": 16765.1
+    },
+    {
+      "id": "B46-036",
+      "route": "B46",
+      "fromTile": "0_-1",
+      "toTile": "0_-2",
+      "mapXZ": [
+        43.11,
+        -640.0
+      ],
+      "mapMeters": 17406.6
+    },
+    {
+      "id": "B46-037",
+      "route": "B46",
+      "fromTile": "0_-2",
+      "toTile": "0_-3",
+      "mapXZ": [
+        98.78,
+        -1280.0
+      ],
+      "mapMeters": 18049.3
+    },
+    {
+      "id": "B46-038",
+      "route": "B46",
+      "fromTile": "0_-3",
+      "toTile": "0_-4",
+      "mapXZ": [
+        147.76,
+        -1920.0
+      ],
+      "mapMeters": 18691.2
+    },
+    {
+      "id": "B46-039",
+      "route": "B46",
+      "fromTile": "0_-4",
+      "toTile": "0_-5",
+      "mapXZ": [
+        264.91,
+        -2560.0
+      ],
+      "mapMeters": 19343.8
+    },
+    {
+      "id": "B46-040",
+      "route": "B46",
+      "fromTile": "0_-5",
+      "toTile": "0_-6",
+      "mapXZ": [
+        484.53,
+        -3200.0
+      ],
+      "mapMeters": 20027.0
+    },
+    {
+      "id": "B46-041",
+      "route": "B46",
+      "fromTile": "0_-6",
+      "toTile": "1_-6",
+      "mapXZ": [
+        640.0,
+        -3380.38
+      ],
+      "mapMeters": 20265.2
+    },
+    {
+      "id": "B46-042",
+      "route": "B46",
+      "fromTile": "1_-6",
+      "toTile": "1_-7",
+      "mapXZ": [
+        1031.61,
+        -3840.0
+      ],
+      "mapMeters": 20869.0
+    },
+    {
+      "id": "B46-043",
+      "route": "B46",
+      "fromTile": "1_-7",
+      "toTile": "2_-7",
+      "mapXZ": [
+        1280.0,
+        -4058.8
+      ],
+      "mapMeters": 21201.8
+    },
+    {
+      "id": "B46-044",
+      "route": "B46",
+      "fromTile": "2_-7",
+      "toTile": "3_-7",
+      "mapXZ": [
+        1920.0,
+        -4431.58
+      ],
+      "mapMeters": 21942.8
+    },
+    {
+      "id": "B46-045",
+      "route": "B46",
+      "fromTile": "3_-7",
+      "toTile": "3_-8",
+      "mapXZ": [
+        2005.07,
+        -4480.0
+      ],
+      "mapMeters": 22040.6
+    },
+    {
+      "id": "B46-046",
+      "route": "B46",
+      "fromTile": "3_-8",
+      "toTile": "3_-9",
+      "mapXZ": [
+        2391.51,
+        -5120.0
+      ],
+      "mapMeters": 22853.8
+    },
+    {
+      "id": "B46-047",
+      "route": "B46",
+      "fromTile": "3_-9",
+      "toTile": "3_-10",
+      "mapXZ": [
+        2495.01,
+        -5760.0
+      ],
+      "mapMeters": 23502.3
+    },
+    {
+      "id": "B46-048",
+      "route": "B46",
+      "fromTile": "3_-10",
+      "toTile": "4_-10",
+      "mapXZ": [
+        2560.0,
+        -6150.84
+      ],
+      "mapMeters": 23898.5
+    },
+    {
+      "id": "B46-049",
+      "route": "B46",
+      "fromTile": "4_-10",
+      "toTile": "4_-11",
+      "mapXZ": [
+        2603.74,
+        -6400.0
+      ],
+      "mapMeters": 24151.5
+    },
+    {
+      "id": "B46-050",
+      "route": "B46",
+      "fromTile": "4_-11",
+      "toTile": "4_-12",
+      "mapXZ": [
+        2711.6,
+        -7040.0
+      ],
+      "mapMeters": 24800.5
+    },
+    {
+      "id": "B46-051",
+      "route": "B46",
+      "fromTile": "4_-12",
+      "toTile": "4_-13",
+      "mapXZ": [
+        2817.67,
+        -7680.0
+      ],
+      "mapMeters": 25449.3
+    },
+    {
+      "id": "B46-052",
+      "route": "B46",
+      "fromTile": "4_-13",
+      "toTile": "4_-14",
+      "mapXZ": [
+        2926.75,
+        -8320.0
+      ],
+      "mapMeters": 26098.5
+    },
+    {
+      "id": "B46-053",
+      "route": "B46",
+      "fromTile": "4_-14",
+      "toTile": "4_-15",
+      "mapXZ": [
+        3033.8,
+        -8960.0
+      ],
+      "mapMeters": 26747.5
+    },
+    {
+      "id": "B46-054",
+      "route": "B46",
+      "fromTile": "4_-15",
+      "toTile": "4_-16",
+      "mapXZ": [
+        3145.0,
+        -9600.0
+      ],
+      "mapMeters": 27397.4
+    },
+    {
+      "id": "B46-055",
+      "route": "B46",
+      "fromTile": "4_-16",
+      "toTile": "5_-16",
+      "mapXZ": [
+        3200.0,
+        -9977.33
+      ],
+      "mapMeters": 27779.1
+    },
+    {
+      "id": "B46-056",
+      "route": "B46",
+      "fromTile": "5_-16",
+      "toTile": "5_-17",
+      "mapXZ": [
+        3246.42,
+        -10240.0
+      ],
+      "mapMeters": 28045.8
+    }
+  ]
+}

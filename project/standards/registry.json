@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 1,
+  "sources": {
+    "colombia-signage-2024": {
+      "title": "Manual de Señalización Vial de Colombia",
+      "edition": "2024",
+      "kind": "adopted-manual",
+      "url": "https://www.transmilenio.gov.co/files/019e2dd6-eaec-70a1-ac87-7f898c225f0a/019e2d85-fff4-71b7-bda8-fa86f6ae13ab/Manual-Sen-alizacio-n-Vial-2024.pdf",
+      "adoptionUrl": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=166597",
+      "correctionUrl": "https://mintransporte.gov.co/info/mintransporte/media/anexos/Ow7esmFt.pdf"
+    },
+    "bogota-cycling-2023": {
+      "title": "Anexo técnico de señalización para la red de ciclorrutas de Bogotá D.C.",
+      "edition": "Resolución 145168 de 2023",
+      "kind": "adopted-annex",
+      "url": "https://www.redjurista.com/Compilaciones2018/tablas_GacetasBogota/2023/06/7740/r_smovilidadbog_145168_2023.pdf",
+      "adoptionUrl": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=143158"
+    },
+    "colombia-urban-profiles-2015": {
+      "title": "Decreto 1077 de 2015, estándares urbanísticos",
+      "edition": "MinVivienda compilation dated 2025-11-13",
+      "kind": "national-design-reference",
+      "url": "https://minvivienda.gov.co/sites/default/files/normativa/decreto-unico-vivienda-actualizado-ultima-actualizacion-13112025_0.pdf#page=434"
+    },
+    "bogota-public-space-2023": {
+      "title": "Manual de Espacio Público de Bogotá D.C.",
+      "edition": "2023, published as document 4.1 of Decreto 670 de 2025",
+      "kind": "adopted-manual",
+      "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/admin_norma_doc.jsp?i=191905",
+      "adoptionUrl": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=191905",
+      "adoptionSection": "Articles 132–135"
+    },
+    "bogota-furniture-2023": {
+      "title": "Cartilla de Mobiliario Urbano",
+      "edition": "2023",
+      "kind": "indicative-catalogue",
+      "url": "https://www.bogotajuridica.gov.co/sisjur/adminverblobawa?f_NORMFIL_FILE=X&inputfileext=NORMFIL_FILENAME&p_NORMFIL_ID=87592&tabla=T_NORMA_ARCHIVO#page=1",
+      "adoptionUrl": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=191905",
+      "adoptionSection": "Articles 132–135, including the paragraph on indicative designs"
+    },
+    "bogota-pot-2021": {
+      "title": "Plan de Ordenamiento Territorial de Bogotá",
+      "edition": "Decreto 555 de 2021",
+      "kind": "district-planning-regulation",
+      "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=119582"
+    },
+    "idrd-park-design": {
+      "title": "Lineamientos para el Diseño de Parques",
+      "edition": "IDRD V-5, historical guide",
+      "kind": "historical-design-guide",
+      "url": "https://www.idrd.gov.co/sites/default/files/t_2_normatividad/2022-05/Lineamientos-para-el-Dise%C3%B1o-de-Parques.pdf#page=65"
+    },
+    "bogota-park-enclosures-2001": {
+      "title": "Decreto Distrital 555 de 2001",
+      "edition": "2001",
+      "kind": "historical-district-regulation",
+      "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=4373"
+    },
+    "bogota-san-ignacio-park-2011": {
+      "title": "Plan Director del Parque Zonal San Ignacio",
+      "edition": "Decreto Distrital 662 de 2011",
+      "kind": "site-specific-reference",
+      "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=45169"
+    },
+    "idu-1250-18": {
+      "title": "Construcción de barandas y barreras de tráfico para puentes vehiculares",
+      "edition": "IDU 1250-18",
+      "kind": "construction-specification",
+      "url": "https://www.idu.gov.co/Archivos_Portal/Transparencia/Informacion%20de%20interes/SIIPVIALES/Innovaci%C3%B3n/Portafolio/2020/ET-IC-01-Especificaciones-tecnicas-generales/1250-18_CONSTRUCCI%C3%93N%20DE%20BARANDAS%20Y%20BARRERAS%20DE%20TR%C3%81FICO%20PARA%20PUENTES%20VEHICULARES.pdf#page=2"
+    },
+    "nsr-10-masonry": {
+      "title": "NSR-10, Título D: Mampostería estructural",
+      "edition": "NSR-10",
+      "kind": "structural-regulation",
+      "url": "https://www.idrd.gov.co/sites/default/files/documentos/Construcciones/4titulo-d-nsr-100.pdf#page=26"
+    },
+    "idu-gabion-project-drawings": {
+      "title": "Avenida de los Cerros, diseño geotécnico de muros y gaviones",
+      "kind": "site-specific-drawing-index",
+      "url": "https://webidu.idu.gov.co/pmb/pmb/opac_css/index.php?id=15882&lvl=author_see"
+    },
+    "eaab-ns-085-index": {
+      "title": "EAAB catálogo de normas y especificaciones técnicas",
+      "edition": "2026-02-05 catalogue, NS-085 revision 4.2",
+      "kind": "utility-standards-index",
+      "url": "https://www.acueducto.com.co/wps/wcm/connect/EAB2/7c2a586c-1650-4963-aa6b-cbdd3c2b2f10/Catalogo%2Bde%2BNormas%2By%2BEspecificaciones%2BT%C3%A9cnicas.pdf?CACHEID=ROOTWORKSPACE.Z18_K862HG82NOTF70QEKDBLFL3000-7c2a586c-1650-4963-aa6b-cbdd3c2b2f10-n6tTWD0&MOD=AJPERES#page=8"
+    },
+    "invias-road-specifications-2022": {
+      "title": "Especificaciones Generales de Construcción de Carreteras",
+      "edition": "2022, Resolución 4561 de 2022",
+      "kind": "adopted-road-specification",
+      "url": "https://www.invias.gov.co/index.php/archivo-y-documentos/documentos-tecnicos/14480-especificaciones-generales-de-construccion-de-carreteras-2022-1/file#page=1"
+    },
+    "bogota-sidewalk-catalogue-2018": {
+      "title": "Cartilla de Andenes Bogotá D.C.",
+      "edition": "2018",
+      "kind": "historical-catalogue",
+      "url": "https://www.ambientebogota.gov.co/documents/10184/626774/cartilla%2Bandenes%2Bmodificacion.pdf/15ad777d-60fa-4b13-ab85-556b6055daf8#page=9"
+    },
+    "idu-1020-18": {
+      "title": "Procedimiento constructivo para adoquines de arcilla y concreto",
+      "edition": "ET-IC-01 versión 4, especificación 1020-18 revisión 1",
+      "kind": "construction-specification",
+      "url": "https://www.idu.gov.co/Archivos_Portal/Transparencia/Informacion%20de%20interes/SIIPVIALES/Innovaci%C3%B3n/Portafolio/2020/ET-IC-01-Especificaciones-tecnicas-generales/1020-18%20PROCEDIMIENTO%20CONSTRUCTIVO%20PARA%20ADOQUINES%20DE%20ARCILLA%20Y%20CONCRETO%20SOBRE.pdf#page=11"
+    },
+    "idu-urban-road-design": {
+      "title": "Guía para el diseño de vías urbanas para Bogotá D.C.",
+      "edition": "Versión 1, IDU design normogram",
+      "kind": "design-guide",
+      "url": "https://www.idu.gov.co/Archivos_Portal/Micrositios/Normograma/consolidado_diseno_proyectos.pdf#page=6"
+    },
+    "idu-materials": {
+      "title": "IDU ET-IC-01, Especificaciones técnicas generales de materiales y construcción",
+      "edition": "2018-numbered sheets",
+      "kind": "construction-specification-catalogue",
+      "url": "https://www.idu.gov.co/page/especificaciones-tecnicas-generales-de-materiales",
+      "editionHistoryUrl": "https://www.idu.gov.co/page/siipviales/innovacion/portafolio"
+    },
+    "enel-et209": {
+      "title": "ET209 Postes de concreto para Alumbrado Público",
+      "edition": "Revision 0, effective 2022-08-04",
+      "kind": "utility-specification",
+      "url": "https://likinormas.enelcol.com.co/especificaciones/especificaciones-tecnicas-locales-btmt/et209-postes-de-concreto-para-alumbrado-publico",
+      "relatedDocuments": {
+        "AP801": "https://likinormas.enelcol.com.co/normas/alumbrado-publico/materiales-y-equipos/ap801-postes-para-alumbrado-publico"
+      }
+    },
+    "retilap-2026": {
+      "title": "Reglamento Técnico de Iluminación y Alumbrado Público",
+      "edition": "Resolución 40286 de 2026",
+      "kind": "technical-regulation",
+      "url": "https://www.minenergia.gov.co/es/misional/energia-electrica-2/reglamentos-tecnicos/reglamento-t%C3%A9cnico-de-iluminaci%C3%B3n-y-alumbrado-p%C3%BAblico-retilap/",
+      "sections": {"2": "Luminaire data and photometry", "3": "Lighting system installations"}
+    },
+    "ccp-2014": {
+      "title": "Norma Colombiana de Diseño de Puentes CCP-2014",
+      "edition": "2014",
+      "kind": "adopted-engineering-standard",
+      "url": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=87431"
+    },
+    "icontec-ntc": {
+      "title": "Normas Técnicas Colombianas, ICONTEC",
+      "kind": "standards-index",
+      "url": "https://www.icontec.org/",
+      "notes": "Check the applicable part, edition and adopting instrument before extracting a dimension.",
+      "references": {
+        "NTC 4109": "Curbs and precast concrete",
+        "NTC 2017": "Concrete pavers",
+        "NTC 3829": "Clay pavers",
+        "NTC 4992": "Concrete slabs",
+        "NTC 5610": "Tactile paving, cited by Decreto 1077 article 2.2.3.5.2.2",
+        "NTC 4143": "Fixed ramps, cited by Decreto 1077 article 2.2.3.5.2.2",
+        "NTC 4145": "Stairs",
+        "NTC 4201": "Handrails, curbs and railings",
+        "NTC 4279": "Pedestrian paths",
+        "NTC 4774": "Pedestrian crossings and footbridges",
+        "NTC 4902": "Audible pedestrian signals",
+        "NTC 4904": "Accessible parking",
+        "NTC 5351": "Public transport stops",
+        "NTC 4901": "Urban mass-transit vehicles. Historical incorporation of parts 1 and 2 is documented in Resolución 5411 de 2007.",
+        "NTC 4083": "Concrete road barriers, cited by IDU 1250-18",
+        "NTC 4026": "Structural concrete masonry units",
+        "NTC 4076": "Nonstructural concrete masonry units",
+        "NTC 4205-1": "Structural clay masonry units",
+        "NTC 4205-2": "Nonstructural clay masonry units",
+        "NTC 4205-3": "Facing clay masonry units"
+      },
+      "relatedDocuments": {
+        "Resolución 5411 de 2007": "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=28224"
+      }
+    }
+  },
+  "profiles": {
+    "road-marking-colors": {
+      "source": "colombia-signage-2024",
+      "section": "Annex 1, table I-1",
+      "scope": "Digital representation of horizontal signs",
+      "values": {"white": "#FEFEFE", "yellow": "#FFCC29", "red": "#ED3237", "blue": "#00AFEF", "green": "#55BA5E"}
+    },
+    "regulatory-sign-colors": {
+      "source": "colombia-signage-2024",
+      "section": "Annex 1, table I-1",
+      "scope": "Digital representation of the colors used on SR-01 and SR-30 faces",
+      "values": {"white": "#FEFEFE", "red": "#ED3237", "black": "#373435"}
+    },
+    "longitudinal-line-widths": {
+      "source": "colombia-signage-2024",
+      "section": "3.9.4(e)",
+      "scope": "Nominal widths, without the additional allowances listed in the manual",
+      "values": {"cyclewayM": 0.10, "smallSingleCarriagewayM": 0.10, "wideTwoWaySingleCarriagewayM": 0.12, "multilaneDividedRoadM": 0.15, "dedicatedBuswayM": 0.15}
+    },
+    "longitudinal-dash-pattern-50": {
+      "source": "colombia-signage-2024",
+      "section": "3.9.5, table 3-6",
+      "scope": "Regular motor-vehicle lane line on the surveyed 50 km/h carriageways",
+      "values": {"dashM": 3.0, "gapM": 5.0}
+    },
+    "dotted-edge-transition": {
+      "source": "colombia-signage-2024",
+      "section": "3.13.1, figure 3-7",
+      "scope": "White dotted edge line across the opening of a mapped entry or exit lane",
+      "values": {"widthM": 0.20, "dashM": 1.0, "gapM": 1.0}
+    },
+    "direction-arrows-50": {
+      "source": "colombia-signage-2024",
+      "section": "3.16.4.1–3, figures 3-16 to 3-18",
+      "scope": "White straight, turn and combined lane arrows up to 50 km/h",
+      "values": {"lengthM": 5.0, "shaftWidthM": 0.15, "headLengthM": 2.0, "wingM": 0.30, "branchWidthM": 0.85}
+    },
+    "stop-line": {
+      "source": "colombia-signage-2024",
+      "section": "3.15.1.1 and 3.18.1",
+      "scope": "Transverse stop line and setback from an existing pedestrian crossing",
+      "values": {"upTo50MinimumWidthM": 0.40, "over50MinimumWidthM": 0.50, "crosswalkMinimumSetbackM": 1.20}
+    },
+    "segregated-two-way-cycleway-markings": {
+      "source": "colombia-signage-2024",
+      "section": "Figures 6-23 and 3-27",
+      "scope": "Longitudinal markings for a segregated two-way cycleway and the elongated bicycle symbol",
+      "values": {"centerline": "solid-yellow", "edgeLine": "solid-white", "bicycleSymbolWidthM": 0.80, "bicycleSymbolLengthM": 1.20}
+    },
+    "urban-sign-placement": {
+      "source": "colombia-signage-2024",
+      "section": "2.1.4.2–2.1.4.4, figures 2-5 and 2-6",
+      "scope": "Side-mounted urban sign, measured from the nearest board edge and from the supporting surface",
+      "values": {"minimumBoardClearanceM": 0.30, "minimumPanelBottomM": 2.0, "faceAngleToRoadDeg": 93}
+    },
+    "round-sign-support": {
+      "source": "colombia-signage-2024",
+      "section": "2.1.5",
+      "scope": "Round galvanized tube for signs",
+      "values": {"insideDiameterM": 0.0508, "wallThicknessM": 0.002}
+    },
+    "sr-01-urban": {
+      "source": "colombia-signage-2024",
+      "section": "2.2.3 (SR-01 PARE) and Annex 2, SR-01, p. 924",
+      "scope": "60 cm PARE panel and urban lateral placement",
+      "values": {"panelWidthM": 0.60, "maximumLateralOffsetM": 2.0}
+    },
+    "sr-30-up-to-50": {
+      "source": "colombia-signage-2024",
+      "section": "Annex 2, SR-30, p. 966",
+      "scope": "60 cm maximum-speed sign design for posted limits of 50 km/h or below",
+      "values": {"panelDiameterM": 0.60}
+    },
+    "urban-sidewalk-minima": {
+      "source": "colombia-urban-profiles-2015",
+      "section": "Article 2.2.3.5.2.2",
+      "scope": "National urban design reference. Check Bogotá's applicable sidewalk typology and use surveyed widths for reconstruction.",
+      "values": {"clearPassageM": 1.20, "furnitureStripWithTreesM": 1.20, "furnitureStripWithoutTreesM": 0.70}
+    },
+    "urban-cycleway-minima": {
+      "source": "colombia-urban-profiles-2015",
+      "section": "Article 2.2.3.5.2.3",
+      "scope": "National urban design reference for a cycleway. Check Bogotá's applicable cycleway typology.",
+      "values": {"perDirectionM": 1.20, "separationFromCarriagewayM": 0.60}
+    },
+    "urban-lane-minima": {
+      "source": "colombia-urban-profiles-2015",
+      "section": "Article 2.2.3.5.2.4",
+      "scope": "National urban design reference. Parallel parking is excluded on designated pasos urbanos.",
+      "values": {"ordinaryLaneM": 3.00, "publicTransportLaneM": 3.20, "mixedUseLaneM": 3.20, "parallelParkingLaneM": 2.50}
+    },
+    "ac405-01-bollard": {
+      "source": "bogota-furniture-2023",
+      "section": "AC405-01, notes 1, 3 and 4, Registro Distrital p. 531",
+      "scope": "Catalogue metal bollard. Clear gaps are measured between bollards.",
+      "values": {"minimumClearGapM": 0.90, "maximumClearGapM": 2.00, "chainsAllowed": false}
+    },
+    "ac405-02-spherical-bollard": {
+      "source": "bogota-furniture-2023",
+      "section": "AC405-02, sections Media Concreto/Hierro and Media Piedra, Registro Distrital p. 532",
+      "scope": "Spherical bollard variant dimensioned in both section drawings",
+      "values": {"sphereDiameterM": 0.36}
+    },
+    "et209-concrete-pole-10m-510kgf": {
+      "source": "enel-et209",
+      "section": "8.1.2 table 1 and 11.1.1–11.1.3",
+      "scope": "One 10 m, 510 kgf concrete pole variant. Total length includes the buried portion.",
+      "values": {"totalLengthM": 10.0, "topDiameterM": 0.14, "baseDiameterM": 0.29},
+      "tolerances": {"totalLengthM": [-0.05, 0.05], "topDiameterM": [-0.005, 0.020], "baseDiameterM": [-0.005, 0.020]}
+    },
+    "idu-construction-sheets": {
+      "source": "idu-materials",
+      "section": "Chapters 6, 8, 10, 11 and 12",
+      "scope": "Catalogue index for sourcing paving, raised crossings and bridge components. Confirm the applicable revision in the IDU portafolio.",
+      "values": {"hotMixAsphalt": "ET 620-18", "concretePavement": "ET 800-18", "precastSidewalkSlabs": "ET 1010-18", "pavers": "ET 1020-18", "raisedCrossings": "ET 1040-18", "bicyclePaths": "ET 1100-18", "footbridgeFlooring": ["ET 1200-18", "ET 1201-18", "ET 1202-18"], "roadBridgeRailingsAndBarriers": "ET 1250-18"}
+    },
+    "bogota-sidewalk-modules-2018": {
+      "source": "bogota-sidewalk-catalogue-2018",
+      "section": "Listado de fichas, aparte A, p. 9, and concrete paver drawings, p. 93",
+      "scope": "Nominal plan dimensions in millimetres. A55 and A57 denote warning tiles; A56 and A58 denote guidance tiles.",
+      "values": {
+        "A16a": [200, 100],
+        "A20": [200, 200],
+        "A25": [200, 100],
+        "A26": [200, 100],
+        "A27": [100, 100],
+        "A28": [200, 100],
+        "A29": [210, 145],
+        "A40": [600, 200],
+        "A50": [400, 400],
+        "A51": [400, 200],
+        "A52": [400, 100],
+        "A55": [400, 400],
+        "A56": [400, 400],
+        "A57": [200, 200],
+        "A58": [200, 200]
+      }
+    },
+    "idu-paver-laying": {
+      "source": "idu-1020-18",
+      "section": "1020.4.1 and 1020.4.2",
+      "scope": "Joints and laying patterns for rectangular pavers. Basketweave and grid are for pedestrians. IDU recommends herringbone for vehicle-bearing surfaces.",
+      "values": {"jointMinimumM": 0.002, "jointMaximumM": 0.004, "patterns": ["herringbone", "running-bond", "basketweave", "grid"]}
+    },
+    "bogota-tactile-guidance-2018": {
+      "source": "bogota-sidewalk-catalogue-2018",
+      "section": "Superficies podotáctiles y demarcaciones, pp. 26–28",
+      "scope": "Tactile accessibility reference. Guide bars follow the pedestrian route. Warning domes identify hazards and decisions. Tactile surfaces require visual and textural contrast and a continuous guidance route.",
+      "values": {"warningModules": ["A55", "A57"], "guidanceModules": ["A56", "A58"]}
+    },
+    "bogota-existing-park-boundaries": {
+      "source": "bogota-pot-2021",
+      "section": "Article 122(1)(f)",
+      "scope": "Public pedestrian space. The POT generally prohibits enclosures, permits a limited sports infrastructure exception, and calls for progressive removal of existing park enclosures.",
+      "values": {"generateFromParkBoundary": false, "reconstructionRequiresMappedBarrier": true}
+    },
+    "m70-neighborhood-park-fence": {
+      "source": "idrd-park-design",
+      "section": "Sistema Distrital de Parques, historical notes for neighborhood parks, and Mobiliario, p. 65",
+      "scope": "Historical low black vertical-bar fence. The reference height is a reconstruction choice only where an existing mapped fence has no measured height.",
+      "values": {"referenceHeightM": 1.20, "form": "vertical-metal-bars", "finish": "black"}
+    },
+    "m71-historical-park-enclosure": {
+      "source": "bogota-park-enclosures-2001",
+      "section": "M-71 enclosure conditions",
+      "scope": "Historical limits for the park addressed by this decree. Transparency applies above the plinth.",
+      "values": {"maximumHeightM": 2.40, "plinthHeightM": 0.60, "openAreaAbovePlinthRatio": 0.90}
+    },
+    "m71-san-ignacio-mesh": {
+      "source": "bogota-san-ignacio-park-2011",
+      "section": "Inventory of the San Ignacio park enclosure",
+      "scope": "Specific M-71 installation. The enclosure at another site can use a different section.",
+      "values": {"heightM": 2.40, "plinthHeightM": 0.40, "coatedMeshHeightM": 2.00, "meshOpeningM": 0.05}
+    },
+    "ac409-02-pedestrian-railing": {
+      "source": "bogota-furniture-2023",
+      "section": "AC409-02, Registro Distrital pp. 534–535",
+      "scope": "Baranda sencilla used at pedestrian approaches and park circulation limits. The catalogue also illustrates cross-braced and grille variants.",
+      "values": {"handrailNominalInches": 2, "uprightNominalInches": 1.5, "variants": ["simple", "cross-braced", "grille"]}
+    },
+    "vehicle-bridge-containment": {
+      "source": "idu-1250-18",
+      "section": "1250.6.2.4",
+      "scope": "Concrete vehicle containment barriers for bridges. Dimensions and performance depend on the approved design.",
+      "values": {"designReferences": ["CCP-14 section 13", "NTC 4083"]}
+    },
+    "structural-masonry-reference": {
+      "source": "nsr-10-masonry",
+      "section": "D.3.6",
+      "scope": "Structural masonry materials. Scenic wall elevations and profiles follow site evidence.",
+      "values": {"structuralConcreteBlock": "NTC 4026", "structuralClayUnits": "NTC 4205-1"}
+    },
+    "gabion-retaining-walls": {
+      "source": "idu-gabion-project-drawings",
+      "section": "Modificación muro 4A y muro en gaviones",
+      "scope": "Project-specific examples for gabion retaining walls. Select the construction material and profile from the surveyed site.",
+      "values": {"drawingFormats": ["PDF", "DWG"]}
+    },
+    "canal-embankment-reference": {
+      "source": "eaab-ns-085-index",
+      "section": "NS-085, Criterios de diseño de sistemas de alcantarillado",
+      "scope": "Drainage profile reference. The canal alignment, water level, banks and lining depend on the surveyed reach.",
+      "values": {"surveyInputs": ["bank profile", "invert", "lining material"]}
+    },
+    "national-road-containment-reference": {
+      "source": "invias-road-specifications-2022",
+      "section": "Articles 730 and 731",
+      "scope": "National road vehicle containment. Confirm the applicable revision and the tested installation design before assigning a profile.",
+      "values": {"metalGuardrailArticle": 730, "concreteBarrierArticle": 731}
+    }
+  }
+}
