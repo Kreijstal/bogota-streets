@@ -868,6 +868,101 @@
      "year": 2025
     }
    ]
+  },
+  "002107032010": {
+   "floors": 5,
+   "finish": "plaster",
+   "colour": "#a89c7e",
+   "street": "#4a3f36",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1537190664002264",
+     "trip": "IBS8MmUXEgRA7tk12VeQPY",
+     "year": 2025
+    },
+    {
+     "photo": "952759255664704",
+     "trip": "WSdyKb36g8xmMpNFTf1n5L",
+     "year": 2022
+    }
+   ]
+  },
+  "002107032011": {
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#c4a040",
+   "trim": "#35569a",
+   "shops": true,
+   "note": "blue spandrel bands on yellow",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2235512413605103",
+     "trip": "IBS8MmUXEgRA7tk12VeQPY",
+     "year": 2025
+    },
+    {
+     "photo": "952759255664704",
+     "trip": "WSdyKb36g8xmMpNFTf1n5L",
+     "year": 2022
+    }
+   ]
+  },
+  "002107032012": {
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#d2a63c",
+   "confidence": "probable",
+   "photos": [
+    {
+     "photo": "1537190664002264",
+     "trip": "IBS8MmUXEgRA7tk12VeQPY",
+     "year": 2025
+    },
+    {
+     "photo": "952759255664704",
+     "trip": "WSdyKb36g8xmMpNFTf1n5L",
+     "year": 2022
+    }
+   ]
+  },
+  "002107032013": {
+   "finish": "brick",
+   "colour": "#9a4f36",
+   "confidence": "probable",
+   "photos": [
+    {
+     "photo": "2235512413605103",
+     "trip": "IBS8MmUXEgRA7tk12VeQPY",
+     "year": 2025
+    },
+    {
+     "photo": "2148216985584763",
+     "trip": "0wFmNi3KVygobsWLQhetED",
+     "year": 2025
+    }
+   ]
+  },
+  "004402070001": {
+   "floors": 1,
+   "blank": true,
+   "finish": "panel",
+   "colour": "#d6d6d2",
+   "note": "long wall covered in graffiti murals, white flat canopy roof",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2352359835219764",
+     "trip": "dfIip9Q145B0LPRGTAMlgW",
+     "year": 2025
+    },
+    {
+     "photo": "820021274244911",
+     "trip": "fsDtUnbqX5c6pJG2ClgkMw",
+     "year": 2025
+    }
+   ]
   }
  },
  "sections": [
@@ -1275,6 +1370,114 @@
     }
    ],
    "surface": "road"
+  },
+  {
+   "id": "-5_6-c8-front",
+   "way": "90048350",
+   "side": "right",
+   "from": 0,
+   "to": 165,
+   "type": "lot_patchwork",
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "298700888817818",
+     "trip": "x4yUWRklTusiCD8zPedGmI",
+     "year": 2021
+    },
+    {
+     "photo": "468660344404881",
+     "trip": "TKwckgwUlNcu48ojCVOC3A",
+     "year": 2017
+    },
+    {
+     "photo": "978356889638723",
+     "trip": "bkuEDPhpQc824BD1nR_csA",
+     "year": 2017
+    }
+   ],
+   "frontage": "paved",
+   "street": "Avenida Calle 8 Sur, southwest side",
+   "note": "house fronts pave their own stretch: concrete, red and cream squares"
+  },
+  {
+   "id": "-5_6-c8-median",
+   "way": "90048350",
+   "side": "left",
+   "from": 0,
+   "to": 165,
+   "type": "lawn",
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "298700888817818",
+     "trip": "x4yUWRklTusiCD8zPedGmI",
+     "year": 2021
+    },
+    {
+     "photo": "421130895721349",
+     "trip": "TKwckgwUlNcu48ojCVOC3A",
+     "year": 2017
+    },
+    {
+     "photo": "631909444515037",
+     "trip": "x4yUWRklTusiCD8zPedGmI",
+     "year": 2021
+    },
+    {
+     "photo": "468660344404881",
+     "trip": "TKwckgwUlNcu48ojCVOC3A",
+     "year": 2017
+    }
+   ],
+   "frontage": "none",
+   "ramps": false,
+   "street": "Avenida Calle 8 Sur, central grass strip with tall trees"
+  },
+  {
+   "id": "-5_6-t31-north",
+   "way": "1248153458",
+   "side": "right",
+   "from": 20,
+   "to": 110,
+   "type": "avenue_two_strip",
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "2352359835219764",
+     "trip": "dfIip9Q145B0LPRGTAMlgW",
+     "year": 2025
+    },
+    {
+     "photo": "820021274244911",
+     "trip": "fsDtUnbqX5c6pJG2ClgkMw",
+     "year": 2025
+    }
+   ],
+   "frontage": "paved",
+   "street": "Transversal 31, north side"
+  },
+  {
+   "id": "-5_6-t31-road",
+   "way": "1248153458",
+   "side": "both",
+   "from": 0,
+   "to": 110,
+   "type": "slab_concrete",
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "2352359835219764",
+     "trip": "dfIip9Q145B0LPRGTAMlgW",
+     "year": 2025
+    },
+    {
+     "photo": "820021274244911",
+     "trip": "fsDtUnbqX5c6pJG2ClgkMw",
+     "year": 2025
+    }
+   ],
+   "surface": "road"
   }
  ],
  "signs": {
@@ -1374,8 +1577,38 @@
    }
   ]
  },
- "problems": [],
- "requests": [],
+ "problems": [
+  {
+   "x": -2900,
+   "z": 4100,
+   "what": "central TransMilenio corridor between the two carriageways of Avenida Carrera 30: bus lanes behind low concrete separators; a red-brown painted stripe runs along the kerb lane of both carriageways and of Transversal 31"
+  },
+  {
+   "x": -2930,
+   "z": 4150,
+   "what": "Carrera 30 southeast side is layered carriageway, red brick separator, painted two-way cycle lane, then narrow footway; the cycle lane cannot be expressed"
+  },
+  {
+   "x": -2970,
+   "z": 4140,
+   "what": "northwest pavement has single red cross bands every few metres, short concrete bollards, and inverted-U steel hoops round the tree pits"
+  },
+  {
+   "x": -3040,
+   "z": 4230,
+   "what": "large construction site with orange plastic barriers around the junction with Transversal 31 in late 2025 and early 2026 (temporary); an elevated concrete guideway rises beyond it"
+  },
+  {
+   "x": -3012,
+   "z": 4249,
+   "what": "tall advertising billboard on a single pole above the roof of lot 002107061016"
+  }
+ ],
+ "requests": [
+  "sidewalk type with red clay kerb strip plus single transverse red bands in grey pavers (photos 953489960499392, 2160035331202955)",
+  "cycle lane surface beside a sidewalk (photo 1312599357546400)",
+  "bus stop flag sign with red panels (photos 1345612164071610, 953489960499392)"
+ ],
  "photosRead": [
   "1015179597435423",
   "1105189365160491",
@@ -1408,6 +1641,7 @@
   "1501167111118541",
   "1530949358326693",
   "1531848054501883",
+  "1537190664002264",
   "1547354399514646",
   "1548834622954292",
   "1565312605608520",
@@ -1430,16 +1664,19 @@
   "2016503042616111",
   "2075580053259476",
   "2129877817774301",
+  "2148216985584763",
   "2160035331202955",
   "2187584704985749",
   "2188022498649337",
   "2199295003913687",
   "2202724016880763",
+  "2235512413605103",
   "2252279711939165",
   "2274518859618255",
   "2290836654653229",
   "2323979854745515",
   "2335126820265750",
+  "2352359835219764",
   "2416762248839634",
   "24240246295653367",
   "2427238741078516",
@@ -1452,9 +1689,13 @@
   "2752219505109571",
   "2767945240226122",
   "2893161607540429",
+  "298700888817818",
+  "421130895721349",
   "4216474375348806",
   "4239016449695737",
   "4269243190010438",
+  "468660344404881",
+  "631909444515037",
   "663647653487276",
   "688715480464759",
   "692983573493820",
@@ -1463,6 +1704,7 @@
   "801270966388780",
   "816535581202927",
   "819037267195501",
+  "820021274244911",
   "829390826251002",
   "833735169365337",
   "836358609325764",
@@ -1476,11 +1718,13 @@
   "934540232897849",
   "946917517711630",
   "949155448061772",
+  "952759255664704",
   "953489960499392",
   "956991337302605",
   "957831519913672",
   "958306873319388",
   "972849891765020",
-  "977557044866243"
+  "977557044866243",
+  "978356889638723"
  ]
 }
