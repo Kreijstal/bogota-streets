@@ -180,7 +180,6 @@
    "kind": "mixed",
    "finish": "brick",
    "colour": "#8c6450",
-   "shops": true,
    "note": "bare brick covered in graffiti",
    "confidence": "confirmed",
    "photos": [
@@ -310,7 +309,7 @@
   },
   "002428097044": {
    "floors": 4,
-   "kind": "apartment",
+   "kind": "mixed",
    "finish": "glass",
    "colour": "#4e4a46",
    "street": "#c4c4c0",
@@ -361,199 +360,6 @@
     }
    ]
   },
-  "002428099005": {
-   "floors": 2,
-   "kind": "mixed",
-   "finish": "plaster",
-   "colour": "#6b5a86",
-   "note": "mural painted front",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "1932294007931247",
-     "trip": "BITanPNSqKc4yziObdwFJQ",
-     "year": 2026
-    },
-    {
-     "photo": "1545707933073084",
-     "trip": "XvfUa7squr6GiWjbTgkxpB",
-     "year": 2025
-    },
-    {
-     "photo": "1270780278141688",
-     "trip": "vgKkzMoyOdHhJj0DrntFLE",
-     "year": 2025
-    }
-   ]
-  },
-  "002428049004": {
-   "floors": 2,
-   "kind": "mixed",
-   "finish": "plaster",
-   "colour": "#2e4a9e",
-   "shops": true,
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "1932294007931247",
-     "trip": "BITanPNSqKc4yziObdwFJQ",
-     "year": 2026
-    },
-    {
-     "photo": "1545707933073084",
-     "trip": "XvfUa7squr6GiWjbTgkxpB",
-     "year": 2025
-    },
-    {
-     "photo": "1270780278141688",
-     "trip": "vgKkzMoyOdHhJj0DrntFLE",
-     "year": 2025
-    }
-   ]
-  },
-  "002428049003": {
-   "floors": 4,
-   "kind": "mixed",
-   "finish": "glass",
-   "colour": "#2c2c30",
-   "shops": true,
-   "note": "black front with large glazed bay above the shop",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "2662913354160692",
-     "trip": "BITanPNSqKc4yziObdwFJQ",
-     "year": 2026
-    },
-    {
-     "photo": "1931306691129207",
-     "trip": "7BvDliC4TrFkJuQtHgSq5N",
-     "year": 2025
-    },
-    {
-     "photo": "1201524381924382",
-     "trip": "vgKkzMoyOdHhJj0DrntFLE",
-     "year": 2025
-    }
-   ]
-  },
-  "002428049002": {
-   "floors": 4,
-   "kind": "mixed",
-   "finish": "panel",
-   "colour": "#8b847c",
-   "shops": true,
-   "note": "grey-brown stone tile cladding",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "2662913354160692",
-     "trip": "BITanPNSqKc4yziObdwFJQ",
-     "year": 2026
-    },
-    {
-     "photo": "1931306691129207",
-     "trip": "7BvDliC4TrFkJuQtHgSq5N",
-     "year": 2025
-    },
-    {
-     "photo": "1201524381924382",
-     "trip": "vgKkzMoyOdHhJj0DrntFLE",
-     "year": 2025
-    }
-   ]
-  },
-  "002428049001": {
-   "floors": 4,
-   "kind": "mixed",
-   "finish": "panel",
-   "colour": "#8b847c",
-   "shops": true,
-   "note": "grey-brown stone tile cladding",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "2662913354160692",
-     "trip": "BITanPNSqKc4yziObdwFJQ",
-     "year": 2026
-    },
-    {
-     "photo": "1931306691129207",
-     "trip": "7BvDliC4TrFkJuQtHgSq5N",
-     "year": 2025
-    },
-    {
-     "photo": "1201524381924382",
-     "trip": "vgKkzMoyOdHhJj0DrntFLE",
-     "year": 2025
-    }
-   ]
-  },
-  "002428045004": {
-   "floors": 3,
-   "kind": "mixed",
-   "finish": "plaster",
-   "colour": "#dadad6",
-   "shops": true,
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "1777916262891061",
-     "trip": "vgKkzMoyOdHhJj0DrntFLE",
-     "year": 2025
-    },
-    {
-     "photo": "2238747976605615",
-     "trip": "7BvDliC4TrFkJuQtHgSq5N",
-     "year": 2025
-    }
-   ]
-  },
-  "002428045003": {
-   "floors": 3,
-   "kind": "mixed",
-   "finish": "brick",
-   "colour": "#8e4638",
-   "shops": true,
-   "note": "red brick with white bands",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "1777916262891061",
-     "trip": "vgKkzMoyOdHhJj0DrntFLE",
-     "year": 2025
-    },
-    {
-     "photo": "2238747976605615",
-     "trip": "7BvDliC4TrFkJuQtHgSq5N",
-     "year": 2025
-    }
-   ]
-  },
-  "002428572001001": {
-   "floors": 1,
-   "kind": "house",
-   "finish": "plaster",
-   "colour": "#d9a41e",
-   "street": "#d9a41e",
-   "trim": "#a32a28",
-   "metal": "#a32a28",
-   "shops": false,
-   "note": "yellow single storey house, clay tile roof, red doors, graffiti",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "1889069535042189",
-     "trip": "7BvDliC4TrFkJuQtHgSq5N",
-     "year": 2025
-    },
-    {
-     "photo": "2800150960180025",
-     "trip": "XvfUa7squr6GiWjbTgkxpB",
-     "year": 2025
-    }
-   ]
-  },
   "004553010014": {
    "floors": 3,
    "kind": "house",
@@ -581,13 +387,13 @@
    ]
   },
   "004553010015": {
-   "floors": 2,
+   "floors": 1,
    "kind": "house",
-   "finish": "brick",
-   "colour": "#9a5a44",
+   "finish": "plaster",
+   "colour": "#7fae7a",
    "street": "#7fae7a",
    "shops": false,
-   "note": "green ground floor with graffiti, bare brick above",
+   "note": "single green storey with graffiti",
    "confidence": "confirmed",
    "photos": [
     {
@@ -604,30 +410,6 @@
      "photo": "1621648629643820",
      "trip": "rAnUE04KRvjZNeJtzSL6V2",
      "year": 2026
-    }
-   ],
-   "raise": true
-  },
-  "004553007013": {
-   "floors": 4,
-   "kind": "mixed",
-   "finish": "plaster",
-   "colour": "#a53b34",
-   "street": "#c6c2ba",
-   "metal": "#a8322c",
-   "shops": true,
-   "note": "red and grey vertical panels, roof terrace under canopy; painted after 2021",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "2376283776530466",
-     "trip": "rAnUE04KRvjZNeJtzSL6V2",
-     "year": 2026
-    },
-    {
-     "photo": "1819662868671252",
-     "trip": "TMXauKCIzfGpeNbwy0JYm3",
-     "year": 2025
     }
    ]
   },
@@ -661,28 +443,6 @@
     }
    ]
   },
-  "004553008014": {
-   "floors": 3,
-   "kind": "mixed",
-   "finish": "plaster",
-   "colour": "#7c2f31",
-   "trim": "#e6e0cc",
-   "shops": false,
-   "note": "dark red, cream window frames",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "1081377862598982",
-     "trip": "czIeFOpkHsYfgiNmBDbRvC",
-     "year": 2021
-    },
-    {
-     "photo": "905079810210286",
-     "trip": "DHAquQt0wFfhEps5bUJKR4",
-     "year": 2022
-    }
-   ]
-  },
   "004553008015": {
    "floors": 3,
    "kind": "house",
@@ -700,32 +460,6 @@
      "photo": "905079810210286",
      "trip": "DHAquQt0wFfhEps5bUJKR4",
      "year": 2022
-    }
-   ]
-  },
-  "004553009012": {
-   "floors": 2,
-   "kind": "house",
-   "finish": "plaster",
-   "colour": "#b4c9ae",
-   "shops": false,
-   "note": "pale green with murals",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "1065054549891136",
-     "trip": "rAnUE04KRvjZNeJtzSL6V2",
-     "year": 2026
-    },
-    {
-     "photo": "1177790647663482",
-     "trip": "TMXauKCIzfGpeNbwy0JYm3",
-     "year": 2025
-    },
-    {
-     "photo": "1203946690084565",
-     "trip": "czIeFOpkHsYfgiNmBDbRvC",
-     "year": 2021
     }
    ]
   },
@@ -781,54 +515,6 @@
     }
    ]
   },
-  "004552040009": {
-   "kind": "mixed",
-   "finish": "plaster",
-   "colour": "#b94a30",
-   "street": "#b23c2c",
-   "metal": "#c2a664",
-   "shops": false,
-   "note": "orange-red tiled front, gold doors, place of worship",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "2184713026263524",
-     "trip": "PfbKJIEktdA5yZh4xn1siT",
-     "year": 2026
-    },
-    {
-     "photo": "1769137531030689",
-     "trip": "vlrwyeNp6GWdkYg5nA8bRJ",
-     "year": 2026
-    },
-    {
-     "photo": "287230599554901",
-     "trip": "bA28wU6RXprjs3CzfTyqZd",
-     "year": 2021
-    }
-   ]
-  },
-  "004552040010": {
-   "floors": 2,
-   "kind": "mixed",
-   "finish": "brick",
-   "colour": "#a4503e",
-   "shops": true,
-   "note": "brick with lattice parapet",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "2184713026263524",
-     "trip": "PfbKJIEktdA5yZh4xn1siT",
-     "year": 2026
-    },
-    {
-     "photo": "287230599554901",
-     "trip": "bA28wU6RXprjs3CzfTyqZd",
-     "year": 2021
-    }
-   ]
-  },
   "004552041019": {
    "floors": 2,
    "kind": "mixed",
@@ -863,32 +549,6 @@
    "metal": "#8a5c34",
    "shops": false,
    "note": "stone-clad front, wooden doors, tiled eave",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "1413837493597655",
-     "trip": "vlrwyeNp6GWdkYg5nA8bRJ",
-     "year": 2026
-    },
-    {
-     "photo": "551063219447049",
-     "trip": "bA28wU6RXprjs3CzfTyqZd",
-     "year": 2021
-    },
-    {
-     "photo": "631600664926463",
-     "trip": "RsEnQTW0aYz1rHeSACI7Dl",
-     "year": 2021
-    }
-   ]
-  },
-  "004552041016": {
-   "floors": 3,
-   "kind": "mixed",
-   "finish": "brick",
-   "colour": "#a85a40",
-   "shops": true,
-   "note": "pharmacy at street",
    "confidence": "confirmed",
    "photos": [
     {
@@ -985,88 +645,7 @@
     }
    ]
   },
-  "004552041023": {
-   "floors": 3,
-   "kind": "mixed",
-   "finish": "plaster",
-   "colour": "#3f8a6c",
-   "street": "#8d9692",
-   "shops": true,
-   "note": "teal green with balconies under a green canopy",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "2222657045259980",
-     "trip": "vlrwyeNp6GWdkYg5nA8bRJ",
-     "year": 2026
-    },
-    {
-     "photo": "168008825456778",
-     "trip": "bA28wU6RXprjs3CzfTyqZd",
-     "year": 2021
-    },
-    {
-     "photo": "1277976462653791",
-     "trip": "tPD5mR0jAus1er7qhyoCJ6",
-     "year": 2021
-    }
-   ]
-  },
-  "004552041024": {
-   "floors": 3,
-   "kind": "mixed",
-   "finish": "glass",
-   "colour": "#6c6a6e",
-   "shops": true,
-   "note": "glazed upper floors, shop and restaurant",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "2222657045259980",
-     "trip": "vlrwyeNp6GWdkYg5nA8bRJ",
-     "year": 2026
-    },
-    {
-     "photo": "168008825456778",
-     "trip": "bA28wU6RXprjs3CzfTyqZd",
-     "year": 2021
-    },
-    {
-     "photo": "1277976462653791",
-     "trip": "tPD5mR0jAus1er7qhyoCJ6",
-     "year": 2021
-    }
-   ]
-  },
-  "004552042016": {
-   "floors": 2,
-   "kind": "warehouse",
-   "finish": "plaster",
-   "colour": "#1f5cac",
-   "metal": "#e0b21e",
-   "shops": true,
-   "note": "blue vehicle inspection hall with open bays",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "1612638030504137",
-     "trip": "vlrwyeNp6GWdkYg5nA8bRJ",
-     "year": 2026
-    },
-    {
-     "photo": "193254029575381",
-     "trip": "AqMdDnE45zZRuNoC7TxpKQ",
-     "year": 2021
-    },
-    {
-     "photo": "409655487525510",
-     "trip": "SRHufQNI4sYpaXEtc5qjkP",
-     "year": 2021
-    }
-   ]
-  },
   "004552054003": {
-   "floors": 4,
    "kind": "mixed",
    "finish": "brick",
    "colour": "#b47a56",
@@ -1089,34 +668,6 @@
     {
      "photo": "417309916534773",
      "trip": "FujbnY1atqK9yZsXg4kNwo",
-     "year": 2021
-    }
-   ]
-  },
-  "004552042022": {
-   "floors": 2,
-   "kind": "mixed",
-   "finish": "brick",
-   "colour": "#bf5e3e",
-   "trim": "#e6e2dc",
-   "metal": "#b4a066",
-   "shops": false,
-   "note": "tall two storey brick church with white window bands; hedge at kerb",
-   "confidence": "confirmed",
-   "photos": [
-    {
-     "photo": "2335060540644455",
-     "trip": "vlrwyeNp6GWdkYg5nA8bRJ",
-     "year": 2026
-    },
-    {
-     "photo": "1025297918290041",
-     "trip": "hi1ctJ7urpfUZHXl9CAT25",
-     "year": 2021
-    },
-    {
-     "photo": "248628130588625",
-     "trip": "SRHufQNI4sYpaXEtc5qjkP",
      "year": 2021
     }
    ]
@@ -1165,6 +716,426 @@
     {
      "photo": "330812085137014",
      "trip": "FujbnY1atqK9yZsXg4kNwo",
+     "year": 2021
+    }
+   ]
+  },
+  "004552099005": {
+   "floors": 2,
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#6b5a86",
+   "note": "mural painted front",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1932294007931247",
+     "trip": "BITanPNSqKc4yziObdwFJQ",
+     "year": 2026
+    },
+    {
+     "photo": "1545707933073084",
+     "trip": "XvfUa7squr6GiWjbTgkxpB",
+     "year": 2025
+    },
+    {
+     "photo": "1270780278141688",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    }
+   ]
+  },
+  "004552049004": {
+   "floors": 2,
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#2e4a9e",
+   "shops": true,
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1932294007931247",
+     "trip": "BITanPNSqKc4yziObdwFJQ",
+     "year": 2026
+    },
+    {
+     "photo": "1545707933073084",
+     "trip": "XvfUa7squr6GiWjbTgkxpB",
+     "year": 2025
+    },
+    {
+     "photo": "1270780278141688",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    }
+   ]
+  },
+  "004552049002": {
+   "floors": 3,
+   "kind": "mixed",
+   "finish": "glass",
+   "colour": "#2c2c30",
+   "shops": true,
+   "note": "black front with large glazed bay above the shop",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2662913354160692",
+     "trip": "BITanPNSqKc4yziObdwFJQ",
+     "year": 2026
+    },
+    {
+     "photo": "1931306691129207",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    },
+    {
+     "photo": "1201524381924382",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    }
+   ]
+  },
+  "004552049001": {
+   "floors": 4,
+   "kind": "mixed",
+   "finish": "panel",
+   "colour": "#8b847c",
+   "shops": true,
+   "note": "grey-brown stone tile cladding",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2662913354160692",
+     "trip": "BITanPNSqKc4yziObdwFJQ",
+     "year": 2026
+    },
+    {
+     "photo": "1931306691129207",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    },
+    {
+     "photo": "1201524381924382",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    }
+   ]
+  },
+  "004552045004": {
+   "floors": 3,
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#dadad6",
+   "shops": true,
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1777916262891061",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    },
+    {
+     "photo": "2238747976605615",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    }
+   ]
+  },
+  "004552045003": {
+   "floors": 3,
+   "kind": "mixed",
+   "finish": "brick",
+   "colour": "#8e4638",
+   "shops": true,
+   "note": "red brick with white bands",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1777916262891061",
+     "trip": "vgKkzMoyOdHhJj0DrntFLE",
+     "year": 2025
+    },
+    {
+     "photo": "2238747976605615",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    }
+   ]
+  },
+  "004572001001": {
+   "floors": 1,
+   "kind": "house",
+   "finish": "plaster",
+   "colour": "#d9a41e",
+   "street": "#d9a41e",
+   "trim": "#a32a28",
+   "metal": "#a32a28",
+   "shops": false,
+   "note": "yellow single storey house, clay tile roof, red doors, graffiti",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1889069535042189",
+     "trip": "7BvDliC4TrFkJuQtHgSq5N",
+     "year": 2025
+    },
+    {
+     "photo": "2800150960180025",
+     "trip": "XvfUa7squr6GiWjbTgkxpB",
+     "year": 2025
+    }
+   ]
+  },
+  "004553007014": {
+   "floors": 3,
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#a53b34",
+   "street": "#c6c2ba",
+   "metal": "#a8322c",
+   "shops": true,
+   "note": "red and grey vertical panels, roof terrace under canopy; painted after 2021",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2376283776530466",
+     "trip": "rAnUE04KRvjZNeJtzSL6V2",
+     "year": 2026
+    },
+    {
+     "photo": "1819662868671252",
+     "trip": "TMXauKCIzfGpeNbwy0JYm3",
+     "year": 2025
+    }
+   ]
+  },
+  "004553008016": {
+   "floors": 3,
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#7c2f31",
+   "trim": "#e6e0cc",
+   "shops": false,
+   "note": "dark red, cream window frames",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1081377862598982",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    },
+    {
+     "photo": "905079810210286",
+     "trip": "DHAquQt0wFfhEps5bUJKR4",
+     "year": 2022
+    }
+   ]
+  },
+  "004553009013": {
+   "floors": 2,
+   "kind": "house",
+   "finish": "plaster",
+   "colour": "#b4c9ae",
+   "shops": false,
+   "note": "pale green with murals",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1065054549891136",
+     "trip": "rAnUE04KRvjZNeJtzSL6V2",
+     "year": 2026
+    },
+    {
+     "photo": "1177790647663482",
+     "trip": "TMXauKCIzfGpeNbwy0JYm3",
+     "year": 2025
+    },
+    {
+     "photo": "1203946690084565",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    }
+   ]
+  },
+  "004552040010": {
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#b94a30",
+   "street": "#b23c2c",
+   "metal": "#c2a664",
+   "shops": false,
+   "note": "orange-red tiled front, gold doors, place of worship",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2184713026263524",
+     "trip": "PfbKJIEktdA5yZh4xn1siT",
+     "year": 2026
+    },
+    {
+     "photo": "1769137531030689",
+     "trip": "vlrwyeNp6GWdkYg5nA8bRJ",
+     "year": 2026
+    },
+    {
+     "photo": "287230599554901",
+     "trip": "bA28wU6RXprjs3CzfTyqZd",
+     "year": 2021
+    }
+   ]
+  },
+  "004552040011": {
+   "floors": 2,
+   "kind": "mixed",
+   "finish": "brick",
+   "colour": "#a4503e",
+   "shops": true,
+   "note": "brick with lattice parapet",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2184713026263524",
+     "trip": "PfbKJIEktdA5yZh4xn1siT",
+     "year": 2026
+    },
+    {
+     "photo": "287230599554901",
+     "trip": "bA28wU6RXprjs3CzfTyqZd",
+     "year": 2021
+    }
+   ]
+  },
+  "004552041017": {
+   "floors": 3,
+   "kind": "mixed",
+   "finish": "brick",
+   "colour": "#a85a40",
+   "shops": true,
+   "note": "pharmacy at street",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1413837493597655",
+     "trip": "vlrwyeNp6GWdkYg5nA8bRJ",
+     "year": 2026
+    },
+    {
+     "photo": "551063219447049",
+     "trip": "bA28wU6RXprjs3CzfTyqZd",
+     "year": 2021
+    },
+    {
+     "photo": "631600664926463",
+     "trip": "RsEnQTW0aYz1rHeSACI7Dl",
+     "year": 2021
+    }
+   ]
+  },
+  "004552041024": {
+   "floors": 3,
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#3f8a6c",
+   "street": "#8d9692",
+   "shops": true,
+   "note": "teal green with balconies under a green canopy",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2222657045259980",
+     "trip": "vlrwyeNp6GWdkYg5nA8bRJ",
+     "year": 2026
+    },
+    {
+     "photo": "168008825456778",
+     "trip": "bA28wU6RXprjs3CzfTyqZd",
+     "year": 2021
+    },
+    {
+     "photo": "1277976462653791",
+     "trip": "tPD5mR0jAus1er7qhyoCJ6",
+     "year": 2021
+    }
+   ]
+  },
+  "004552041025": {
+   "floors": 3,
+   "kind": "mixed",
+   "finish": "glass",
+   "colour": "#6c6a6e",
+   "shops": true,
+   "note": "glazed upper floors, shop and restaurant",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2222657045259980",
+     "trip": "vlrwyeNp6GWdkYg5nA8bRJ",
+     "year": 2026
+    },
+    {
+     "photo": "168008825456778",
+     "trip": "bA28wU6RXprjs3CzfTyqZd",
+     "year": 2021
+    },
+    {
+     "photo": "1277976462653791",
+     "trip": "tPD5mR0jAus1er7qhyoCJ6",
+     "year": 2021
+    }
+   ]
+  },
+  "004552042017": {
+   "floors": 2,
+   "kind": "warehouse",
+   "finish": "plaster",
+   "colour": "#1f5cac",
+   "metal": "#e0b21e",
+   "shops": true,
+   "note": "blue vehicle inspection hall with open bays",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1612638030504137",
+     "trip": "vlrwyeNp6GWdkYg5nA8bRJ",
+     "year": 2026
+    },
+    {
+     "photo": "193254029575381",
+     "trip": "AqMdDnE45zZRuNoC7TxpKQ",
+     "year": 2021
+    },
+    {
+     "photo": "409655487525510",
+     "trip": "SRHufQNI4sYpaXEtc5qjkP",
+     "year": 2021
+    }
+   ]
+  },
+  "004552042023": {
+   "floors": 2,
+   "kind": "mixed",
+   "finish": "brick",
+   "colour": "#bf5e3e",
+   "trim": "#e6e2dc",
+   "metal": "#b4a066",
+   "shops": false,
+   "note": "tall two storey brick church with white window bands; hedge at kerb",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2335060540644455",
+     "trip": "vlrwyeNp6GWdkYg5nA8bRJ",
+     "year": 2026
+    },
+    {
+     "photo": "1025297918290041",
+     "trip": "hi1ctJ7urpfUZHXl9CAT25",
+     "year": 2021
+    },
+    {
+     "photo": "248628130588625",
+     "trip": "SRHufQNI4sYpaXEtc5qjkP",
      "year": 2021
     }
    ]
@@ -1516,8 +1487,8 @@
   "add": [
    {
     "kind": "one_way_left",
-    "x": -11306.5,
-    "z": 4131.5,
+    "x": -11304.5,
+    "z": 4132,
     "confidence": "confirmed",
     "photos": [
      {
