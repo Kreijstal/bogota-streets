@@ -553,6 +553,233 @@
      "year": 2025
     }
    ]
+  },
+  "004553010014": {
+   "floors": 3,
+   "kind": "house",
+   "finish": "plaster",
+   "colour": "#948672",
+   "shops": false,
+   "note": "unpainted grey-brown render, brick parapet, graffiti at street",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "296616591920321",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    },
+    {
+     "photo": "1031239302489258",
+     "trip": "TMXauKCIzfGpeNbwy0JYm3",
+     "year": 2025
+    },
+    {
+     "photo": "1621648629643820",
+     "trip": "rAnUE04KRvjZNeJtzSL6V2",
+     "year": 2026
+    }
+   ]
+  },
+  "004553010015": {
+   "floors": 2,
+   "kind": "house",
+   "finish": "brick",
+   "colour": "#9a5a44",
+   "street": "#7fae7a",
+   "shops": false,
+   "note": "green ground floor with graffiti, bare brick above",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "296616591920321",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    },
+    {
+     "photo": "1031239302489258",
+     "trip": "TMXauKCIzfGpeNbwy0JYm3",
+     "year": 2025
+    },
+    {
+     "photo": "1621648629643820",
+     "trip": "rAnUE04KRvjZNeJtzSL6V2",
+     "year": 2026
+    }
+   ],
+   "raise": true
+  },
+  "004553007013": {
+   "floors": 4,
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#a53b34",
+   "street": "#c6c2ba",
+   "metal": "#a8322c",
+   "shops": true,
+   "note": "red and grey vertical panels, roof terrace under canopy; painted after 2021",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2376283776530466",
+     "trip": "rAnUE04KRvjZNeJtzSL6V2",
+     "year": 2026
+    },
+    {
+     "photo": "1819662868671252",
+     "trip": "TMXauKCIzfGpeNbwy0JYm3",
+     "year": 2025
+    }
+   ]
+  },
+  "004553007015": {
+   "floors": 4,
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#2756a6",
+   "shops": true,
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "2376283776530466",
+     "trip": "rAnUE04KRvjZNeJtzSL6V2",
+     "year": 2026
+    },
+    {
+     "photo": "1819662868671252",
+     "trip": "TMXauKCIzfGpeNbwy0JYm3",
+     "year": 2025
+    },
+    {
+     "photo": "584553492858528",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    },
+    {
+     "photo": "1081377862598982",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    }
+   ]
+  },
+  "004553008014": {
+   "floors": 3,
+   "kind": "mixed",
+   "finish": "plaster",
+   "colour": "#7c2f31",
+   "trim": "#e6e0cc",
+   "shops": false,
+   "note": "dark red, cream window frames",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1081377862598982",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    },
+    {
+     "photo": "905079810210286",
+     "trip": "DHAquQt0wFfhEps5bUJKR4",
+     "year": 2022
+    }
+   ]
+  },
+  "004553008015": {
+   "floors": 3,
+   "kind": "house",
+   "finish": "plaster",
+   "colour": "#3f6347",
+   "shops": false,
+   "confidence": "probable",
+   "photos": [
+    {
+     "photo": "1081377862598982",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    },
+    {
+     "photo": "905079810210286",
+     "trip": "DHAquQt0wFfhEps5bUJKR4",
+     "year": 2022
+    }
+   ]
+  },
+  "004553009012": {
+   "floors": 2,
+   "kind": "house",
+   "finish": "plaster",
+   "colour": "#b4c9ae",
+   "shops": false,
+   "note": "pale green with murals",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1065054549891136",
+     "trip": "rAnUE04KRvjZNeJtzSL6V2",
+     "year": 2026
+    },
+    {
+     "photo": "1177790647663482",
+     "trip": "TMXauKCIzfGpeNbwy0JYm3",
+     "year": 2025
+    },
+    {
+     "photo": "1203946690084565",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    }
+   ]
+  },
+  "004553008018": {
+   "floors": 4,
+   "kind": "mixed",
+   "finish": "brick",
+   "colour": "#8f7660",
+   "shops": true,
+   "note": "tan and brown tiled front, roof terrace",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1065054549891136",
+     "trip": "rAnUE04KRvjZNeJtzSL6V2",
+     "year": 2026
+    },
+    {
+     "photo": "1177790647663482",
+     "trip": "TMXauKCIzfGpeNbwy0JYm3",
+     "year": 2025
+    },
+    {
+     "photo": "1203946690084565",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    }
+   ]
+  },
+  "004553008017": {
+   "floors": 4,
+   "kind": "mixed",
+   "finish": "brick",
+   "colour": "#8f7660",
+   "shops": true,
+   "note": "tan and brown tiled front, roof terrace",
+   "confidence": "confirmed",
+   "photos": [
+    {
+     "photo": "1065054549891136",
+     "trip": "rAnUE04KRvjZNeJtzSL6V2",
+     "year": 2026
+    },
+    {
+     "photo": "1177790647663482",
+     "trip": "TMXauKCIzfGpeNbwy0JYm3",
+     "year": 2025
+    },
+    {
+     "photo": "1203946690084565",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    }
+   ]
   }
  },
  "sections": [
@@ -591,6 +818,165 @@
      "year": 2022
     }
    ]
+  },
+  {
+   "id": "-18_6-59S-east-verge",
+   "way": "662538144",
+   "side": "right",
+   "from": 0,
+   "to": 250,
+   "type": "verge_concrete",
+   "frontage": "none",
+   "street": "Avenida Calle 59 Sur",
+   "note": "grass at kerb, poured concrete walk, graffiti wall of a wooded ground behind",
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "873740128501327",
+     "trip": "daJMOeSYz9V4Nsrnh2w6IW",
+     "year": 2025
+    },
+    {
+     "photo": "1279233182541110",
+     "trip": "mPuwbE7ageTf3GVdA0KXnj",
+     "year": 2021
+    },
+    {
+     "photo": "827347786825137",
+     "trip": "daJMOeSYz9V4Nsrnh2w6IW",
+     "year": 2025
+    },
+    {
+     "photo": "1326672477763161",
+     "trip": "mPuwbE7ageTf3GVdA0KXnj",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "-18_6-59S-east-slab",
+   "way": "1231755733",
+   "side": "right",
+   "from": 0,
+   "to": 164,
+   "type": "slab_grey",
+   "frontage": "garden",
+   "street": "Avenida Calle 59 Sur",
+   "note": "light concrete with red cross stripes and yellow kerb, grass strip before the wall",
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "712452591911151",
+     "trip": "daJMOeSYz9V4Nsrnh2w6IW",
+     "year": 2025
+    },
+    {
+     "photo": "1058251844715690",
+     "trip": "mPuwbE7ageTf3GVdA0KXnj",
+     "year": 2021
+    },
+    {
+     "photo": "285739113479751",
+     "trip": "mPuwbE7ageTf3GVdA0KXnj",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "-18_6-59S-west-a",
+   "way": "1134617669",
+   "side": "right",
+   "from": 0,
+   "to": 213.9,
+   "type": "clay_banded",
+   "frontage": "paved",
+   "guide": true,
+   "guideOffsetM": 1.4,
+   "street": "Avenida Calle 59 Sur",
+   "note": "red clay pavers with a grey tactile band",
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "296616591920321",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    },
+    {
+     "photo": "1031239302489258",
+     "trip": "TMXauKCIzfGpeNbwy0JYm3",
+     "year": 2025
+    },
+    {
+     "photo": "1621648629643820",
+     "trip": "rAnUE04KRvjZNeJtzSL6V2",
+     "year": 2026
+    },
+    {
+     "photo": "584553492858528",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    },
+    {
+     "photo": "1203946690084565",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "-18_6-59S-west-b",
+   "way": "1231755732",
+   "side": "right",
+   "from": 0,
+   "to": 30,
+   "type": "clay_banded",
+   "frontage": "paved",
+   "guide": true,
+   "guideOffsetM": 1.4,
+   "street": "Avenida Calle 59 Sur",
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "842996603065257",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    },
+    {
+     "photo": "4218692698447317",
+     "trip": "TMXauKCIzfGpeNbwy0JYm3",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "-18_6-59S-median-east",
+   "way": "662538144",
+   "side": "left",
+   "from": 0,
+   "to": 140,
+   "type": "lawn",
+   "frontage": "none",
+   "ramps": false,
+   "street": "Avenida Calle 59 Sur",
+   "note": "grass median with metal railing; fenced off by works in 2025-26 in places",
+   "confidence": "confirmed",
+   "evidence": [
+    {
+     "photo": "286681573298333",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    },
+    {
+     "photo": "1871161310455865",
+     "trip": "TMXauKCIzfGpeNbwy0JYm3",
+     "year": 2025
+    },
+    {
+     "photo": "545265826772587",
+     "trip": "czIeFOpkHsYfgiNmBDbRvC",
+     "year": 2021
+    }
+   ]
   }
  ],
  "signs": {
@@ -613,6 +999,16 @@
    "x": -11215,
    "z": 4466,
    "what": "footbridge over the avenue near x -11150 and the covered walkway fence are not modelled by this data; photos 2162348534296926 964239264204343"
+  },
+  {
+   "x": -10930,
+   "z": 4200,
+   "what": "road works 2025-26: ground between the west carriageway and the houses about 40 m west is cleared or excavated (z 4150-4330); lots near x -10940 may be gone; photos 1876205660404655 2593087207735012 1114280487761657"
+  },
+  {
+   "x": -10875,
+   "z": 4244,
+   "what": "long graffiti-covered brick wall, about 3 m high, along the east side of Calle 59 Sur from z 4250 to the tile edge; not expressible; photos 285739113479751 873740128501327 827347786825137"
   }
  ],
  "requests": [],
