@@ -77,7 +77,7 @@ def bake(path):
         for a in (.5, 2.6, 4.7): x, y = w / 2 + .2 * w * np.cos(a), h / 2 + .2 * h * np.sin(a); d.ellipse((x - 11, y - 11, x + 11, y + 11), fill=(38, 36, 34))
         d.rectangle((w / 2 - 38, h / 2 - 7, w / 2 + 38, h / 2 + 7), fill=(38, 36, 34))
         for s in (-1, 1): d.rectangle((w / 2 + s * .41 * w - 8, h / 2 - 34, w / 2 + s * .41 * w + 8, h / 2 + 34), fill=(60, 57, 53))
-    drawn('manhole_concrete', (146, 141, 131), precast, 6, 7)
+    drawn('manhole_concrete', (112, 108, 103), precast, 6, 7)
     def cover(d, w, h):
         d.rectangle((0, 0, w, h), fill=(84, 82, 79)); m = 26; d.rectangle((m, m, w - m, h - m), fill=(40, 39, 37)); m = 34; d.rectangle((m, m, w - m, h - m), fill=(148, 143, 134))
         for s in (.22, .78): d.rounded_rectangle((w * s - 12, h / 2 - 42, w * s + 12, h / 2 + 42), 10, fill=(34, 32, 30)); d.line((w * s, h / 2 - 34, w * s, h / 2 + 34), fill=(98, 92, 85), width=7)

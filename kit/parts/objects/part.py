@@ -351,7 +351,7 @@ def apply(assets, tiles, features=None, showcase=None):
     S = 640; folder = Path(assets).resolve() / 'corridor'; KX, KZ = 111320 * math.cos(math.radians(4.6368)), 110574; report = {}
     if R in folder.parents: raise SystemExit('refusing to write into the project')
     features = json.loads(Path(features or HERE.parents[1] / 'survey/features.json').read_text()); index = json.loads((folder / 'index.json').read_bytes())
-    WALK, ROAD = {'ground.walks', 'ground.sidewalk', 'ground.brickPavers'}, {'road.asphalt', 'road.trunk', 'road.concrete', 'road.concrete.worn', 'road.pavers.red', 'road.busway', 'road.busway.asphalt'}
+    WALK, ROAD = {'ground.walks', 'ground.sidewalk', 'ground.brickPavers'}, {'road.asphalt', 'road.trunk', 'road.concrete', 'road.concrete.worn', 'road.concrete.red', 'road.busway', 'road.busway.asphalt'}
     BLOCK = {'road.cycleway', 'road.separator', 'bridge.deck', 'bridge.footdeck', 'station.floor', 'station.yellow', 'station.steel', 'water', 'water.channel', 'canal.water', 'tunnel.floor', 'tunnel.busway', 'road.tactile'}
     for tile in tiles:
         path = folder / f'{tile}.glb.gz'; doc, raw = read_glb(path); packet = json.loads((folder / f'{tile}.json').read_bytes())
@@ -369,10 +369,13 @@ def apply(assets, tiles, features=None, showcase=None):
         fixed = sh.union_all([sh.Point(p[0], p[2]).buffer(.35) for p in poles] + [sh.Point(*p['localPosition'][::2]).buffer(9) for p in packet['placements'] if p['asset'] == 'station.standard'])
         carriage = sh.union_all([area['road'], lanes]); walk = area['walk'].difference(sh.union_all([carriage, area['block']]).buffer(.12)).intersection(sh.box(1.5, 1.5, S - 1.5, S - 1.5))
         lawn = area['lawn'].difference(sh.union_all([carriage, area['block'], area['walk']]).buffer(.1)); trees = {k: sh.STRtree(flat(v)) for k, v in faces.items()}; edge = carriage.boundary; sh.prepare(carriage)
-        def height(group, x, z, half=0.):
+        def height(group, x, z, half=0., shape=None):
             """Top surface under the object; None where the object would straddle different levels."""
             ys = []
-            for dx, dz in ((0, 0), (half, half), (-half, half), (half, -half), (-half, -half)) if half else ((0, 0),):
+            at = [(0, 0)] + ([(half, half), (-half, half), (half, -half), (-half, -half)] if half else [])
+            if shape is not None:   # the corners of the turned footprint: an upright square reaches over the kerb on diagonal streets
+                v = np.array(shape.exterior.coords)[:-1] - (x, z); at = [(0, 0)] + [tuple(c * .85 * min(1, .42 / max(np.hypot(*c), 1e-9))) for c in v]
+            for dx, dz in at:
                 q = sh.Point(x + dx, z + dz); best = None
                 for i in trees[group].query(q, predicate='intersects'):
                     a, b, c = faces[group][i]; m = np.array([[a[0], b[0], c[0]], [a[2], b[2], c[2]], [1, 1, 1]])
@@ -394,7 +397,7 @@ def apply(assets, tiles, features=None, showcase=None):
                 if kind == 'shelter' : shape = shape.intersection(shape)
                 if not walk.covers(shape.buffer(-.02)) or shape.distance(walls) < clear or shape.intersects(fixed) or shape.intersects(carriage): continue
                 if any(shape.distance(o) < .45 for o in outlines): continue
-                y = height('walk', a, b, min(hx, .3))
+                y = height('walk', a, b, shape=shape)
                 if y is None: continue
                 put(kind, a, b, y, yaw, seed, shape); return True
             return False
@@ -405,7 +408,7 @@ def apply(assets, tiles, features=None, showcase=None):
                 for k in range(8 if rad else 1):
                     a, b = x + rad * math.cos(k * math.pi / 4), z + rad * math.sin(k * math.pi / 4); d = toward_road(a, b); yaw = math.atan2(*d); shape = rects(kind, a, b, yaw)
                     if not (walk if group == 'walk' else lawn).covers(shape) or shape.distance(walls) < .25 or shape.intersects(fixed) or any(shape.distance(o) < .3 for o in outlines): continue
-                    y = height(group, a, b, min(hx, .3))
+                    y = height(group, a, b, shape=shape)
                     if y is not None: put(kind, a, b, y, yaw, seed, shape); return True
             return False
         strips = {}

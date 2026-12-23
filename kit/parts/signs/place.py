@@ -14,7 +14,7 @@ from route_grade import ground_at
 SIZE, STEP = 640, 16; KX = 111320 * math.cos(math.radians(4.6368)); KZ = 110574
 PLATE_Y = 3.42          # in the plain band between shop fascias and first-floor windows of the facade textures
 FEATURES = HERE.parent.parent / 'survey/features.json'
-ROADS = {'road.asphalt', 'road.trunk', 'road.concrete', 'road.concrete.worn', 'road.pavers.red', 'road.busway', 'road.cycleway', 'bridge.deck'}
+ROADS = {'road.asphalt', 'road.trunk', 'road.concrete', 'road.concrete.worn', 'road.concrete.red', 'road.busway', 'road.cycleway', 'bridge.deck'}
 sys.path.insert(0, '/opt/bogota/kit/areas'); import areas
 WALK = {'ground.walks', 'ground.sidewalk', 'ground.brickPavers', 'ground.pavement', 'ground.grass'}
 BLOCK = {'station.floor', 'station.glass', 'bridge.footdeck', 'road.separator', 'canal.water', 'water', 'water.channel', 'tunnel.floor', 'tunnel.busway'}

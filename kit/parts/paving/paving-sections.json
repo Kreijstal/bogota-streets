@@ -496,7 +496,12 @@
    ],
    "type": "lot_patchwork",
    "driveways": true,
-   "note": "Each house paves its own stretch: poured or cracked concrete, red and cream tiles, red tiles; short ramps at garage doors",
+   "paintedKerbs": [
+    0.05,
+    0.45
+   ],
+   "road": "slab_concrete",
+   "note": "Each house paves its own stretch: poured or cracked concrete, red and cream tiles, red tiles; short ramps at garage doors; pale cast concrete carriageway",
    "evidence": [
     {
      "photo": "1657574635877376",

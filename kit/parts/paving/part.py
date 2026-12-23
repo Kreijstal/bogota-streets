@@ -12,6 +12,8 @@ Sections file (paving-sections.json), one entry per street, side and stretch:
   sections[]: id unique name; way OSM way id; side left|right|both seen in node order; from, to metre marks (to null = end)
     type one of TYPES; frontage paved|garden|none = ground between sidewalk and building; ramps true|false (default true)
     surface 'walk' (default) or 'road'; a road section takes a type of ROAD_TYPES, side both, and repaves the carriageway
+    surface 'flush': the whole width between across [d0, d1] (metres right of the way) is one level without kerbs: at road level with a type
+      of ROAD_TYPES (removes median islands on a crossing), at sidewalk level with a sidewalk type (a street mouth paved through, ramp to the road)
     path {offsetM, widthM} only with type lawn: an asphalt path through the lawn, offsetM from the street centre to its middle
     planter {setbackM, heightM, wall} only with type planter: raised bed on the strip, wall 'stripe', 'red' or 'concrete'
     guide true|false tactile strip, guideOffsetM from the kerb
@@ -56,14 +58,14 @@ TYPES = {
     'clay_two_tone': [('a25_buff', 2.), ('band', .4), ('a25_clay', None)],           # buff strip at the kerb, red to the building
     'tile_diagonal': [('checker', None)],                                             # red and cream squares set on the diagonal
     'lawn': [(GRASS, None)],                                                          # whole strip is grass, e.g. a central strip
-    'planter': [('concrete', None)],                                                  # kerb ledge; planters() builds the raised bed
+    'planter': [('slab', None)],                                                  # kerb ledge; planters() builds the raised bed
     'mall': [('a25_clay', 3.2), ('band', .4), ('mixed', None)],                     # pedestrian Carrera 7: paver lane in the middle, mixed stone slabs to the shops
     'mixed_slabs': [('mixed', None)],
     'verge_concrete': [(GRASS, 1.1), ('concrete', None)],
     'verge_slab': [(GRASS, 1.1), ('slab', None)],
 }
-LOTS = (('concrete', .36), ('cracked', .72), ('slab', .80), ('checker', .92), ('redtile', 1.))
-ROAD_TYPES, PATH, SHRUB, DIRT = {'slab_concrete': 'road.concrete', 'slab_worn': 'road.concrete.worn', 'pavers_red': 'road.pavers.red'}, 'road.cycleway', 'ground.shrubs', 'ground.dirt'    # carriageway finishes; default asphalt is left alone
+LOTS = (('concrete', .36), ('cracked', .72), ('slab', .80), ('checker', .92), ('redtile', 1.)); LOT_DEPTH = 1.6
+ROAD_TYPES, PATH, SHRUB, DIRT = {'slab_concrete': 'road.concrete', 'slab_worn': 'road.concrete.worn', 'slab_red': 'road.concrete.red'}, 'road.cycleway', 'ground.shrubs', 'ground.dirt'    # carriageway finishes; default asphalt is left alone
 KERB = .2                                     # visible width of the kerb stone; the rest of the wide cap takes the sidewalk's surface
 FRONTAGES = ('paved', 'garden', 'none'); CONFIDENCE = ('confirmed', 'probable', 'unconfirmed')
 RANK = {k: i for i, k in enumerate(('trunk', 'primary', 'secondary', 'tertiary', 'trunk_link', 'primary_link', 'secondary_link',
@@ -126,10 +128,11 @@ def check(data):
         n = s.get('id') or f'#{k}'; e = s.get('evidence', [])
         if n in ids: bad.append(f'{n}: id used twice')
         ids.add(n)
-        on_road = s.get('surface') == 'road'
-        if s.get('surface', 'walk') not in ('walk', 'road'): bad.append(f'{n}: surface must be walk or road')
-        if s.get('type') not in (ROAD_TYPES if on_road else TYPES): bad.append(f'{n}: unknown type {s.get("type")}')
-        if on_road and s.get('side') != 'both': bad.append(f'{n}: a road section needs side both')
+        on_road = s.get('surface') == 'road'; whole = s.get('surface') == 'flush'
+        if s.get('surface', 'walk') not in ('walk', 'road', 'flush'): bad.append(f'{n}: surface must be walk, road or flush')
+        if s.get('type') not in (ROAD_TYPES if on_road else {**TYPES, **ROAD_TYPES} if whole else TYPES): bad.append(f'{n}: unknown type {s.get("type")}')
+        if (on_road or whole) and s.get('side') != 'both': bad.append(f'{n}: a road or flush section needs side both')
+        if whole and (s.get('to') is None or len(s.get('across', ())) != 2 or s['across'][0] >= s['across'][1] or s['to'] - s.get('from', 0) > 60): bad.append(f'{n}: flush needs to, across [d0, d1] and at most 60 m')
         if 'path' in s and (s.get('type') != 'lawn' or not s['path'].get('offsetM', 0) > s['path'].get('widthM', 0) / 2 > 0): bad.append(f'{n}: path needs type lawn, offsetM and widthM')
         if 'planter' in s and (s.get('type') != 'planter' or s['planter'].get('wall', 'stripe') not in ('stripe', 'red', 'concrete')): bad.append(f'{n}: planter options')
         if s.get('side') not in ('left', 'right', 'both'): bad.append(f'{n}: side must be left, right or both')
@@ -142,10 +145,10 @@ def check(data):
         if s.get('confidence') == 'probable' and not e: bad.append(f'{n}: probable needs at least one photo')
         a, b = s.get('from', 0), s.get('to')
         if b is not None and b <= a: bad.append(f'{n}: to must be beyond from')
-        for side in ('left', 'right') if s.get('side') == 'both' else (s.get('side'),): spans[s.get('way'), side, on_road].append((a, math.inf if b is None else b, n))
+        for side in ('left', 'right') if s.get('side') == 'both' else (s.get('side'),): spans[s.get('way'), side, s.get('surface', 'walk')].append((a, math.inf if b is None else b, n))
     for k, s in enumerate(data.get('streetTypes', [])):   # the usual sidewalk of a kind of street inside one surveyed area
         n = s.get('id') or f'street type {k}'; e = s.get('evidence', [])
-        if s.get('type') not in TYPES or not s.get('kinds') or set(s['kinds']) - set(RANK) or len(s.get('box', ())) != 4: bad.append(f'{n}: needs type, kinds and box')
+        if s.get('type') not in TYPES or not s.get('kinds') or set(s['kinds']) - set(RANK) or len(s.get('box', ())) != 4 or s.get('road', 'slab_concrete') not in ROAD_TYPES: bad.append(f'{n}: needs type, kinds and box')
         if len({p.get('trip') for p in e}) < 2 or len(e) < 4: bad.append(f'{n}: needs four photos from two trips')
     for v in spans.values():
         v.sort(); bad += [f'{q[2]}: overlaps {p[2]}' for p, q in zip(v, v[1:]) if q[0] < p[1] - 1e-6]
@@ -154,10 +157,11 @@ def check(data):
 class Sections:
     def __init__(self, data):
         if (bad := check(data)): raise ValueError('; '.join(bad))
-        self.default = dict(type=data.get('default', 'neutral'), frontage='paved', guide=False, ramps=False, id=None); self.types, self.kind = data.get('streetTypes', []), {}; self.ids = {str(s.get('way')) for s in data['sections']}; self.by = collections.defaultdict(list); self.roads = collections.defaultdict(list)
+        self.default = dict(type=data.get('default', 'neutral'), frontage='paved', guide=False, ramps=False, id=None); self.types, self.kind = data.get('streetTypes', []), {}; self.ids = {str(s.get('way')) for s in data['sections']}; self.by = collections.defaultdict(list); self.roads = collections.defaultdict(list); self.flush = []
         for s in data['sections']:
             if s['confidence'] == 'unconfirmed' or s['confidence'] == 'probable' and data.get('draw', 'confirmed') != 'probable': continue   # kept in the file, drawn as the default
             if s.get('surface') == 'road': self.roads[str(s['way'])].append((s.get('from', 0), math.inf if s.get('to') is None else s['to'], s)); continue
+            if s.get('surface') == 'flush': self.flush.append(s); continue
             for side in {'left': (-1,), 'right': (1,), 'both': (1, -1)}[s['side']]:
                 self.by[str(s['way']), side].append((s.get('from', 0), math.inf if s.get('to') is None else s['to'], {**self.default, 'ramps': True, **s}))
     def known(self, way, side, s0, s1):
@@ -168,9 +172,11 @@ class Sections:
         s = min(max(s, 0), way.length)
         for a, b, r in self.by.get((way.id, side), ()):
             if a <= s < b or (s == way.length and b >= s >= a): return r
+        return self.usual(way)
+    def usual(self, way):
         if way.id not in self.kind:   # decided by the middle of the street, so both tiles of a shared edge agree
             m = way.at(way.length / 2)[0]; t = next((t for t in self.types if way.kind in t['kinds'] and t['box'][0] <= m[0] < t['box'][2] and t['box'][1] <= m[1] < t['box'][3]), None)
-            self.kind[way.id] = {**self.default, 'type': t['type'], 'id': t['id'], 'driveways': t.get('driveways', False)} if t else self.default
+            self.kind[way.id] = {**self.default, 'type': t['type'], 'id': t['id'], 'driveways': t.get('driveways', False), 'road': t.get('road'), 'paintedKerbs': t.get('paintedKerbs', (0, 0))} if t else self.default
         return self.kind[way.id]
 
 # ---------------------------------------------------------------- exact cutting. A polygon is k x 6: xyz, normal
@@ -199,11 +205,11 @@ def split(p, v):
 
 def inside(p, planes):
     """(inside or None, [outside pieces]) for half planes a*x + b*z + c >= 0."""
-    out = []
+    out, whole = [], p
     for a, b, c in planes:
         lo, hi = split(p, a * p[:, 0] + b * p[:, 2] + c)
         if lo is not None: out.append(lo)
-        if hi is None: return None, out
+        if hi is None: return None, [whole]   # no overlap: leave the polygon in one piece
         p = hi
     return p, out
 
@@ -290,6 +296,7 @@ def pattern_cuts(cell, sections, lo, hi, far):
                 if row != GRASS: m = ROWS[row][2]; cuts += [start + m * k for k in range(1, math.ceil((end - start) / m - 1e-9))]
                 if width: cuts.append(end)
                 start = end
+            if lots and spec[0][0] in ('checker', 'redtile'): cuts.append(LOT_DEPTH + w.d1)
             yield u0, u1, sorted(cuts)
 
 def lot_row(way, side, s):
@@ -313,7 +320,8 @@ def restyle(sink, poly, cell, sections, frontage=False):
         elif kind == 'lot_patchwork':
             edges = np.array(lot_cuts(w, s.min(), s.max()))
             for bit, i in slices(part, cell.s, edges):
-                fill(sink, bit, lot_row(w, cell.side, float(cell.s(bit).mean())), cell.s(bit) - edges[max(i - 1, 0)], cell.d(bit) - w.d0)
+                row = lot_row(w, cell.side, float(cell.s(bit).mean())); deep = [LOT_DEPTH + w.d1] if row in ('checker', 'redtile') else []
+                for q, k in slices(bit, cell.d, np.array(deep)) if deep else [(bit, 0)]: fill(sink, q, 'cracked' if k else row, cell.s(q) - edges[max(i - 1, 0)], cell.d(q) - w.d0)   # own tiles reach the house front, not across open ground
         else: strips(sink, part, cell, TYPES[kind])
 
 def strips(sink, poly, cell, spec):
@@ -487,6 +495,32 @@ def narrow_kerbs(T, sink, ways, S, buf, stats):
         if keep.all(): continue
         g = np.concatenate([f[keep], np.array(add).reshape(-1, 3, 8)]); stats['kerbTriangles'] += len(g) - len(f); g[:, :, 0] -= T.org[0]; g[:, :, 2] -= T.org[1]; append_geometry(T.doc, buf, part, g.reshape(-1, 8), T.origin, T.scale, add_accessor)
 
+def painted_kerbs(T, sink, ways, S, buf, stats):
+    """Red and white kerb blocks in front of some houses, top and front face; `paintedKerbs` of the street type is the share of [plain, tiled] house fronts that have them."""
+    if not any(t.get('paintedKerbs') for t in S.types): return
+    strip = [c for c in cells([w for w in ways if w.road and any(S.usual(w).get('paintedKerbs', (0,)))], T.box, lambda w: w.road - .06, lambda w: w.road + KERB + .01, True, S) if c.len]
+    if not strip: return
+    tree = sh.STRtree([c.flat for c in strip])
+    for part in [p for p in T.prims if T.name(p) == 'road.curb']:
+        f = T.faces(part); c = f[:, :, :3].mean(1); keep = np.ones(len(f), bool); add = []; g = np.cross(f[:, 1, :3] - f[:, 0, :3], f[:, 2, :3] - f[:, 0, :3]); good = (np.einsum('ij,ij->i', g, f[:, :, 3:6].mean(1)) > 0) & np.array([-.05 < y - T.ground(x, z) < .26 for x, y, z in c], bool)
+        for i in np.flatnonzero(good):
+            rest, used = [f[i]], False
+            for k in sorted(tree.query(sh.LineString(f[i][:, [0, 2]]).buffer(.005))):
+                cell, nxt = strip[k], []; w = cell.way
+                for p in rest:
+                    hit, out = inside(p, cell.planes)
+                    if hit is None or size(hit) < 1e-5: nxt.append(p); continue
+                    v = cell.s(hit); edges = np.array(lot_cuts(w, v.min(), v.max())); bits = []
+                    for bit, _ in slices(hit, cell.s, edges):
+                        m = float(cell.s(bit).mean()); rec = S.get(w, cell.side, m); q = round(m / 6); q += (m >= q * 6. + (rnd(w.id, q) - .5) * 2.4) - 1
+                        if rec['type'] != 'lot_patchwork' or rnd(w.id, cell.side, 'kerb', q) > rec.get('paintedKerbs', (0, 0))[lot_row(w, cell.side, m) in ('checker', 'redtile')]: bits.append(bit); continue
+                        flat_ = bit[:, 4].mean() > .6; h = cell.d(bit) - w.road if flat_ else np.array([y - T.ground(x, z) for x, y, z in bit[:, :3]]); sink.poly(MATERIAL, bit[:, :6], atlas_uv('stripe', cell.s(bit) / 2, np.clip(.06 + h, .02, .58))); used = True
+                    nxt += out + bits
+                rest = nxt
+            if used: keep[i] = False; add += [[p[0], p[k], p[k + 1]] for p in rest for k in range(1, len(p) - 1) if size(p[[0, k, k + 1]]) > 1e-6]
+        if keep.all(): continue
+        g = np.concatenate([f[keep], np.array(add).reshape(-1, 3, 8)]); stats['kerbTriangles'] += len(g) - len(f); g[:, :, 0] -= T.org[0]; g[:, :, 2] -= T.org[1]; append_geometry(T.doc, buf, part, g.reshape(-1, 8), T.origin, T.scale, add_accessor)
+
 def place_ramps(T, sink, ways, sections, walk_polys, others):
     """Ramps at mapped crossings inside documented sections, where the kerb and sidewalk are really there."""
     tree = sh.STRtree(walk_polys) if len(walk_polys) else None; posts = [T.org + np.array(p['localPosition'])[[0, 2]] for p in T.packet['placements']]; done = []
@@ -578,7 +612,7 @@ def build(assets, tile, data):
                 if not rest: break
             for p in rest:
                 if size(p) > 1e-5: world_fill(sink, p)
-    T.raw = bytes(data_buf); narrow_kerbs(T, sink, ways, S, data_buf, stats); stats['sidewalkTriangles'] = len(sink.parts[MATERIAL]); frontages(T, sink, ways, S, street, solid, base, stats); roads(T, sink, ways, S, data_buf, stats); T.raw = bytes(data_buf); old_pavers(T, sink, data_buf, stats); paths(T, sink, ways, S, stats); bare_earth(T, sink, stats); planters(T, sink, stats); guides(T, sink, ways, S, street, ramps, stats)
+    T.raw = bytes(data_buf); narrow_kerbs(T, sink, ways, S, data_buf, stats); T.raw = bytes(data_buf); painted_kerbs(T, sink, ways, S, data_buf, stats); stats['sidewalkTriangles'] = len(sink.parts[MATERIAL]); frontages(T, sink, ways, S, street, solid, base, stats); roads(T, sink, ways, S, data_buf, stats); T.raw = bytes(data_buf); old_pavers(T, sink, data_buf, stats); paths(T, sink, ways, S, stats); bare_earth(T, sink, stats); planters(T, sink, stats); flush(T, sink, ways, S, data_buf, stats); guides(T, sink, ways, S, street, ramps, stats)
     if stats['guideM']: stats['guideM'] = round(stats['guideM'], 1)
     # write back
     mats = {m['name']: i for i, m in enumerate(T.doc['materials'])}; peak = collections.Counter(); added = 0
@@ -592,7 +626,7 @@ def build(assets, tile, data):
         else: part = dict(mode=4, material=mats[name]); append_geometry(T.doc, data_buf, part, g.reshape(-1, 8), T.origin, T.scale, add_accessor); T.prims.append(part)
         stats[name] = len(g); added += len(g); peak.update(map(tuple, np.clip(g[:, :, [0, 2]].mean(1) // 80, 0, 7).astype(int)))
     T.doc.setdefault('extras', {})[MARK] = dict(stats); write_glb(T.path, T.doc, compact_views(T.doc, data_buf))
-    return tile, dict(stats), dict(tris=added - stats['oldSidewalk'] + stats['kerbTriangles'] + stats['roadTriangles'] + stats['oldPavers'], peakCell=max(peak.values(), default=0), mb=round(T.path.stat().st_size / 1e6, 2), secs=round(time.time() - t0, 1))
+    return tile, dict(stats), dict(tris=added - stats['oldSidewalk'] + stats['kerbTriangles'] + stats['roadTriangles'] + stats['oldPavers'] + stats['flushTriangles'], peakCell=max(peak.values(), default=0), mb=round(T.path.stat().st_size / 1e6, 2), secs=round(time.time() - t0, 1))
 
 def frontages(T, sink, ways, S, street, solid, base, stats):
     """Cover the bare terrain between the sidewalk and the building fronts at sidewalk height."""
@@ -666,11 +700,44 @@ def frontages(T, sink, ways, S, street, solid, base, stats):
                     if np.cross(v[1] - v[0], v[2] - v[0]) @ nrm < 0: v = v[::-1]
                     sink.poly(MATERIAL, np.column_stack((v, np.tile(nrm, (4, 1)))), atlas_uv('concrete', np.array([0, L / k, L / k, 0]), np.array([.1, .1, .4, .4]))); stats['edgeFaces'] += 2
 
+def loose_kerbs(T, sink, strips_, buf, stats):
+    """Drop upright kerb sheets inside a photo-checked carriageway that carry no raised surface: leftovers of the road cutting."""
+    top = [np.array(v) for v in (sink.parts.get(MATERIAL),) if v]; kerbs = [(p, T.faces(p)) for p in T.prims if T.name(p) == 'road.curb']
+    top += [f for _, f in kerbs] + [T.faces(p) for p in T.prims if T.name(p) in ('ground.brickPavers', GRASS, 'road.separator')] + [np.array(v) for v in (sink.parts.get(GRASS),) if v]
+    top = np.concatenate(top); c = top[:, :, :3].mean(1); zone = sh.STRtree([c.flat for c in strips_]); near = np.zeros(len(top), bool); near[zone.query(sh.points(c[:, [0, 2]]), predicate='dwithin', distance=1.)[0]] = True
+    top, c = top[near & (top[:, :, 4].mean(1) > .6)], c[near & (top[:, :, 4].mean(1) > .6)]; top = top[np.array([.05 < y - T.ground(x, z) < 1.2 for x, y, z in c], bool)] if len(c) else top; tops = sh.STRtree(flat(sh.polygons(top[:, :, [0, 2]])))
+    def carried(q):   # a raised surface along at least a sixth of the sheet; a touch at one end does not count
+        a, b = max(((q[i], q[j]) for i, j in ((0, 1), (1, 2), (0, 2))), key=lambda e: np.hypot(*(e[1] - e[0]))); line = sh.LineString([a, b]); hit = tops.query(line, predicate='dwithin', distance=.08)
+        return len(hit) and sh.union_all(sh.buffer(tops.geometries[hit], .08)).intersection(line).length > line.length / 6
+    for part, f in kerbs:
+        m = f[:, :, :3].mean(1); keep = np.ones(len(f), bool); stand = np.flatnonzero(np.abs(f[:, :, 4].mean(1)) < .3)
+        for i, k in zip(*zone.query(sh.points(m[stand][:, [0, 2]]), predicate='within')):
+            i = stand[i]; cell = strips_[k]
+            if keep[i] and abs(cell.d(f[i]).mean()) < cell.way.road - .5 and f[i, :, 1].max() - T.ground(m[i, 0], m[i, 2]) < .35 and not carried(f[i][:, [0, 2]]): keep[i] = False
+        if keep.all(): continue
+        g = f[keep]; stats['kerbTriangles'] += len(g) - len(f); stats['looseKerbs'] += int((~keep).sum())
+        if not len(g): T.prims.remove(part); continue
+        g[:, :, 0] -= T.org[0]; g[:, :, 2] -= T.org[1]; append_geometry(T.doc, buf, part, g.reshape(-1, 8), T.origin, T.scale, add_accessor)
+
 def roads(T, sink, ways, S, buf, stats):
     """Repave carriageways of photo-checked road sections. Same planes as before; only the finish and its UVs change."""
+    for w in ways:   # the usual carriageway of a street type, where no section says otherwise
+        if w.road and w.id not in S.roads and (kind := S.usual(w).get('road')): S.roads[w.id] = [(0, math.inf, dict(type=kind))]
     listed = [w for w in ways if w.id in S.roads and w.road]
     if not listed: return
     strips_ = [c for c in cells(listed, T.box, lambda w: 0, lambda w: w.road + .7) if c.s0 <= c.way.length]; tree = sh.STRtree([c.flat for c in strips_])
+    T.raw = bytes(buf); loose_kerbs(T, sink, [c for c in strips_ if any(r.get('id') for _, _, r in S.roads[c.way.id])], buf, stats); T.raw = bytes(buf)
+    for part in [p for p in T.prims if T.name(p) == 'road.tactile']:   # mapped tactile lines ran across the carriageway as a 16 cm ledge
+        f = T.faces(part); clear = sh.STRtree([c.flat for c in strips_ if any(r.get('id') for _, _, r in S.roads[c.way.id])]); q = f[:, :, [0, 2]].mean(1); hit = np.zeros(len(f), bool); hit[clear.query(sh.points(q), predicate='intersects')[0]] = True; hit &= np.array([abs(y - T.ground(x, z)) < .4 for x, y, z in f[:, :, :3].mean(1)])
+        if not hit.any(): continue
+        keep = f[~hit]; parts_ = []
+        for tri in f[hit]:
+            rest = [tri]
+            for k in clear.query(sh.LineString(tri[:, [0, 2]])): rest = [o for p in rest for o in inside(p, hole_planes(clear.geometries[k]))[1]]
+            parts_ += [[p[0], p[k], p[k + 1]] for p in rest for k in range(1, len(p) - 1) if size(p[[0, k, k + 1]]) > 1e-6]
+        keep = np.concatenate([keep, np.array(parts_).reshape(-1, 3, 8)]); stats['roadTriangles'] += len(keep) - len(f)
+        if not len(keep): T.prims.remove(part); continue
+        keep[:, :, 0] -= T.org[0]; keep[:, :, 2] -= T.org[1]; append_geometry(T.doc, buf, part, keep.reshape(-1, 8), T.origin, T.scale, add_accessor)
     for part in [p for p in T.prims if T.name(p) in ('road.asphalt', 'road.trunk')]:
         f = T.faces(part); lo, hi = f[:, :, [0, 2]].min(1), f[:, :, [0, 2]].max(1); near = np.unique(tree.query(sh.box(*lo.T, *hi.T))[0]); keep = np.ones(len(f), bool); add = []
         for i in near:
@@ -699,7 +766,9 @@ def old_pavers(T, sink, buf, stats):
     """Mapped brick footways overlap the sidewalk within a few centimetres and showed through it as saw teeth.
     Where the sidewalk is photo-checked, the brick below or beside it at the same level goes."""
     if not sink.checked: return
-    area = flat(sh.union_all(flat(sh.polygons([sh.linearrings(q) for q in sink.checked if len(q) > 2])), grid_size=.01)); sh.prepare(area)
+    area = sh.union_all(flat(sh.polygons([sh.linearrings(q) for q in sink.checked if len(q) > 2])), grid_size=.01)
+    w = np.array(sink.parts[MATERIAL])[:, :, :8]; w = w[w[:, :, 4].min(1) > .6]; w = sh.polygons(w[:, :, [0, 2]]); near = area.buffer(4); sh.prepare(near)   # corner pieces next to a checked strip lie under the same bricks
+    area = flat(sh.union_all([area, *w[sh.area(w) > 1e-5][sh.intersects(near, w[sh.area(w) > 1e-5])]], grid_size=.01)); sh.prepare(area)
     for part in [p for p in T.prims if T.name(p) == 'ground.brickPavers']:
         f = T.faces(part); keep = np.ones(len(f), bool); add = []
         for i, t in enumerate(f):
@@ -800,7 +869,79 @@ def planters(T, sink, stats):
                 for i in range(k):
                     e = a + (b - a) * (i + .5) / k; y = T.ground(*e); name = f'planter-{T.id}-{len(phys)}'; yaw = math.atan2(b[0] - a[0], b[1] - a[1])
                     phys.append(dict(id=f'col-{name}', feature=name, kind='wall', localCenter=[round(e[0] - T.org[0], 3), round(y + WALK_H + high / 2, 3), round(e[1] - T.org[1], 3)], halfExtents=[.12, round(high / 2, 3), round(L / k / 2, 3)], rotationYXZ=[0., round(yaw, 4), 0.]))
-    T.packet['physics'] += phys; f = T.out / f'{T.id}.json'; tmp = f.with_suffix('.tmp'); tmp.write_text(json.dumps(T.packet, ensure_ascii=False, separators=(',', ':'))); tmp.replace(f); stats['planterColliders'] = len(phys)
+    T.packet['physics'] += phys; save_packet(T); stats['planterColliders'] = len(phys)
+
+def flush(T, sink, ways, S, buf, stats):
+    """Stretches paved through at one level: median islands go on a crossing, or a street mouth joins the sidewalk paving."""
+    if not S.flush: return
+    by = {w.id: w for w in ways}; ftree = sh.STRtree(facets(T)); lanes = [w for w in ways if w.kind == 'pedestrian']; moved = False
+    for rec in S.flush:
+        w = by.get(str(rec['way'])); a, b = rec.get('from', 0), rec['to']
+        if w is None: continue
+        c, t, n = w.at((a + b) / 2); L, (d0, d1) = (b - a) / 2, rec['across']; quad = np.array([c + t * u + n * v for u, v in ((-L, d0), (L, d0), (L, d1), (-L, d1))]); rect = sh.Polygon(quad)
+        if not rect.intersects(T.box): continue
+        T.raw = bytes(buf); planes = hole_planes(rect); road = rec['type'] in ROAD_TYPES; gone, have, high, low = [], [], [], []; edge = rect.buffer(.3)
+        def sweep(f, name):
+            """Split triangles at the outline; returns the faces that stay, or None when nothing changes."""
+            lo, hi = f[:, :, [0, 2]].min(1), f[:, :, [0, 2]].max(1); x0, z0, x1, z1 = edge.bounds; near = np.flatnonzero((hi[:, 0] > x0) & (lo[:, 0] < x1) & (hi[:, 1] > z0) & (lo[:, 1] < z1)); keep = np.ones(len(f), bool); add = []; paint = 'paint' in name or 'marking' in name
+            for i in near:
+                m = f[i].mean(0); h = m[1] - T.ground(m[0], m[2])
+                if not -.4 < h < .6: continue
+                up = f[i, :, 4].mean() > .6; hit, out = inside(f[i], planes); flat_road = up and h < .06 and name.startswith('road.')
+                if up and not paint and any(size(q) > 1e-5 for q in out): (low if flat_road else high).extend(sh.Polygon(q[:, [0, 2]]) for q in out if size(q) > 1e-5)
+                if hit is None or size(hit) < 1e-6: continue
+                if road and flat_road:
+                    if not paint: have.append(sh.Polygon(hit[:, [0, 2]]))
+                    continue
+                if up and not paint: gone.append(sh.Polygon(hit[:, [0, 2]]))
+                keep[i] = False; add += [[p[0], p[k], p[k + 1]] for p in out for k in range(1, len(p) - 1) if size(p[[0, k, k + 1]]) > 1e-6]
+            return None if keep.all() else np.concatenate([f[keep], np.array(add).reshape(-1, 3, 8)])
+        for name in [k for k in sink.parts if k.startswith(('ground.', 'road.'))]:
+            if len(sink.parts[name]) and (g := sweep(np.array(sink.parts[name]), name)) is not None: sink.parts[name] = list(g)
+        for part in list(T.prims):
+            name = T.name(part)
+            if name == 'ground.pavement' or not name.startswith(('ground.', 'road.')): continue
+            f = T.faces(part); g = sweep(f, name)
+            if g is None: continue
+            stats['flushTriangles'] += len(g) - len(f)
+            if not len(g): T.prims.remove(part); continue
+            g[:, :, 0] -= T.org[0]; g[:, :, 2] -= T.org[1]; append_geometry(T.doc, buf, part, g.reshape(-1, 8), T.origin, T.scale, add_accessor)
+        join = lambda v: sh.union_all(flat(np.array(v, object)), grid_size=.01) if len(v) else sh.Polygon()
+        area = flat(join(gone).buffer(.06).buffer(-.05).intersection(rect).intersection(T.box).difference(join(have))); stats['flushM2'] += round(area.area); high, low = join(high), join(low)
+        if road:
+            shift = 1.75 if (k := round(w.road / 1.75)) > 2 and k % 2 else 0
+            drape(T, ftree, area, .006, lambda p: sink.poly(ROAD_TYPES[rec['type']], p, np.column_stack(((p[:, [0, 2]] - c) @ n + shift, (p[:, [0, 2]] - c) @ t + (a + b) / 2))))
+        else:   # carriageway lane of a crossed pedestrian street keeps its own row, the rest follows the slab courses of that street
+            spec = TYPES[rec['type']]; row = spec[-1][0]; cross = min(lanes, key=lambda v: sh.LineString(v.p).distance(rect), default=None); axis = t; inner = sh.Polygon()
+            if cross is not None and (line := sh.LineString(cross.p)).distance(rect) < 1:
+                q = line.project(sh.Point(quad[0] / 2 + quad[3] / 2)); axis = cross.at(min(max(q, .1), cross.length - .1))[1]; kind = TYPES[S.get(cross, 1, q)['type']] or [('concrete', None)]
+                if len(kind) > 1: inner = line.buffer(kind[0][1], cap_style='flat'); drape(T, ftree, flat(area.intersection(inner)), WALK_H, lambda p: fill(sink, p, kind[0][0], (p[:, [0, 2]] - cross.p[0]) @ axis, (p[:, [0, 2]] - cross.p[0]) @ np.array([-axis[1], axis[0]])))
+            drape(T, ftree, flat(area.difference(inner)), WALK_H, lambda p: fill(sink, p, row, (p[:, [0, 2]] - c) @ axis, (p[:, [0, 2]] - c) @ np.array([-axis[1], axis[0]])))
+        # borders: a kerb face where the raised island goes on, a short ramp where the carriageway goes on
+        for i in range(4):
+            p, q = quad[i], quad[(i + 1) % 4]; u = (q - p) / np.linalg.norm(q - p); m = np.array([-u[1], u[0]]); m = m if (c - p) @ m < 0 else -m   # m points out of the stretch
+            side = sh.LineString([p + m * .08, q + m * .08]); other = (high if road else low.difference(high.buffer(.02))).buffer(.03)
+            for g in sh.get_parts(side.intersection(other).intersection(T.box)):
+                if g.geom_type != 'LineString' or g.length < .15: continue
+                e = np.array(g.coords)[[0, -1]] - m * .08; y = lambda v, h: (v[0], T.ground(*v) + h, v[1]); ln = g.length
+                if road: v = np.array([y(e[0], -.03), y(e[1], -.03), y(e[1], WALK_H), y(e[0], WALK_H)]); nrm = np.array([-m[0], 0, -m[1]]); uv = (np.array([0, ln, ln, 0]), np.array([.05, .05, .25, .25])); kind = 'slab'
+                elif i % 2 == 0: continue
+                else: r = m * 1.2; v = np.array([y(e[0], WALK_H), y(e[1], WALK_H), y(e[1] + r, .014), y(e[0] + r, .014)]); nrm = np.cross(v[1] - v[0], v[3] - v[0]); nrm = nrm / np.linalg.norm(nrm) * np.sign(nrm[1]); uv = (np.array([0, ln, ln, 0]), np.array([0, 0, 1.2, 1.2])); kind = 'slab'
+                if np.cross(v[1] - v[0], v[2] - v[0]) @ nrm < 0: v, uv = v[::-1], (uv[0][::-1], uv[1][::-1])
+                fill(sink, np.column_stack((v, np.tile(nrm, (4, 1)))), kind, *uv)
+        if road: continue
+        for lane in T.packet['lanes']:   # vehicles ride up with the paving
+            if lane['kind'] == 'sidewalk': continue
+            pts = np.array(lane['localCenterline']); xz = sh.LineString(pts[:, [0, 2]] + T.org)
+            if not xz.intersects(rect): continue
+            marks = sorted({round(xz.project(sh.Point(v)), 3) for v in xz.coords} | {round(xz.project(sh.Point(v)) + e, 3) for g in sh.get_parts(xz.intersection(rect.exterior)) for v in g.coords for e in (-1.2, 0, 1.2)}); old = np.array([xz.project(sh.Point(v)) for v in xz.coords]); new = []
+            for s in marks:
+                if not 0 <= s <= xz.length: continue
+                v = xz.interpolate(s); new.append([round(v.x - T.org[0], 2), round(float(np.interp(s, old, pts[:, 1])) + WALK_H * max(0, 1 - rect.distance(v) / 1.2), 2), round(v.y - T.org[1], 2)])
+            lane['localCenterline'] = new; moved = True
+    if moved: save_packet(T)
+
+def save_packet(T): f = T.out / f'{T.id}.json'; tmp = f.with_suffix('.tmp'); tmp.write_text(json.dumps(T.packet, ensure_ascii=False, separators=(',', ':'))); tmp.replace(f)
 
 def guides(T, sink, ways, S, street, ramps, stats):
     """Guide strips on sections with guide=true, kept off ramps and corners."""

@@ -42,5 +42,137 @@
     5115
    ]
   }
+ ],
+ "-18_6": [
+  {
+   "street": "Avenida Calle 57R Sur",
+   "kind": "trunk",
+   "length": 1264,
+   "photos": 5734,
+   "since2021": 5461,
+   "trips": 106,
+   "bounds": [
+    -11515,
+    4389,
+    -10885,
+    4456
+   ]
+  },
+  {
+   "street": "Avenida Calle 59 Sur",
+   "kind": "primary",
+   "length": 1051,
+   "photos": 1535,
+   "since2021": 1350,
+   "trips": 51,
+   "bounds": [
+    -11067,
+    3845,
+    -10885,
+    4426
+   ]
+  },
+  {
+   "street": "Calle 65 Sur",
+   "kind": "secondary",
+   "length": 550,
+   "photos": 1508,
+   "since2021": 1498,
+   "trips": 38,
+   "bounds": [
+    -11429,
+    3845,
+    -11198,
+    4343
+   ]
+  }
+ ],
+ "-5_6": [
+  {
+   "street": "Avenida Carrera 30",
+   "kind": "trunk",
+   "length": 1567,
+   "photos": 7091,
+   "since2021": 6169,
+   "trips": 146,
+   "bounds": [
+    -3195,
+    3845,
+    -2565,
+    4342
+   ]
+  },
+  {
+   "street": "Avenida Calle 8 Sur",
+   "kind": "secondary",
+   "length": 550,
+   "photos": 994,
+   "since2021": 654,
+   "trips": 64,
+   "bounds": [
+    -3195,
+    4130,
+    -2793,
+    4475
+   ]
+  },
+  {
+   "street": "Transversal 31",
+   "kind": "trunk",
+   "length": 210,
+   "photos": 816,
+   "since2021": 726,
+   "trips": 74,
+   "bounds": [
+    -3195,
+    4217,
+    -3071,
+    4299
+   ]
+  }
+ ],
+ "1_4": [
+  {
+   "street": "Avenida Calle 26",
+   "kind": "primary",
+   "length": 1410,
+   "photos": 776,
+   "since2021": 445,
+   "trips": 58,
+   "bounds": [
+    840,
+    2565,
+    1275,
+    3013
+   ]
+  },
+  {
+   "street": "Avenida Carrera 10",
+   "kind": "primary",
+   "length": 1471,
+   "photos": 1123,
+   "since2021": 319,
+   "trips": 42,
+   "bounds": [
+    659,
+    2565,
+    1063,
+    3195
+   ]
+  },
+  {
+   "street": "Avenida Carrera 13",
+   "kind": "secondary",
+   "length": 457,
+   "photos": 852,
+   "since2021": 472,
+   "trips": 46,
+   "bounds": [
+    645,
+    2565,
+    900,
+    2938
+   ]
+  }
  ]
 }

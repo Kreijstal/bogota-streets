@@ -71,37 +71,38 @@ def bake_row(name, seed):
         else:   # broom finish
             z = z + .00025 * np.sin(math.tau * 80 * x / U_M + 1.2 * mid)
     elif name == 'slab':
-        i, j, e = grid(x, y, .4, .4); c, z = paver(i, j, e, 8, 4, (150, 147, 142), .07, .004, .006)
+        i, j, e = grid(x, y, .4, .4); c, z = paver(i, j, e, 8, 4, (130, 126, 121), .07, .004, .006)
     elif name == 'a25_grey':
         i, j, e = grid(x, y, .2, .1, .5); c, z = paver(i, j, e, 16, 16, (143, 142, 136), .06)
     elif name == 'a25_clay':
-        i, j, e = grid(x, y, .2, .1, .5); c, z = paver(i, j, e, 16, 16, (160, 104, 84), .10, mortar=(100, 84, 74))
+        i, j, e = grid(x, y, .2, .1, .5); c, z = paver(i, j, e, 16, 16, (158, 114, 99), .09, mortar=(104, 90, 82))
     elif name == 'a25_buff':
-        i, j, e = grid(x, y, .2, .1, .5); c, z = paver(i, j, e, 16, 8, (166, 132, 112), .10, mortar=(108, 94, 82))
+        i, j, e = grid(x, y, .2, .1, .5); c, z = paver(i, j, e, 16, 8, (150, 123, 111), .08, mortar=(104, 93, 85))
     elif name == 'stripe':   # painted planter wall: red, blue and white upright stripes, 0.2 m each, worn paint
-        i, j, e = grid(x, y, .2, m); c = np.array([(166, 96, 84), (160, 180, 190), (166, 96, 84), (198, 196, 188)], float)[i % 4]
-        c = c * (1 + .05 * mid[..., None] + .05 * broad[..., None]) + 4 * fine[..., None]; worn = smooth(N(.05), 1.3, 2.2)[..., None] * .6; c = c * (1 - worn) + np.array((150, 146, 138)) * worn; z = .0006 * mid
+        i, j, e = grid(x, y, .2, m); c = np.array([(158, 98, 88), (156, 168, 174), (158, 98, 88), (186, 182, 174)], float)[i % 4]
+        c = c * (1 + .05 * mid[..., None] + .05 * broad[..., None]) + 4 * fine[..., None]; worn = smooth(N(.05) + .5 * N(.4), .6, 1.9)[..., None] * .75; c = c * (1 - worn) + np.array((134, 128, 120)) * worn; z = .0006 * mid
     elif name == 'a25_clay_hb':
-        i, j, e = herringbone(x, y, .1); c, z = paver(i, j, e, 32, 16, (168, 104, 82), .08, mortar=(106, 86, 72))
-    elif name == 'mixed':   # Carrera 7: 0.8 x 0.4 and 0.4 x 0.4 m stone slabs, dark grey, mid grey and ochre, no order
-        i, j, e = grid(x, y, .4, .4); r = np.random.default_rng(77); joined = r.random((4, 4)) < .55; pair = joined[j % 4, (i // 2) % 4]   # two halves of a pair share one slab
-        lx = x - (i // 2) * .8; ex = np.where(pair, np.minimum(lx, .8 - lx), np.minimum(x - i * .4, (i + 1) * .4 - x)); ly = y - j * .4; e = np.minimum(ex, np.minimum(ly, .4 - ly)); key = np.where(pair, i - i % 2, i)
-        kinds = np.array([(104, 101, 98), (134, 130, 124), (172, 144, 100), (120, 116, 112), (150, 140, 122)], float); pick = r.choice(5, (4, 8), p=(.3, .25, .2, .15, .1)); c0, z = paver(key, j, e, 8, 4, (100, 100, 100), .05, .005, .005, (84, 80, 75))
-        c = c0 * kinds[pick[j % 4, key % 8]] / 100; c = c * (1 - .1 * smooth(N(.02, 1.2), .8, 2.)[..., None])
+        i, j, e = herringbone(x, y, .1); c, z = paver(i, j, e, 32, 16, (158, 112, 97), .08, mortar=(104, 90, 82))
+    elif name == 'mixed':   # Carrera 7: stone slabs 0.4 m wide and 0.4 to 0.6 m long in broken courses; dark blue-grey and buff in equal parts, some mid grey, a few orange
+        r = np.random.default_rng(3763); cuts = [np.cumsum([0, *r.permutation([.4, .6, .4, .6, .4, .4, .4])]) + o for o in (0, .2, .1, .3)]; j = np.floor(y / .4).astype(int) % 4; i, e = np.zeros_like(j), np.zeros_like(x)
+        for q in range(4):
+            u = (x[j == q] - cuts[q][0]) % U_M; b = cuts[q] - cuts[q][0]; k_ = np.clip(np.searchsorted(b, u, 'right') - 1, 0, 6); i[j == q] = k_; e[j == q] = np.minimum(u - b[k_], b[k_ + 1] - u)
+        ly = y % .4; e = np.minimum(e, np.minimum(ly, .4 - ly)); kinds = np.array([(98, 98, 103), (170, 153, 122), (122, 118, 113), (168, 130, 94)], float); pick = r.permutation([0] * 11 + [1] * 11 + [2] * 4 + [3] * 2).reshape(4, 7)
+        c0, z = paver(i, j, e, 7, 4, (100, 100, 100), .06, .005, .005, (84, 80, 75)); c = c0 * kinds[pick[j, i]] / 100; c = c * (1 - .1 * smooth(N(.02, 1.2), .8, 2.)[..., None]) * (1 - .1 * smooth(N(.4), .3, 1.8)[..., None])
     elif name == 'band':
         i, j, e = grid(x, y, .8, .4); c, z = paver(i, j, e, 4, 1, (124, 124, 121), .04, .004, .006)
     elif name == 'clay_square':
-        i, j, e = grid(x, y, .2, .2); c, z = paver(i, j, e, 16, 12, (178, 108, 80), .085, .005, .005, (128, 104, 86))
+        i, j, e = grid(x, y, .2, .2); c, z = paver(i, j, e, 16, 12, (164, 114, 97), .085, .005, .005, (128, 104, 86))
         conc = (x < .2) | (y < .2); ce = np.minimum(np.where(x < .2, np.minimum(x, .2 - x), 9), np.where(y < .2, np.minimum(y, .2 - y), 9)); f = smooth(ce, 0, .008)
         cc = (np.array((142, 138, 128)) * (1 + .06 * mid[..., None]) + 7 * fine[..., None]) * (.6 + .4 * f[..., None])
         c = np.where(conc[..., None], cc, c); z = np.where(conc, .005 * f + .0004 * fine, z)
     elif name == 'redtile':
-        i, j, e = grid(x, y, .2, .2); c, z = paver(i, j, e, 16, 4, (160, 66, 52), .04, .006, .004, (170, 160, 150))
+        i, j, e = grid(x, y, .2, .2); c, z = paver(i, j, e, 16, 4, (148, 112, 103), .075, .005, .004, (126, 116, 108)); g = smooth(N(.45), -.1, 1.6)[..., None]; c = c * (1 - .2 * g) + np.array((112, 104, 96)) * .2 * g; worn = smooth(N(.09), .9, 2.)[..., None] * .5; c = c * (1 - worn) + np.array((150, 140, 132)) * worn
     elif name == 'checker':   # squares set on the diagonal, 0.28 m side
         a, b = (x + y) / .4, (x - y) / .4; i, j = np.floor(a).astype(int), np.floor(b).astype(int); fa, fb = a - i, b - j
         e = np.minimum.reduce([fa, 1 - fa, fb, 1 - fb]) * .4 / math.sqrt(2); odd = (i + j) % 2 == 1
-        c1, z = paver(i % 16, j % 16, e, 16, 16, (178, 92, 66), .05, .004, .004, (140, 125, 110)); c2, _ = paver(i % 16, j % 16, e, 16, 16, (204, 186, 152), .05, .004, .004, (140, 125, 110))
-        c = np.where(odd[..., None], c1, c2)
+        c1, z = paver(i % 16, j % 16, e, 16, 16, (154, 104, 93), .07, .004, .004, (134, 124, 115)); c2, _ = paver(i % 16, j % 16, e, 16, 16, (188, 177, 165), .05, .004, .004, (134, 124, 115))
+        c = np.where(odd[..., None], c1, c2); g = smooth(N(.4), 0, 1.8)[..., None]; c = c * (1 - .22 * g) + np.array((112, 104, 96)) * .22 * g
     else:
         i, j, e = grid(x, y, .4, .4); c, z = paver(i, j, e, 8, 1, (203, 172, 104), .035, .004, .006)
         if name == 'warning':   # truncated domes on a 66.7 mm grid
@@ -142,34 +143,32 @@ def cracks(N, x, y, m, rng, count, warp, width, keep):
 def bake_asphalt(out, n=1024, m=10.):
     """Worn grey asphalt, 10 x 10 m repeat: fine stone, tyre wear, a few thin cracks and two cut-and-filled patches."""
     rng = np.random.default_rng(30190512); N = lambda s, k=1.6: noise(rng, (n, n), (m, m), s, k); y, x = np.meshgrid((np.arange(n) + .5) * m / n, (np.arange(n) + .5) * m / n, indexing='ij')
-    t = 1 + .035 * N(1.4, 2.) + .025 * N(.12) - .06 * smooth(N(.6), 1., 2.6); c = np.array((118, 112, 107)) * t[..., None] + 7 * N(.012, 1.)[..., None]
-    c = c * (1 - .42 * cracks(N, x, y, m, rng, 9, .35, .05, .35))[..., None]
-    for a, b, w, h, k in ((1.2, 2.1, 2.3, 1.5, .9), (6.4, 6.9, 1.4, 2.4, 1.07)):
-        q = np.minimum.reduce([x - a, a + w - x, y - b, b + h - y]) + .012 * N(.15); c = np.where((q > 0)[..., None], c * k, c) * (1 - .3 * np.exp(-(q / .022) ** 2))[..., None]
+    t = 1 + .035 * N(1.4, 2.) + .025 * N(.12) - .06 * smooth(N(.6), 1., 2.6); c = np.array((85, 80, 77)) * t[..., None] + 4.5 * N(.012, 1.)[..., None]
+    c = c * (1 - .34 * cracks(N, x, y, m, rng, 7, .14, .032, .1))[..., None]
+    for a, b, w, h, k in ((6.4, 6.9, 1.4, 2.4, 1.05),):
+        q = np.minimum.reduce([x - a, a + w - x, y - b, b + h - y]) + .012 * N(.15); c = np.where((q > 0)[..., None], c * k, c) * (1 - .22 * np.exp(-(q / .018) ** 2))[..., None]
     save(out, 'bogota_asphalt_albedo.jpg', c)
 
-def bake_pavers(out, n=1024, m=4.):
-    """Dull red 0.1 x 0.2 m pavers of raised crossings, 4 x 4 m repeat."""
-    rng = np.random.default_rng(70190721); N = lambda s, k=1.6: noise(rng, (n, n), (m, m), s, k); y, x = np.meshgrid((np.arange(n) + .5) * m / n, (np.arange(n) + .5) * m / n, indexing='ij')
-    i, j, e = grid(x, y, .2, .1, .5); t = rng.normal(0, .05, (40, 20))[j % 40, i % 20]; c = np.array((140, 108, 101)) * (1 + t + .05 * N(.7, 2.) + .03 * N(.06) - .1 * smooth(N(.4), .9, 2.4))[..., None] + 4 * N(.01, 1.)[..., None]
-    save(out, 'bogota_road_pavers_albedo.jpg', c * (.74 + .26 * smooth(e, .001, .007))[..., None])
+def bake_grass(out):
+    """The game's own grass picture in the greener, duller tone measured in the photos."""
+    a = np.asarray(Image.open(Path(__file__).resolve().parent / 'textures/source_grass.jpg').convert('RGB'), float); save(out, 'bogota_grass_albedo.jpg', a * (1.13, 1.2, 1.8))
 
 def bake_kerb_worn(out, n=1024, m=3.):
     """Dirty precast kerb, 3 m repeat: grime, tyre rubber, chips that show darker stone."""
     rng = np.random.default_rng(1020019); N = lambda s, k=1.6: noise(rng, (n, n), (m, m), s, k)
-    c = np.array((132, 124, 113)) * (1 + .09 * N(.4, 2.) + .06 * N(.06) - .24 * smooth(N(.22), .4, 1.8))[..., None] + 6 * N(.008, 1.)[..., None]
-    chip = smooth(N(.05, 2.2), 1.5, 1.8); save(out, 'bogota_kerb_worn_albedo.jpg', c * (1 - .38 * chip)[..., None])
+    c = np.array((101, 95, 88)) * (1 + .07 * N(.4, 2.) + .05 * N(.06) - .16 * smooth(N(.22), .4, 1.8))[..., None] + 6 * N(.008, 1.)[..., None]
+    chip = smooth(N(.05, 2.2), 1.5, 1.8); save(out, 'bogota_kerb_worn_albedo.jpg', c * (1 - .2 * chip)[..., None])
 
 def bake_road(out, n=1024, m=7.):
     """Cast concrete carriageway, 7 x 7 m repeat: 3.5 m slabs with sealed joints, tyre wear, stains and a few cracks."""
     rng = np.random.default_rng(20261223); N = lambda s, k=1.6: noise(rng, (n, n), (m, m), s, k); y, x = np.meshgrid((np.arange(n) + .5) * m / n, (np.arange(n) + .5) * m / n, indexing='ij')
     i, j, e = grid(x, y, 3.5, 3.5); t = np.array([(.03, -.045), (-.03, .02)])[j % 2, i % 2]; mid, fine, broad = N(.08), N(.012, 1.), N(1.2, 2.)
-    c = np.array((164, 158, 154)) * (1 + t + .045 * broad + .035 * mid - .11 * smooth(N(.5), .8, 2.6))[..., None] + 6 * fine[..., None]
+    c = np.array((160, 155, 154)) * (1 + t + .022 * broad + .025 * mid - .05 * smooth(N(.5), .8, 2.6))[..., None] + 5 * fine[..., None]
     lane = np.abs((x % 3.5) - 1.75); c = c * (1 - .055 * np.exp(-((lane - .85) / .28) ** 2))[..., None]
     wob = e + .002 * N(.1); c = c * (.52 + .48 * smooth(wob, .003, .010))[..., None] * (.96 + .04 * smooth(e, .02, .16))[..., None]
-    c = c * (1 - .4 * cracks(N, x, y, m, rng, 6, .3, .035, .5))[..., None]
+    c = c * (1 - .32 * cracks(N, x, y, m, rng, 3, .1, .026, .3))[..., None]
     Image.fromarray(np.uint8(np.clip(c, 0, 255))).save(Path(out) / 'bogota_road_slab_albedo.jpg', quality=90, subsampling=0)
 
 if __name__ == '__main__':
-    out = sys.argv[1] if len(sys.argv) > 1 else Path(__file__).parent / 'textures'; bake(out); bake_kerb(out); bake_road(out); bake_asphalt(out); bake_pavers(out); bake_kerb_worn(out)
+    out = sys.argv[1] if len(sys.argv) > 1 else Path(__file__).parent / 'textures'; bake(out); bake_kerb(out); bake_road(out); bake_asphalt(out); bake_kerb_worn(out); bake_grass(out)
     sys.exit()
